@@ -1,8 +1,8 @@
 {
-  "id": "mr-puertas-de-nadie",
-  "title": "MR- Las puertas de nadie",
-  "version": "1.0.1",
-  "description": "<p><strong>ES ·</strong> Aventura de una sesión (unas dos horas) para D&D 5.ª, reglas de 2014 y de 2024, cuatro personajes de nivel 1 a 3. Cuatro desconocidos caen en un laberinto de habitaciones escondidas la noche en que la Guardia fuerza la entrada. Diarios con tiradas enlazadas, doce escenas, retratos y figuras, cinco ayudas, banda sonora y MR- Dirección.</p><p><strong>EN ·</strong> One-session adventure (about two hours) for D&D 5e, 2014 and 2024 rules, four characters of levels 1 to 3. Four strangers fall into a maze of hidden rooms on the night the Watch forces its way in. Journals with linked rolls, twelve scenes, portraits and figures, five handouts, a soundtrack and MR- Dirección.</p>",
+  "id": "mr-esclusas-de-nadie",
+  "title": "MR- Esclusas de nadie",
+  "version": "1.0.0",
+  "description": "<p><strong>ES ·</strong> Aventura de una sesión (3-4 horas) para Mothership 1.ª edición. La tripulación despierta presa en la Tolva, la cárcel de deudores de una refinería orbital: los módulos cambian de sitio, cada uno trae una elección que cuesta, y averiguar quién los metió ahí y por qué es la partida. Diarios, diez escenas, retratos y figuras, seis ayudas, fichas de evaluación, banda sonora, libro PDF y MR- Dirección.</p><p><strong>EN ·</strong> One-session adventure (3-4 hours) for Mothership 1st edition. The crew wake up as prisoners in the Hopper, the debtors' prison of an orbital refinery: the modules move, each one brings a choice that costs, and finding out who put them there and why is the game. Journals, ten scenes, portraits and figures, six handouts, evaluation records, a soundtrack, a PDF book and MR- Dirección.</p>",
   "authors": [
     {
       "name": "Manuel Romera Chinchilla",
@@ -18,7 +18,7 @@
     "scripts/main.mjs"
   ],
   "styles": [
-    "styles/mr-puertas.css"
+    "styles/mr-esclusas.css"
   ],
   "languages": [
     {
@@ -35,49 +35,55 @@
   "relationships": {
     "systems": [
       {
-        "id": "dnd5e",
+        "id": "mosh",
         "type": "system",
         "compatibility": {
-          "minimum": "5.0",
-          "verified": "5.3"
-        }
+          "minimum": "0.6.0"
+        },
+        "manifest": "https://raw.githubusercontent.com/Futil/foundry-mothership/0.6.1/system.json"
+      }
+    ],
+    "requires": [
+      {
+        "id": "mr-direccion",
+        "type": "module",
+        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json",
+        "reason": "Barra del Guardián: escenas, música, efectos y relojes · Warden’s bar: scenes, music, effects and clocks"
       }
     ],
     "recommends": [
       {
-        "id": "mr-direccion",
+        "id": "mr-mothership-es",
         "type": "module",
-        "compatibility": {
-          "minimum": "0.13.0"
-        },
-        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json"
+        "manifest": "https://github.com/ManuRomera/mr-mothership-es/releases/latest/download/module.json",
+        "reason": "Spanish translation of the Mothership system / Traducción del sistema al castellano"
       }
     ]
   },
   "packs": [
     {
       "name": "aventura",
-      "label": "MR- Las puertas de nadie · Nobody's Doors",
+      "label": "MR- Esclusas de nadie · Nobody's Airlocks",
       "path": "packs/aventura",
       "type": "Adventure",
-      "system": "dnd5e",
+      "system": "mosh",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
     }
   ],
-  "url": "https://github.com/ManuRomera/mr-puertas-de-nadie",
-  "manifest": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/module.json",
-  "download": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/download/v1.0.1/mr-puertas-de-nadie.zip",
-  "readme": "https://github.com/ManuRomera/mr-puertas-de-nadie#readme",
-  "changelog": "https://github.com/ManuRomera/mr-puertas-de-nadie/blob/main/CHANGELOG.md",
-  "license": "https://github.com/ManuRomera/mr-puertas-de-nadie/blob/main/NOTICE.md",
+  "url": "https://github.com/ManuRomera/mr-esclusas-de-nadie",
+  "manifest": "https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/latest/download/module.json",
+  "download": "https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/download/v1.0.0/mr-esclusas-de-nadie.zip",
+  "readme": "https://github.com/ManuRomera/mr-esclusas-de-nadie#readme",
+  "changelog": "https://github.com/ManuRomera/mr-esclusas-de-nadie/blob/main/CHANGELOG.md",
+  "license": "https://github.com/ManuRomera/mr-esclusas-de-nadie/blob/main/NOTICE.md",
   "media": [
     {
       "type": "cover",
-      "url": "https://raw.githubusercontent.com/ManuRomera/mr-puertas-de-nadie/main/assets/cover.webp",
-      "caption": "Las puertas de nadie · Nobody's Doors"
+      "url": "https://raw.githubusercontent.com/ManuRomera/mr-esclusas-de-nadie/main/assets/cover.webp",
+      "caption": "Esclusas de nadie · Nobody's Airlocks"
     }
   ]
 }

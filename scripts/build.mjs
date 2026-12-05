@@ -1,10 +1,10 @@
-// Compila _data/<pack>.json a packs/<pack> (LevelDB, Adventure) y empaqueta dist/mr-puertas-de-nadie.zip
+// Compila _data/<pack>.json a packs/<pack> (LevelDB, Adventure) y empaqueta dist/mr-esclusas-de-nadie.zip
 import fs from "node:fs/promises";
 import { createWriteStream } from "node:fs";
 import { ClassicLevel } from "classic-level";
 import archiver from "archiver";
 
-const ID = "mr-puertas-de-nadie";
+const ID = "mr-esclusas-de-nadie";
 const manifest = JSON.parse(await fs.readFile("module.json"));
 // La dirección de descarga sale de la versión, para que nunca apunte a un zip antiguo.
 manifest.download = `${manifest.url}/releases/download/v${manifest.version}/${ID}.zip`;

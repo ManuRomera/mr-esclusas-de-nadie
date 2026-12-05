@@ -1,0 +1,70 @@
+/* MR- Esclusas de nadie
+   1) Diarios: recuadros (narrative, notable) y letra del módulo.
+   2) Piel «acero, luz de sodio y piloto rojo» para fichas, tarjetas de tirada y diálogos de mosh (ajuste de cliente «piel»), clara u oscura.
+   Nunca se toca la fuente de los iconos de la cabecera (cerrar, menú). */
+@font-face { font-family: "MRE Mono"; src: url("../assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-display: swap; }
+
+:root {
+  --mre-papel: #e6e8e6;
+  --mre-papel-2: #d4d8d6;
+  --mre-tinta: #1d2226;
+  --mre-sodio: #c07a1c;
+  --mre-piloto: #c62828;
+  --mre-acero: #2a3136;
+  --mre-linea: rgba(42, 49, 54, .25);
+}
+.theme-dark, body.theme-dark {
+  --mre-papel: #171b1e;
+  --mre-papel-2: #20262a;
+  --mre-tinta: #dfe3e0;
+  --mre-sodio: #e39a3b;
+  --mre-piloto: #ff4b3e;
+  --mre-acero: #0e1214;
+  --mre-linea: rgba(227, 154, 59, .25);
+}
+
+/* ---------- diarios del módulo ---------- */
+.mre-diario .journal-entry-page h1, .mre-diario .journal-entry-page h2,
+.mre-diario .journal-entry-page h3, .mre-diario .journal-entry-page h4 { font-family: "MRE Mono", monospace; letter-spacing: .02em; text-transform: none; }
+.mre-diario .journal-entry-page h1 { border-bottom: 2px solid var(--mre-sodio); }
+.mre-diario .journal-entry-page .narrative {
+  border-left: 4px solid var(--mre-piloto); padding: .4em .9em; margin: .8em 0;
+  background: color-mix(in oklab, var(--mre-papel-2), transparent 40%);
+}
+.mre-diario .journal-entry-page .narrative p { font-size: 1.06em; font-style: italic; }
+.mre-diario .journal-entry-page aside.notable {
+  border: 1px solid var(--mre-linea); border-top: 3px solid var(--mre-sodio); padding: .5em .9em; margin: .8em 0;
+  background: color-mix(in oklab, var(--mre-papel), transparent 30%);
+}
+.mre-diario .journal-entry-page aside.notable h4 { margin: 0 0 .3em; color: var(--mre-sodio); border: none; }
+.mre-diario .journal-entry-page table { border-collapse: collapse; }
+.mre-diario .journal-entry-page th { background: var(--mre-acero); color: #e6e8e6; font-family: "MRE Mono", monospace; font-weight: normal; }
+.mre-diario .journal-entry-page td, .mre-diario .journal-entry-page th { border: 1px solid var(--mre-linea); padding: .25em .5em; }
+.mre-diario .journal-entry-page.image img { box-shadow: 0 6px 24px rgba(0, 0, 0, .45); }
+
+/* ---------- piel de mosh ---------- */
+body.mre-piel-on .application.mre-piel > .window-header,
+body.mre-piel-on .app.mre-piel > .window-header {
+  background: linear-gradient(90deg, var(--mre-acero), #3a4349);
+  color: #e6e8e6;
+  border-bottom: 2px solid var(--mre-sodio);
+}
+body.mre-piel-on .mre-piel > .window-header .window-title { font-family: "MRE Mono", monospace; letter-spacing: .04em; }
+body.mre-piel-on .mre-piel > .window-header::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--mre-piloto); margin-right: 8px; flex: 0 0 auto;
+  box-shadow: 0 0 6px var(--mre-piloto); animation: mre-piloto 2.4s ease-in-out infinite;
+}
+@keyframes mre-piloto { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { body.mre-piel-on .mre-piel > .window-header::before { animation: none; } }
+body.mre-piel-on .mre-piel.macro-popup-dialog .window-content {
+  background: linear-gradient(180deg, var(--mre-papel), var(--mre-papel-2));
+  color: var(--mre-tinta);
+}
+body.mre-piel-on .mre-piel button:not(.header-control):hover { box-shadow: 0 0 6px color-mix(in oklab, var(--mre-sodio), transparent 40%); }
+
+/* tarjetas del chat */
+body.mre-piel-on .chat-message.mre-piel {
+  border-left: 4px solid var(--mre-sodio);
+  background-image: linear-gradient(180deg, color-mix(in oklab, var(--mre-papel), transparent 30%), color-mix(in oklab, var(--mre-papel-2), transparent 30%));
+}
+body.mre-piel-on .chat-message.mre-piel .dice-total { border-color: var(--mre-sodio); }

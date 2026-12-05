@@ -3,42 +3,50 @@
   "src": "art_src/raw/escena-00-portada.png",
   "focus": 0.5,
   "accent": [
-   217,
-   161,
-   74
+   227,
+   154,
+   59
   ],
-  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
   "title": [
-   "LAS PUERTAS DE NADIE",
-   "NOBODY'S DOORS"
+   "ESCLUSAS DE NADIE",
+   "NOBODY'S AIRLOCKS"
   ],
   "subtitle": [
-   "¿Quién tiene derecho a saber dónde vives?",
-   "Who has the right to know where you live?"
+   "¿Quién tiene derecho a saber quién eres?",
+   "Who has the right to know who you are?"
   ],
   "tagline": [
    "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
   ],
   "fonts": {
+   "kicker": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
+   "title": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
    "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ],
    "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ]
   },
   "colors": {
    "kicker": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ],
    "subtitle": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ]
   },
   "title_max": 0.12,
@@ -52,42 +60,50 @@
   "src": "art_src/raw/escena-00-portada.png",
   "focus": 0.5,
   "accent": [
-   217,
-   161,
-   74
+   227,
+   154,
+   59
   ],
-  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
   "title": [
-   "LAS PUERTAS DE NADIE",
-   "NOBODY'S DOORS"
+   "ESCLUSAS DE NADIE",
+   "NOBODY'S AIRLOCKS"
   ],
   "subtitle": [
-   "¿Quién tiene derecho a saber dónde vives?",
-   "Who has the right to know where you live?"
+   "¿Quién tiene derecho a saber quién eres?",
+   "Who has the right to know who you are?"
   ],
   "tagline": [
    "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
   ],
   "fonts": {
+   "kicker": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
+   "title": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
    "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ],
    "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ]
   },
   "colors": {
    "kicker": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ],
    "subtitle": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ]
   },
   "title_max": 0.12,
@@ -101,42 +117,50 @@
   "src": "art_src/raw/escena-00-portada.png",
   "focus": 0.5,
   "accent": [
-   217,
-   161,
-   74
+   227,
+   154,
+   59
   ],
-  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
   "title": [
-   "LAS PUERTAS DE NADIE",
-   "NOBODY'S DOORS"
+   "ESCLUSAS DE NADIE",
+   "NOBODY'S AIRLOCKS"
   ],
   "subtitle": [
-   "¿Quién tiene derecho a saber dónde vives?",
-   "Who has the right to know where you live?"
+   "¿Quién tiene derecho a saber quién eres?",
+   "Who has the right to know who you are?"
   ],
   "tagline": [
    "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
   ],
   "fonts": {
+   "kicker": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
+   "title": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
    "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ],
    "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ]
   },
   "colors": {
    "kicker": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ],
    "subtitle": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ]
   },
   "title_max": 0.12,
@@ -150,42 +174,50 @@
   "src": "art_src/raw/escena-00-portada.png",
   "focus": 0.5,
   "accent": [
-   217,
-   161,
-   74
+   227,
+   154,
+   59
   ],
-  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
   "title": [
-   "LAS PUERTAS DE NADIE",
-   "NOBODY'S DOORS"
+   "ESCLUSAS DE NADIE",
+   "NOBODY'S AIRLOCKS"
   ],
   "subtitle": [
-   "¿Quién tiene derecho a saber dónde vives?",
-   "Who has the right to know where you live?"
+   "¿Quién tiene derecho a saber quién eres?",
+   "Who has the right to know who you are?"
   ],
   "tagline": [
    "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
   ],
   "fonts": {
+   "kicker": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
+   "title": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+    0
+   ],
    "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ],
    "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
     0
    ]
   },
   "colors": {
    "kicker": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ],
    "subtitle": [
-    217,
-    161,
-    74
+    227,
+    154,
+    59
    ]
   },
   "title_max": 0.12,

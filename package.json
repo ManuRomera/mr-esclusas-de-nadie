@@ -1,10 +1,9 @@
 {
-  "name": "mr-puertas-de-nadie",
+  "name": "mr-esclusas-de-nadie",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "srd": "node tools/srd.mjs",
     "arte": "python3 tools/arte.py gen && python3 tools/arte.py post",
     "audio": "python3 tools/audio.py",
     "datos": "python3 tools/ayudas.py && python3 tools/foundry.py",

@@ -1,17 +1,17 @@
 {
-  "MRP": {
+  "MRE": {
     "Importar": {
-      "Titulo": "Las puertas de nadie",
-      "Aviso": "¿Importar la aventura en este mundo? Se añadirán diarios, fichas, escenas y listas de audio en carpetas propias; no se toca nada de lo que ya tienes. Se usarán las fichas de las reglas de {reglas}.",
+      "Titulo": "Esclusas de nadie",
+      "Aviso": "¿Importar la aventura en este mundo? Se añadirán diarios, fichas, escenas y listas de audio en carpetas propias; no se toca nada de lo que ya tienes.",
       "Si": "Importar",
       "No": "Ahora no",
-      "Empieza": "Importando Las puertas de nadie…",
+      "Empieza": "Importando Esclusas de nadie…",
       "Hecho": "Aventura importada. Abre «00 · Cómo usar este módulo» para empezar.",
       "SinPack": "No se encuentra el compendio de la aventura."
     },
     "Ajustes": {
-      "piel": { "Name": "Piel «Las puertas de nadie» en fichas y tiradas", "Hint": "Da a las fichas, tarjetas de tirada y diálogos de dnd5e el aspecto del módulo (pizarra mojada y luz de vela). Sigue el tema claro u oscuro de Foundry." }
+      "piel": { "Name": "Piel «Esclusas de nadie» en fichas y tiradas", "Hint": "Da a las fichas, tarjetas de tirada y diálogos de Mothership el aspecto del módulo (acero, luz de sodio y el piloto rojo de la cámara). Sigue el tema claro u oscuro de Foundry." }
     },
-    "DescripcionMundo": "Esta noche la Guardia ha forzado la puerta del laberinto, y cada refugio vuelve a casa de quien más busca a quien vive en él. ¿Quién tiene derecho a saber dónde vives? Una aventura de D&D 5.ª para nivel 1-3."
+    "DescripcionMundo": "Despiertas en una celda de seis escotillas, con un número cosido en la manga. Los módulos de la Tolva cambian de sitio y cada uno trae una elección que cuesta. ¿Quién tiene derecho a saber quién eres? Una aventura de Mothership para una sesión."
   }
 }

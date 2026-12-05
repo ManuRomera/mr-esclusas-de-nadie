@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arte propio de MR- Las puertas de nadie (patrón de mr-reputacion-castineira/tools/arte.py).
+"""Arte propio de MR- Esclusas de nadie (patrón de mr-reputacion-castineira/tools/arte.py).
 Escenas vacías 16:9, figuras de cuerpo entero con alfa (retrato y ficha redonda) y fondos de ayudas sin texto.
 Genera con Codex CLI (image_gen), reanudable: salta lo que ya está en art_src/raw.
 Uso: python3 tools/arte.py gen [--only a,b] [--jobs 2]   |   python3 tools/arte.py post [--only a,b]"""
@@ -12,46 +12,46 @@ R = Path(__file__).resolve().parent.parent
 RAW = R / "art_src" / "raw"
 sys.path.insert(0, "/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca")
 
-ESTILO = ("Art direction for the whole series: painterly storybook fantasy illustration for adults, textured gouache and oil, "
-          "a rain-soaked old Atlantic port city of granite, slate roofs and wax-candle light, late-medieval clothing and furniture. "
-          "Muted palette of wet slate blue, granite grey and warm candle amber, soft volumetric light, intimate and melancholic, quiet. "
-          "Magical but grounded: everything inside the hidden refuges is tied, strapped or bolted down because the rooms turn. "
+ESTILO = ("Art direction for the whole series: gritty used-future industrial science fiction illustration, painterly and textured, late-1970s/1980s film look. "
+          "A debtors' prison built inside an orbital ice-and-salt refinery: cramped cube-shaped steel modules with a heavy round hatch on each of their six faces, "
+          "mounted on rotating docking couplers; scuffed paint, stencilled serial numbers, condensation, cable bundles, fluorescent tubes and one small red camera light in every room. "
+          "Muted palette of cold steel grey, sodium orange and warning red, with harsh practical light. Corporate, bureaucratic and quietly oppressive, not monstrous. "
           "One coherent style across the series. Do not draw any readable text, letters, numbers, logos or watermarks.")
 
+ESCENAS_HECHAS = []
 ESCENAS = {
-    "00-portada": "Inside a small cube-shaped room of grey granite with a wooden door on every face: four walls, one in the ceiling and one in the floor. The ceiling door hangs open and a long dark wet braid of hair dangles down through it into the candlelit room; rain light from above. Dramatic, mysterious, beautiful key art, low angle looking up.",
-    "01-seis-puertas": "Inside a small cube-shaped room of grey granite, four paces wide, with a plain wooden door set in every face: one in each of the four walls, one in the ceiling and one in the floor (seen in perspective). A small hand-carved mark above each lintel. A single candle in an iron cage bolted to the wall. Seen from eye level. Empty.",
-    "02-el-hueco": "A vast dark shaft between floating stone rooms: granite cubes drift and grind against each other like millstones in the darkness, some with open doorways glowing warm candle light, one doorway of a kitchen with an oven glow drifting below, cold wind, dust falling, a sense of vertigo. No people.",
-    "03-dormitorio": "A modest bedroom in a granite town house at night: rain streaming down a small leaded window, an unmade double bed with wool blankets, a chest, a crucifix-free plain wall with a nail, a single worn woman's left boot standing on the threshold of the door. Candle light. Empty.",
-    "04-cuarto-amaro": "A small sickroom at night: a narrow bed with a wooden rail for an old man, blankets, a chair beside the bed with two clay cups on it, bottles of medicine and camphor on a shelf, a basin, a door ajar to a dark corridor. Warm dim light. Empty.",
-    "05-cocina": "A hidden cosy kitchen refuge with stone walls and a wooden door on every wall and one in the ceiling and floor: a bread oven glowing, a table bolted to the floor set for two with bowls tied by cords, cups hanging on strings, pots strapped to the wall, a narrow bed with leather straps in a corner, a basket with half a loaf by one door. Empty.",
-    "06-salas-polvo": "A long-abandoned hidden stone room with wooden doors on every face: furniture covered by grey dust sheets, a hat on a coat stand nailed to the floor, a thick layer of dust on the floor showing old barefoot footprints overlaid by fresh hobnailed boot prints and big dog paw prints crossing to another door. Cold grey light. Empty.",
-    "07-sala-cuerdas": "A hidden stone room used as a home for a mother and children: laundry hung on ropes from wall to wall, three straw mattresses tied to the floor, a small wooden rocking horse tied with a cord, a washtub strapped down, doors on every face. Soft candle light. Empty.",
-    "08-imprenta": "A hidden printer's workshop inside a stone room: an old wooden hand press bolted to the floor, printed sheets hung to dry on lines across the room, type cases with lids and little iron bolts, ink pots on cords, ink drips on the floor, doors on every face. Warm lamp light. Empty.",
-    "09-gozne": "The only round room of a magical labyrinth: a circular granite chamber, the floor worn smooth in a circle by generations of feet, two tall doors facing each other: one of dark oak held ajar by an iron crowbar wedged in the gap with rainy lantern light beyond, the other door smooth with no handle and no keyhole, faintly glowing at its edges. Empty.",
-    "10-patio-cereria": "The back yard of a wax chandlery in a granite port city at night in heavy rain: stacked crates of candles and wax, lanterns hanging, puddles, a back door forced open with an iron crowbar, wet cobblestones. Empty, no people.",
-    "11-sala-mesa": "An empty hidden stone room with doors on every face, swept clean: a simple wooden table with four mismatched chairs around it in the middle, a candle on the table, dust on the floor with fresh footprints of several people. Warm and hopeful. Empty.",
+    "00-portada": "Key art: a long corridor of identical cube cells seen from inside one open round hatch, each cell slightly rotated on its coupler, rows of small red camera lights receding into the distance, a single prison uniform sleeve with a sewn number patch in the foreground hanging from a hook, cold and immense.",
+    "01-celdas": "A tiny cube prison cell in the evaluation sector: six round hatches, one on each face including floor and ceiling, a fold-down bunk bolted to one wall, a ration slot, an emergency intercom panel with a grille, a ceiling camera with a red light, everything slightly tilted as if the room had just rotated.",
+    "02-esclusa": "A cramped airlock cube with two big hatch wheels mounted three metres apart on opposite walls, so two people must turn them at once from inside; red rotating warning beacon, pressure gauges, a thin dirty mattress on the floor with something hidden under it, the far hatch leading to a brighter normal prison block.",
+    "03-colada": "An industrial prison laundry inside a steel cube: rows of big front-loading industrial washing machines, drying lines with grey prison uniforms, steam, a small three-seat transfer capsule docked in one round hatch with its door open and a lever beside it.",
+    "04-puesto": "A guard post module: a desk with a wall of small monitors showing grainy black and white views of cells, an intercom microphone on a gooseneck, a clipboard and a printed admissions list, a coffee flask, a barred hatch, the screens casting blue light.",
+    "05-galera": "A prison galley module: an induction hob, steel counters, stacked sealed ration packs counted out in rows, a paper guard register book open on a lectern, a single folding table, harsh fluorescent light.",
+    "06-enfermeria": "A small prison infirmary module: one hospital bed with a thin blanket, a patient monitor on an arm, a wall rack with a single medical oxygen cartridge left, empty clips for the others, disinfectant bottles, clean cold light.",
+    "07-aislamiento": "An isolation cell module with padded quilted walls stained with age, papers scattered all over the floor, a broken ceiling camera hanging by its cable with its lens cracked and no light, dim and quiet.",
+    "08-control": "The evaluation control module: a curved wall of many screens showing cell feeds and abstract charts of scores, a central terminal desk with a keyboard, a server rack with blinking lights, a cot in the corner, one heavy fixed door with a small window that does not rotate.",
+    "09-mesa": "A prison mess hall table seen at the end of a long shift: a long steel table with bolted benches and one extra mismatched chair at its head, empty trays, a single ration pack in the middle, a small porthole in the wall showing the curve of a planet and the dark of space.",
 }
 
 FIGURAS = {
-    "sabina": "Sabina Lauro, woman of about 35, pale tired face, a long thick dark braid wet with rain, plain grey wool dress and dark shawl, one boot on her right foot and a stockinged left foot, holding her other boot in her hand, wary eyes.",
-    "teo": "Teo Lauro, lanky young man of about 28, curly brown hair, shirtsleeves and a worn waistcoat soaked with rain, scraped hands, anxious gentle face.",
-    "damian": "Damián Ferro, big broad-shouldered man of about 45, cropped greying beard, tired heavy face, linen nightshirt and work trousers, barefoot, holding a small worn woman's leather boot in his large hands.",
-    "amaro": "Amaro Lauro, frail old man of about 75, white stubble, linen nightshirt, a wool blanket over his shoulders, leaning on a walking stick.",
-    "nuno": "Nuno Abrantes, small bald printer of about 55, round spectacles, ink-blackened fingers, leather apron under a long dark coat with a lumpy lining, holding a composing stick.",
-    "ines": "Captain Inês Calvo of the City Guard, woman of about 40, short cropped dark hair, stern composed face, slate-blue tabard over a steel breastplate, oilskin rain cape, sword at the hip, holding a lantern.",
-    "baltasar": "Sergeant Baltasar Pires of the City Guard, stocky man of about 50, grey moustache, chewing a liquorice root, slate-blue tabard and leather jerkin, a satchel of iron wedges and a coil of rope over his shoulder, a short spear.",
-    "guardia": "A City Guard soldier, slate-blue tabard over mail, oilskin rain cape, spear and round shield, wet from the rain.",
-    "mastin": "A huge grey mastiff guard dog with a studded leather collar, standing, alert.",
-    "marta": "Marta Rebelo, laundress of about 30, sleeves rolled up, strong reddened hands, headscarf, holding a cloth bundle, protective and tense.",
-    "hijos": "Two small children of about five and seven, a girl and a boy, holding hands, in patched wool clothes, the boy holding a wooden toy horse on a cord.",
-    "lino": "Lino Mota, gaunt young man of about 27 recently out of prison, shaved head, threadbare clothes, carrying a rush-seat wooden chair on his back.",
+    "teo": "Teo, a friendly young man of about 30 in a worn grey prison uniform with a number patch on the sleeve, open approachable face, slightly crooked smile, sleeves rolled up, a faint small scar behind one ear where an implant is.",
+    "ines": "Inês Calvo, head of the prison guard, a tired dry woman of about 50 in a dark blue guard uniform with a headset and a tablet, short grey hair, stern but not cruel.",
+    "lino": "Lino Mota, a burly dockworker in his 40s in a grey prison uniform with a number patch, a joking grin, big scarred hands, shaved head.",
+    "bento": "Bento Sá, a lean quiet dockworker in his 50s in a grey prison uniform with a number patch, grey stubble, serious eyes, arms crossed.",
+    "marta": "Marta, a mother in her mid 30s in a grey prison uniform with a number patch, hair tied back, worried calm face, one hand reaching down protectively.",
+    "hijos": "Two children aged about 7 and 10 in small grey prison uniforms with number patches, holding hands, the younger one hiding behind the older.",
+    "damian": "Damián Ferro, a night prison guard in his 40s in a dark blue guard uniform, neatly groomed, polite pleasant smile, holding his cap politely in front of him; something slightly unsettling about how tidy he is.",
+    "sabina": "Sabina, a practical woman of about 30 in a grey prison uniform with a number patch, sleeves rolled, short hair, wary eyes looking sideways towards an exit, a folded paper contract in her hand.",
+    "amaro": "Amaro, a frail old man in his late 70s in a grey prison uniform with a number patch, thin, a nasal oxygen tube, laughing while coughing.",
+    "nuno": "Nuno Abrantes, a wiry nervous man in his 40s in a grey prison uniform with a number patch, ink-stained fingers, clutching a bundle of papers against his chest, quick suspicious eyes.",
+    "guardia": "A prisoner transfer guard in a dark blue armoured guard uniform with a helmet and visor, a stun baton and a holstered sidearm, anonymous and professional.",
 }
 
 AYUDAS = {
-    "orden": "A single old official paper document of the city prison: an aged vellum sheet with a red wax seal at the bottom, ornate printed border, empty space for text, ink stains, slightly crumpled, lying flat seen from above, filling the frame. Absolutely no text or letters at all.",
-    "nota": "A small torn scrap of cheap grey paper, slightly wet from rain, folded twice and unfolded, lying flat seen from above, filling the frame. Absolutely no text or letters.",
-    "tarjeta": "A wide card of thick cream paper with a simple engraved border of six small doors at the corners and edges, slight wear, lying flat seen from above, filling the frame. Absolutely no text or letters.",
+    "formulario": "A single sheet of cheap off-white corporate form paper with a thin orange header band at the top, a thin rule at the bottom and otherwise a large plain empty area, slight creases and a staple mark in a corner, lying flat seen from above, filling the frame. No boxes, no grid, no lines. Absolutely no text, letters or numbers.",
+    "contrato": "A single blank page of thin, slightly yellowed contract paper with a faint coffee ring near the lower corner, soft creases and a punched hole margin on the left, lying flat seen from above, filling the frame. The page is plain and empty. Absolutely no text, letters, numbers or printed lines.",
+    "nota": "The blank back of a sheet of cheap printer paper, crumpled and smoothed out again, smudged with graphite fingerprints, lying flat seen from above, filling the frame. Absolutely no text or letters.",
+    "pantalla": "A cold green-and-amber CRT style computer terminal screen, seen straight on, filling the frame, with an empty dark panel, faint scanlines, thin frame lines dividing it into a few empty boxes. Absolutely no text, letters, numbers or logos.",
+    "tarjeta": "A laminated grey corporate information card with rounded corners, a thin warning-red stripe at the top and hazard chevrons along the bottom edge, slightly scratched, lying flat seen from above, filling the frame. Absolutely no text, letters or numbers.",
 }
 
 TAM = {"escena": "1536x1024", "figura": "1024x1536", "ayuda": "1024x1536"}
@@ -71,7 +71,7 @@ def valida(p, size):
 
 def uno(tipo, clave, desc, modelo):
     out = f"art_src/raw/{tipo}-{clave}.png"; size = TAM[tipo]
-    if tipo == "escena" and clave != "00-portada":
+    if tipo == "escena" and "portada" not in clave:
         extra = " EMPTY location: absolutely no characters, no people, no bodies, no silhouettes of people."
     elif tipo == "figura":
         extra = " Full body, standing, whole figure visible from head to feet, isolated on a fully transparent background (real alpha channel), no floor, no shadow plane."

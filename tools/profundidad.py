@@ -19,7 +19,7 @@ R = Path(__file__).resolve().parent.parent
 ESC = R / "assets" / "escenas"
 DEP = R / "art_src" / "profundidad"
 OUT = R / "assets" / "primer-plano"
-MOD = "mr-puertas-de-nadie"
+MOD = "mr-esclusas-de-nadie"
 
 # escena -> lista de (zona [(x,y)…] en fracciones de la imagen, punto de suelo detrás del objeto (x,y), margen relativo,
 #   margen negativo = umbral fijo, sin la recta del suelo (zonas sin suelo libre: sillas tras una mesa, la camilla, las estatuas…);
@@ -27,14 +27,7 @@ MOD = "mr-puertas-de-nadie"
 #   base = altura (fracción) del borde delantero del objeto sobre el suelo; 1.0 si llega al borde inferior de la imagen.
 #   Lo que queda bajo la base no se recorta (es suelo de delante) y es la línea que ordena las fichas: pies por encima = detrás)
 PRIMER_PLANO = {
-    "03-dormitorio": [([(0, 0.55), (0.42, 0.55), (0.42, 1), (0, 1)], (0.6, 0.8), 0.05, 1.0)],
-    "04-cuarto-amaro": [([(0, 0.55), (0.42, 0.55), (0.42, 1), (0, 1)], (0.6, 0.85), 0.05, 1.0)],
-    "07-sala-cuerdas": [([(0, 0.6), (0.5, 0.6), (0.5, 1), (0, 1)], (0.55, 0.8), 0.05, 1.0)],
-    "08-imprenta": [([(0, 0.72), (0.3, 0.72), (0.3, 1), (0, 1)], (0.45, 0.85), 0.05, 1.0),
-                    ([(0.78, 0.75), (1, 0.75), (1, 1), (0.78, 1)], (0.7, 0.85), 0.05, 1.0)],
-    "10-patio-cereria": [([(0, 0.55), (0.25, 0.55), (0.25, 1), (0, 1)], (0.4, 0.8), 0.05, 1.0),
-                         ([(0.68, 0.82), (1, 0.82), (1, 1), (0.68, 1)], (0.6, 0.85), 0.05, 1.0)],
-    "11-sala-mesa": [([(0.2, 0.45), (0.65, 0.45), (0.65, 0.98), (0.2, 0.98)], (0.45, 0.6), -0.05, 0.98)],
+    "04-puesto": [([(0.0, 0.74), (1.0, 0.74), (1.0, 1.0), (0.0, 1.0)], (0.72, 0.76), -0.05, 1.0)],
 }
 
 
@@ -96,7 +89,7 @@ def recorte(solo=None):
     OUT.mkdir(parents=True, exist_ok=True)
     js = R / "content" / "primer-plano.json"
     datos = json.loads(js.read_text()) if js.exists() else {}
-    datos = {k: v for k, v in datos.items() if isinstance(v, list)}   # fuera el formato de la 1.2.0 (una ruta por escena)
+    datos = {k: v for k, v in datos.items() if isinstance(v, list) and k in PRIMER_PLANO}   # solo escenas vigentes
     for img, objetos in PRIMER_PLANO.items():
         if solo and img not in solo: continue
         for viejo in list(OUT.glob(f"{img}-*.webp")) + [OUT / f"{img}.webp"]:

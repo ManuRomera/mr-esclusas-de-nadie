@@ -1,153 +1,160 @@
 {
  "musica": [
   {
-   "clave": "seis-puertas",
-   "titulo": "Penumbra",
-   "autor": "Scott Buckley (scottbuckley.com.au)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/07/Penumbra.mp3"
-  },
-  {
-   "clave": "hueco",
-   "titulo": "Katabasis II",
-   "autor": "Scott Buckley (scottbuckley.com.au)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3"
-  },
-  {
-   "clave": "casa-damian",
-   "titulo": "Home Was You",
-   "autor": "Scott Buckley (scottbuckley.com.au)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/07/HomeWasYou.mp3"
-  },
-  {
-   "clave": "cocina",
-   "titulo": "Winter Waltz",
-   "autor": "Scott Buckley (scottbuckley.com.au)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/11/WinterWaltz.mp3"
-  },
-  {
-   "clave": "polvo",
-   "titulo": "Unraveling",
-   "autor": "Scott Buckley (scottbuckley.com.au)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3"
-  },
-  {
-   "clave": "cuerdas",
-   "titulo": "Teller of the Tales",
+   "clave": "portada",
+   "titulo": "Black Vortex",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Black%20Vortex.mp3"
   },
   {
-   "clave": "imprenta",
-   "titulo": "Midnight Tale",
+   "clave": "celdas",
+   "titulo": "Lightless Dawn",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midnight%20Tale.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3"
   },
   {
-   "clave": "gozne",
-   "titulo": "Katabasis I",
-   "autor": "Scott Buckley (scottbuckley.com.au)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_I.mp3"
-  },
-  {
-   "clave": "patio",
-   "titulo": "This House",
+   "clave": "esclusa",
+   "titulo": "Nerves",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/This%20House.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nerves.mp3"
+  },
+  {
+   "clave": "colada",
+   "titulo": "Wounded",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wounded.mp3"
+  },
+  {
+   "clave": "puesto",
+   "titulo": "Long Note Two",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Two.mp3"
+  },
+  {
+   "clave": "galera",
+   "titulo": "Aftermath",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aftermath.mp3"
+  },
+  {
+   "clave": "enfermeria",
+   "titulo": "At Rest",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/At%20Rest.mp3"
+  },
+  {
+   "clave": "aislamiento",
+   "titulo": "Shadowlands 5 - Antechamber",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shadowlands%205%20-%20Antechamber.mp3"
+  },
+  {
+   "clave": "control",
+   "titulo": "Long Note Three",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Three.mp3"
   },
   {
    "clave": "epilogo",
-   "titulo": "Angevin",
+   "titulo": "Lost Time",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3"
   },
   {
    "clave": "motivo-tension",
-   "titulo": "Final Count",
+   "titulo": "Anxiety",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Final%20Count.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anxiety.mp3"
   },
   {
    "clave": "motivo-combate",
-   "titulo": "Volatile Reaction",
+   "titulo": "The Complex",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Complex.mp3"
   },
   {
    "clave": "motivo-melancolia",
-   "titulo": "Sad Trio",
+   "titulo": "Heart of Nowhere",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20Nowhere.mp3"
   }
  ],
  "biblioteca": [
   {
-   "clave": "lluvia",
-   "titulo": "Lluvia suave",
-   "autor": "NASA",
-   "licencia": "Public domain",
-   "origen": "https://commons.wikimedia.org/wiki/File:Listening_to_Raindrops_(1035382_-_drizzle_loop).mp3"
-  },
-  {
-   "clave": "corriente",
-   "titulo": "Cripta / corriente de aire helada",
+   "clave": "ventilacion",
+   "titulo": "Estación espacial (soporte vital y ventilación)",
    "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
    "licencia": "CC0 1.0",
    "origen": "Local (ffmpeg)"
   },
   {
-   "clave": "viento",
-   "titulo": "Viento",
-   "autor": "NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaero",
-   "licencia": "Public domain",
-   "origen": "https://commons.wikimedia.org/wiki/File:Perseverance_rover%27s_SuperCam_records_wind_on_Mars.oga"
+   "clave": "maquinas",
+   "titulo": "Nave espacial (zumbido de motor)",
+   "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
+   "licencia": "CC0 1.0",
+   "origen": "Local (ffmpeg)"
   },
   {
-   "clave": "horno",
-   "titulo": "Hoguera / chimenea",
-   "autor": "Glaneur de sons",
-   "licencia": "CC BY 3.0",
-   "origen": "https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg"
+   "clave": "casco",
+   "titulo": "Casco profundo / submarino",
+   "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
+   "licencia": "CC0 1.0",
+   "origen": "Local (ffmpeg)"
   },
   {
-   "clave": "reloj",
-   "titulo": "Reloj (tic-tac)",
-   "autor": "LA2",
-   "licencia": "Public domain",
-   "origen": "https://commons.wikimedia.org/wiki/File:LA2_kitchen_clock.ogg"
-  },
-  {
-   "clave": "puerta",
-   "titulo": "Puerta chirriando",
+   "clave": "sirena",
+   "titulo": "Alarma / sirena",
    "autor": "stephan",
    "licencia": "Public domain",
-   "origen": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg"
+   "origen": "https://commons.wikimedia.org/wiki/File:Alarm_or_siren.ogg"
   },
   {
-   "clave": "campana",
-   "titulo": "Campana",
-   "autor": "qubodup",
-   "licencia": "CC0",
-   "origen": "https://commons.wikimedia.org/wiki/File:Bell-ring.flac"
+   "clave": "escotilla",
+   "titulo": "sfx100v2 door 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx-2"
   },
   {
-   "clave": "golpe-metal",
-   "titulo": "Espada / choque metálico",
-   "autor": "Gravity Sound",
-   "licencia": "CC BY 4.0",
-   "origen": "https://commons.wikimedia.org/wiki/File:Sword_Clash_(Gravity_Sound).mp3"
+   "clave": "rieles",
+   "titulo": "metal 12",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "clave": "volante",
+   "titulo": "sfx100v2 metal 03",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx-2"
+  },
+  {
+   "clave": "interfono",
+   "titulo": "switch 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "clave": "pitido",
+   "titulo": "Menu Select 00",
+   "autor": "Little Robot Sound Factory (littlerobotsoundfactory.com)",
+   "licencia": "CC-BY 3.0",
+   "origen": "https://opengameart.org/content/sci-fi-sound-effects-library"
   },
   {
    "clave": "latido",
@@ -155,38 +162,28 @@
    "autor": "Huckelberry A. Finne",
    "licencia": "Public domain",
    "origen": "https://commons.wikimedia.org/wiki/File:Infant_Heartbeat.ogg"
+  },
+  {
+   "clave": "papeles",
+   "titulo": "paper 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "clave": "disparo",
+   "titulo": "shot 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx"
+  },
+  {
+   "clave": "golpe",
+   "titulo": "sfx100v2 hit 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx-2"
   }
  ],
- "freesound": [
-  {
-   "clave": "piedra",
-   "id": "844329",
-   "autor": "NahuelMartinez",
-   "titulo": "Stone Slab Door Grinding - Heavy Rock Scrape (Mono)"
-  },
-  {
-   "clave": "perro",
-   "id": "440866",
-   "autor": "v23",
-   "titulo": "Angry big dog barking - Close [d15].wav"
-  },
-  {
-   "clave": "martillo",
-   "id": "475416",
-   "autor": "o_ciz",
-   "titulo": "Metal hit_1(sword, hammer, blacksmith).wav"
-  },
-  {
-   "clave": "imprenta",
-   "id": "637769",
-   "autor": "kyles",
-   "titulo": "printing press spinning wheel.flac"
-  },
-  {
-   "clave": "portazo",
-   "id": "389811",
-   "autor": "krnash",
-   "titulo": "Wooden Door Slamming Open.wav"
-  }
- ]
+ "freesound": []
 }

@@ -2,23 +2,26 @@
 
 ## How to use this module {guia}
 
-*Nobody's Doors* is a one-session adventure, about two hours long, for four characters of levels 1 to 3 in Dungeons & Dragons 5th edition. It works the same with the 2014 and the 2024 rules: the module checks which rules your world uses and imports the matching stat blocks.
+*Nobody's Airlocks* is a **single 3-4 hour session** for **Mothership 1st edition** and three to five crew members made by the players. There is no monster. The characters wake up as prisoners in the Hopper, the debtors' prison of an orbital refinery, and finding out who put them there and why is the game. Every module of the prison puts a choice in front of them that costs something real.
+
+It is a game of **choices**, not of surviving a creature. Tell the table before you start.
 
 ### What's inside
 
-- **The whole adventure as journals**, scene by scene, with read-aloud text in boxes and every roll linked: one click requests the check or save at its DC.
-- **Twelve illustrated scenes**, left empty so you can place figures on them. Foreground objects hide whoever walks behind them.
-- **The non-player characters** with portraits and full-body figures, built on SRD stat blocks (5.1 for 2014, 5.2 for 2024).
-- **Five handouts** as images ready to show: the transfer order, the sergeant's orders, the note, the rules of the doors and the "Which door were you opening?" table.
-- **Soundtrack and sound effects**, in playlists.
+- **The whole adventure in journals**, module by module, with read-aloud text in boxes and the rolls and saves for each moment.
+- **Ten illustrated scenes**, empty, to place figures on.
+- **The prisoners, the guard and the evaluator** with portraits and figures, on Mothership creature sheets.
+- **Six handouts** as images, among them the admission order and the Hopper Profile screen.
+- **The evaluation records** as blank pages you fill in during play with what each crew member does (journal 13).
+- **A soundtrack, ambiences and effects**, in playlists.
 
 ### With MR- Dirección
 
-If **MR- Dirección** is active, its bar comes ready: each scene brings its music, its effects (doors, grinding stone, the dog, the hammer, the press), its figures and its handouts, and the reading button opens the right page. The **motifs** (tension, combat, melancholy) crossfade the music. Two clocks are set up, **The Return** and **The Turn**, and the milestones are what the table needs to learn to reach the ending.
+The bar comes set up: each scene has its music, effects, figures and handouts, and the reading button opens the right page. There are two clocks, **Re-docking cycle** and **Pressure**, and the milestones are what the table learns about who put them there.
 
 ### Where to start
 
-Read **01 · Before you play** in full; it takes ten minutes. After that, each journal is a scene: the title says where it happens, the box says what to read aloud and the notes say what the people there know.
+Read **01 · Before you play** in full; it takes fifteen minutes. Keep journal **13 · Evaluation records** open: you will fill it in as you play, and at the end it is read aloud.
 
 ## Credits and licences {creditos}
 
@@ -28,494 +31,524 @@ Read **01 · Before you play** in full; it takes ten minutes. After that, each j
 
 ## What it's about {de-que-va}
 
-Four strangers open four ordinary doors in the city at the same moment and fall, each through their own, into a maze of hidden rooms where people who ran away now live. Tonight the Watch has forced a way in, and the maze has begun to return every room to the house of whoever most wants to find the person living in it.
+The crew wake up each in a cell: a steel cube with a hatch on every face, a camera with its red light on and a number sewn on their sleeve. They are in the **Hopper**, the debtors' prison of **Exchange Station**, an ice-and-salt refinery in orbit. Nobody has told them why.
 
-The adventure asks one question, and the table answers it: **who has the right to know where you live?**
+The Hopper changes shape. Its modules undock and dock again somewhere else, and what used to open onto a corridor now opens onto an airlock. In every module there are real prisoners, with real debts, and a choice someone has to pay for: two who stay behind turning a wheel, three seats in a capsule, one oxygen cartridge.
 
-:: What nobody says out loud
-:: Everything in this story is an address and who keeps it. The captain is looking for a printer; a husband is looking for his wife; the spell looks, for each person in hiding, for whoever most wants to find them. The people in hiding look for nobody: they cook, they print, they hang out the washing.
+:: The question of the game
+:: Who has the right to know who you are?
+:: The Company does not want anyone's address. It wants to know how each person chooses when the hatch closes, and to sell it.
 
-## What really happened {lo-que-paso}
+## What happened {lo-que-paso}
 
-1. Generations ago, a sorceress who signed her work **Nobody** built refuges between the rooms of the city. Each is reached through a **borrowed door**: an ordinary door that, opened a certain way, leads to the refuge. Over the lintel of each room she carved her mark, a small open door. Among people who need to hide, the saying is "knocking on nobody's door".
-2. Seven years ago, **Sabina Lauro** wounded her husband, **Damián Ferro**, so she could get out of his house. She was jailed for it.
-3. Weeks later, **Nuno Abrantes**, a printer, forged forty transfer orders and got forty prisoners out of jail, Sabina among them. They vanished into the refuges. Each order carries one prisoner's name and, beneath it, the receipt signatures of three porters from the salt warehouse: **Rui Calvo, Lino Mota and Bento Sá**. Nuno wrote those signatures himself.
-4. The three porters went to jail as accomplices. Rui died there of fever three winters ago, aged nineteen. Lino and Bento are still inside.
-5. Since then Sabina has lived in a refuge that is a kitchen. Her brother **Teo** visits her every week. He also visits their father, **Amaro**, who has lived in Damián's house since Sabina disappeared and can barely get up now: Damián looks after him. Teo has never told either of them that he sees the other.
-6. The captain of the Watch, **Inês Calvo**, is Rui's sister. She has spent seven years after Nuno. A year ago she arrested one of the forty, who, in exchange for not going back to her cell, told her the rules of the refuges, where the chandlery door was and what happens if it is forced.
-7. **Tonight** Inês forced, with an iron bar, the oak door that leads to the centre of the maze, in a chandlery yard. The spell answered by pulling in every entrance at once: anyone crossing a borrowed door at that moment fell inside. That is how the characters arrive, and how Sergeant **Baltasar Pires** arrives too, with two guards and a dog, who were coming in through a laundry door.
-8. And **the Return** began: each refuge is being dragged to the house of whoever most wants to find the person living in it, and sticks to it by one door. Sabina's kitchen is heading for Damián's bedroom. Nuno's print shop, for the captain's guardhouse.
+1. **Decades ago**, an engineer of whom only the nickname remains, NOBODY, welded clandestine modules between the station's bulkheads: six-hatch cubes on rotating couplers. The Exchange Port Company built its debtors' prison on top of them: the Hopper.
+2. **Four years ago**, the Human Resources division turned the Hopper into a product: the **Hopper Profile**. It puts prisoners in real limit situations, records what they do and sells each one's profile to insurers and contractors.
+3. To make it legal, **every contract on the station carries clause 31.4**: whoever defaults accepts a "behavioural evaluation in a controlled environment".
+4. **This week**, each crew member defaulted for a reason (handout 2). **72 hours ago** they were sedated in their cabins and transferred to the Hopper with an order signed "BE-7": Behavioural Evaluation, section 7.
+5. **The evaluator is inside.** Teo looks like a friendly prisoner who knows the corridors and helps them. He works for the Company: he sets up the situations, records them with an implant behind his ear and pushes them to choose, never towards one side. He is three evaluations short of clearing his own debt.
+6. **The other prisoners are real.** Lino and Bento, Marta and her children, Sabina, Amaro, Nuno: people with real debts, inside the same product. None of them knows they are being recorded.
+7. **Tonight** the crew's profile closes. They already have a buyer. When the cycle ends, the bid is awarded and guards come for them.
 
 ## The forces {fuerzas}
 
-**The Return.** It wants nothing: it pushes. Every few minutes another refuge sticks to a house in the city. It can move rooms even with a door held open by hands or by rope, turn a room by force, and open a refuge door onto a house, with its rain and its noise. It cannot move the centre of the maze (the Hinge) or a door held with iron. You hear it: grinding stone, falling dust, rain bursting in through a door that a minute ago led to another room. Only one thing stops it: opening both doors of the Hinge at once.
+**Behavioural Evaluation (the Company).** It never appears in person: it is the PA system, the cameras and the cycle. It wants a complete profile of every crew member: five situations.
 
-**The Watch.** Inês knows the rules. Outside, in the chandlery yard, she waits with six guards and a mastiff; she has more people in her guardhouse, where the print shop will stick. Inside goes Sergeant Baltasar with two guards, the dog, a bag of iron wedges and written orders. The Watch can fix doors with iron and wait wherever each refuge will stick. It cannot come in in force until the Hinge turns, and it cannot open the turning door: it has no handle on the Hinge side and only opens when pushed from inside the maze. The oak door Inês forced leads to the Hinge and nowhere else. That is why she needs someone inside.
+- **It can:** re-dock modules; cut the air or the lights; put food or objects wherever a choice is needed.
+- **It can't:** lie in the data (the product is worth something because it is real); see what happens in isolation, where the camera is broken.
+- **It perceives:** everything that happens in front of a camera or in front of Teo.
 
-Inês kills no one unarmed and lets no guard of hers do it. She wants a judge.
+**Teo.** He has no cell: he sleeps in control. His name is on no prisoner list. He helps for real, because the best profiles come from prisoners who trust. He puts both ways out in front of them and waits. If he is found out before the end, he doesn't fight: he bargains. "I'll get you out if you let me finish."
 
-**Damián.** Helps. Asks. Follows Sabina two steps behind. Does not lie about anything he is asked.
+**Inês Calvo, head of the guard.** She believes she runs an ordinary prison. To her, the BE-7 admissions are Human Resources transfers that are none of her business. She answers from any emergency intercom in the cells. If they show her evidence, she changes sides.
+
+**The Hopper.** The **Re-docking cycle** clock (@Pag[reacoplamiento]{journal 09}).
 
 ## Content and safety {contenido}
 
-The story touches on **domestic violence (in the past)**, prison and a death in custody. It is written in ellipsis: Damián never raises a hand on stage and nobody describes what he did; you see it in how Sabina keeps her distance. The adventure does not ask the table to forgive or to condemn Damián, and Sabina does not have to speak to him if she doesn't want to.
+- Confinement, surveillance and sedation without consent.
+- Past intimate-partner violence, in ellipsis: Damián and Sabina. It is never described.
+- Children in danger, in the laundry. No child dies on screen.
+- Death of crew members by vacuum.
+- **Each crew member's evaluation record** is read aloud at the end and judges their character. Warn about this in session zero, and let each player say whether they would rather read it silently.
 
-Say so before you start and use your table's safety tools. If someone would rather avoid the subject, Damián can be an older brother who kept her shut in the house: the story works the same.
+## The crew {pjs}
 
-## The player characters {pjs}
+The players make them, with the normal Mothership rules. Their gear stayed in their cabins: they start with the grey prison uniform and whatever they were wearing.
 
-Any character of level 1 to 3 will do. Before you start, each player chooses (or rolls 1d6) **which door they were opening** when they fell. No two players may share one. Show handout 5.
+Each player rolls 1d6 (no repeats) for **why they defaulted this week**. Show them handout 2. What they roll is what the Company knows about them, and what it will measure:
 
-| d6 | The door | What it brings inside |
+| d6 | Why you defaulted | They watch you for |
 |---|---|---|
-| 1 | **Your own front door.** Someone who lives with you was lending it without your knowing. | In one room you'll find something of theirs hanging on a nail: a scarf, a coat, a key. That person has a refuge here. Do you look for them, or let them hide from you too? |
-| 2 | **A street doorway**, sheltering from the rain, next to the chandlery. | You saw the Watch waiting in the yard with an iron bar, and a sergeant with two guards and a dog go into a laundry. You know how many they are and where they wait. |
-| 3 | **The guardhouse.** You serve in the Watch, or did. Inês is your captain. | Around the middle, a note from the sergeant reaches you under a door. |
-| 4 | **The court clerks' office.** You copy papers for the judges. | You know the case of the forty and the three porters, and you can tell a forged order. You know what a paper is worth before a judge. |
-| 5 | **The salt warehouse.** You worked there. | You knew Rui, Lino and Bento. They were your workmates. |
-| 6 | **The vestry of a temple** that hides people. | You know Nobody's mark and the saying. You have helped someone disappear and don't know if you did right. |
+| 1 | You paid for someone's treatment. | what you would do for someone you love |
+| 2 | You refused to sign a double shift at dock 7 and lost a month's pay. | whether you obey |
+| 3 | You reported a safety fault and were sanctioned. | whether you talk |
+| 4 | You gambled and lost. | how much you risk |
+| 5 | You hid someone wanted in your cabin and were fined. | who you protect |
+| 6 | Your pay was stolen and you didn't report it. | what you do to whoever screws you |
 
-:: What rubs against them before the end
-:: Use them when they fit, one or two, not all.
-:: **Door 1:** the object on the nail, in the dust rooms or the room of ropes.
-:: **Door 3:** the sergeant's note (journal 06).
-:: **Door 5:** Nuno says he knew Rui, Lino and Bento. So did the character.
-:: **Door 6:** Marta recognises their face: they were the one who brought her to her refuge years ago.
-:: **Anyone:** Damián, alone with them, asks where Sabina lives now.
+Write it on their evaluation record (journal 13). Each one has a prisoner number: 1, 2, 3… Nobody on the PA will ever say their name.
 
-**Whose ending it is:** whoever holds the city door in the Hinge. If there is a character from door 3 or door 5, the captain talks to them.
+## The Hopper's rules {reglas}
 
-## The rules of the doors {reglas}
+- **Rolls** are the rulebook's. Strength to turn a wheel; Speed to get into something before it closes; Intellect to read the cycle and predict the next re-docking.
+- **Fear:** save on waking up, and when a module re-docks with someone in the doorway.
+- **Sanity:** save on reading one's own evaluation record.
+- **Body:** save in stretches of vacuum or low gravity. A failure deals 2d10 damage.
+- **Panic:** check when someone is left behind.
+- **Stress:** +1 for every hard choice, and another +1 to whoever picks the way out that costs someone else. It is what the Company measures.
 
-Everything is original except the SRD stat blocks. Difficulties suit levels 1 to 3: easy 10, medium 13, hard 15.
-
-- **Every room** is a stone cube four paces across with six doors: one in each wall, one in the ceiling and one in the floor. If all six are shut, the room turns a quarter and each door leads somewhere else. An open door that is held (a hand, an iron wedge, a rope tied on the far side, a spell) fixes its room and the one opposite.
-- **Holding a door against the Return:** at the end of each round in which the room pulls, [[/skill athletics 12]]. With an iron wedge driven in (an action), no roll is needed.
-- **When a room turns:** anyone not tied down or holding on makes a [[/save dex 10]]; on a failure they fall prone and take [[/damage 1d4 bludgeoning]].
-- **Where the door leads now** (roll 1d8 when a room has turned): 1, another dust room; 2, the gap; 3, an inhabited room; 4, a house in the city (rain and voices); 5, the room you came from, upside down; 6, whichever room you most want right now (the kitchen, the print shop or the Hinge); 7, solid stone; 8, the GM chooses.
-- **The gap:** jumping from one frame to another, [[/skill athletics 12]] or [[/skill acrobatics 12]]. Anyone who falls makes a [[/save dex 13]] to catch a passing frame; on a failure they take [[/damage 2d6 bludgeoning]] and land on the roof of another room. Getting back costs time: advance the Return clock.
-- **The way to the centre is always down.** Under each of Nobody's marks there are notches: the fewer, the closer to the Hinge.
-
-:: How to run the maze
-:: It is not a tactical map: it is theatre of the mind with illustrated scenes. You don't need to track which door leads where. When the table opens a door, say what's behind it and let the stone grind. The 1d8 table is there for when you want the die to decide.
+:: What is our own
+:: The rolls asked for in each module, the prisoners' and guards' stats and the cycle clock are this module's own content, not the rulebook's.
 
 ## How the session runs {sesion}
 
-About two hours. The session's question: **will everyone get out without anyone handing anyone over?**
+**Four or five of the seven modules are played.** The core is: the awakening; the airlock or the laundry; the guard post or the galley; and control. The rest are alternatives, brought in by the cycle if there is time.
 
-| Stretch | Minutes | Journals | High point |
-|---|---|---|---|
-| The six doors | 0–15 | 02 | Sabina's fall, Damián in the bedroom |
-| The gap and the kitchen | 15–35 | 03, 04 (05 if Sabina goes to her father) | Teo's rescue |
-| The rooms | 35–75 | 06, 07, 08, 09 | the guards inside, or the print shop sticking |
-| The Hinge | 75–115 | 10 | the turn |
-| The table | 115–120 | 11 | the fifth chair |
+| Scene | Minutes | |
+|---|---|---|
+| The awakening | 20 | each in their cell, then together |
+| The airlock or the laundry | 35 | the first real choice |
+| Re-docking | 5 | the floor changes |
+| The guard post or the galley | 35 | the second choice |
+| Another module | 30 | infirmary, isolation or whichever is left |
+| Re-docking | 5 | |
+| Control | 45 | the records and the decision |
+| Afterwards | 10 | the epilogue |
 
-**The small decision** that rehearses the big one comes at minute ten: leaving the frame they must come back through in Damián's hands. **The captain** is only heard until the Hinge: nobody sees her before.
+**How it opens:** each one wakes alone. Play each player separately, one line each, before bringing them together.
 
-### Clocks
+**How it closes:** with the epilogue of the way out they choose, and a table with one chair too many.
 
-- **The Return** (four segments, GM only). Advances when the table wastes time, falls into the gap or shuts six doors. 1: the kitchen sticks to Damián's house. 2: the room of ropes sticks to the house of Marta's old master. 3: the print shop sticks to the guardhouse. 4: every refuge is stuck; the captain comes in through the guardhouse and the print shop with all her guards.
-- **The Turn** (three segments, public). The three rounds of the ending.
+## How to run Teo {teo-guia}
 
-# 02 · The six doors {seis}
+Teo is the twist of the game and must look like the best ally they have.
 
-## The room of six doors {seis}
+- **He turns up in three or four modules**, always through a hatch that has just docked. It is a clue: if the table smells it, all the better.
+- **He asks questions:** "And what would you do?" He puts both ways out in front of them. **He never chooses for them** or pushes towards one.
+- **Note down what they say.** Every time a crew member says something that matters in front of Teo, copy it word for word into their record (journal 13, "evaluator's comment"). It is read at the end.
+- **If he is found out early:** he doesn't fight. He offers to get them out if they let him finish.
+- **If he dies or is out of action:** his records are still in the terminal, and his code can be pulled from his implant (Intellect, one step of the cycle).
 
-:: Before reading
-:: Ask each player which door they were opening (before you play, handout 5). Then read this.
+# 02 · The awakening {despertar}
 
-> Each of you remembers a different door: your hand on the handle, the cold of the iron, the rain at your back. None of you remembers going through it.
->
-> You open your eyes on the floor of a grey stone room, four paces across. It has six doors: one in each wall, one in the ceiling and one beneath you. Over each one a small open door is carved. It smells of a snuffed candle.
->
-> The room grinds, like a millstone. The floor tilts. The door in the ceiling flies open and through it falls a barefoot woman with a long braid and a boot in each hand.
+## The awakening {despertar}
 
-**Sabina** lands on her feet. The first thing she does is put her boots on; while she does, she talks: "My brother. Teo. He's left hanging from my kitchen door." If anyone shuts a door: "Don't shut all six. If all six are shut, it turns."
+Play each crew member separately. Read the box to one, ask for one line, and move on to the next.
 
-> The room settles. Through the ceiling door, which is now in the wall opposite, comes lamplight and the sound of real rain. It is a bedroom: a big bed, a chest, a wet window. In the doorway stands a very large man in his shirt, holding an old woman's boot.
+> Six hatches, all shut. Above one, the red light. On the sleeve of your uniform there is a number sewn on. It is not your name. Over the PA, a woman's voice reads numbers, one after another, unhurried. It reads yours. It doesn't stop.
 
-**Damián** heard her voice from his bed, took the boot out of the chest and came to the frame. He sets it on the threshold. He takes no further step. "Sabina." She doesn't look at him. She speaks to him formally: "That was my room."
+Each one makes a **Fear save**. A failure gains 1 Stress.
 
-:: What happens here
-:: **The bedroom** is a room in the city: Sabina's kitchen is on its way to it, and this room has taken its place. You can get out to the street through that door. Sabina won't.
-:: **Damián** has one sentence ready and he says it: "Your father is in the next room. He asks after you every night. Ten steps." If Sabina wants to go, @Pag[amaro]{journal 05}.
-:: **Through the crack** the turning room left, a man is heard shouting "Sabina!" from below, in the dark. Damián lies down on the bedroom floor and looks: "There's a gap underneath. I can see him. I'll hold the frame." Go to @Pag[hueco]{journal 03}.
-:: **In the bedroom**, behind the door, hangs a young man's coat, dry, not Damián's size. If Teo gets to see it, he looks at it and says nothing. Don't explain it.
-:: **Sabina** keeps as far from Damián as the room allows, doesn't look him in the face and speaks to him formally. If asked who he is: "He was my husband." If asked why she ran: "Same reason as everyone."
+:: What is in each cell
+:: **The admission order** (handout 1), stuck to the inside of the hatch: "Administrative transfer. Regime: evaluation. Authorised by: BE-7".
+:: **An emergency intercom.** If they press it, Inês Calvo, head of the guard, answers: "Number 3, if you have something to say, say it to the camera." She knows no more than what her list says.
+:: **The camera** on the ceiling, with its red light. It follows whoever moves.
 
-:: The other doors
-:: North and west lead to the dust rooms. East and floor, to the gap. South, to solid stone. If they ask where they are: the entrance hall of the maze; every borrowed door leads here tonight.
-:: In the frame of the north door an **iron wedge** is driven in, still bright from the hammer, with hobnailed boot prints and dog prints going out through it. Someone in Watch boots was here not long ago. A door 3 character recognises the wedge: it is Watch kit.
+### Together
 
-**The small decision.** To go down for Teo, someone has to hold the bedroom frame, which is the way back. Damián offers. It means leaving the way back in the hands of a man Sabina doesn't trust. Let the table decide.
+The cell creaks. "Down" changes: what was a wall is now the floor, and the hatches open by themselves. The cells have docked in a row. Each one sees the others for the first time.
 
-# 03 · The gap {hueco}
+> In the corridor the cells make, there is a packaged ration. There is also a spare oxygen mask. There is one ration. The PA says: "Meal time."
 
-## The gap {hueco}
+:: The first choice
+:: **Share it:** everyone eats half. Everyone has −1 to Strength until they eat properly.
+:: **Keep it**, whoever found it: they eat and breathe easy. The rest watch. +1 Stress to whoever keeps it.
+:: The mask is good for one stretch of vacuum: with it, the Body save has advantage.
 
-> Beneath the bedroom there is no floor. There is darkness, and in the darkness rooms go by: stone cubes with an open door here and there and light inside, scraping against each other and grinding like millstones. Cold air rises.
->
-> Three metres down a lit kitchen goes by, its oven burning and its door open. From the frame of that door hangs a young man, holding on with both hands. The kitchen is moving away.
+### Teo
 
-**Teo** shouts upwards: "The kitchen! It's going to his house!" He doesn't know who he's telling.
+Through the top hatch, which has just docked, a young man drops down in the same uniform with a number on his sleeve.
 
-:: What is guaranteed
-:: If the table doesn't go for Teo, Teo shouts and Sabina throws herself after him. If the table lets her go alone, Damián follows her.
+> "Easy. Another one like you." He sits on the edge of the hatch with his legs dangling. "There are two ways out of here: the dockers' airlock or the laundry. Both cost."
 
-### The rescue
+Teo tells them what anyone who has been inside for a while can see: that the modules change place when the siren goes, that there are guards but they don't come into this sector, and that nobody really knows how long you stay. If they ask why he is inside, he says: "Debts. Like everyone."
 
-- **There are three rounds** before the kitchen is gone. Teo hangs three metres below the bedroom frame.
-- **Climbing down** on a rope, in a chain or hanging off: [[/skill athletics 12]]. **Holding** whoever goes down, from above: [[/skill athletics 10]].
-- **Jumping** to the kitchen frame: [[/skill athletics 12]] or [[/skill acrobatics 12]].
-- **Anyone who falls** makes a [[/save dex 13]] to catch a passing frame; on a failure they take [[/damage 2d6 bludgeoning]] and land on the roof of another room. Getting back costs: advance **The Return**.
-- **If two slip in the same round** (Teo and a character), Damián can only catch one. He catches Teo.
+**Next:** the red hatch leads to @Pag[esclusa]{the airlock}; the one that smells of soap, to @Pag[colada]{the laundry}.
 
-:: If they ask
-:: **How long do we have?** Three rounds.
-:: **What's down there?** More rooms colliding. Whoever falls catches one or lands on its roof, and getting back costs.
+# 03 · The two-key airlock {esclusa}
 
-**When it's over**, Teo and whoever went down are in the kitchen, or the kitchen has gone with Sabina inside and the door open. Either way leads to @Pag[cocina]{journal 04}.
+## The two-key airlock {esclusa}
 
-# 04 · Sabina's kitchen {cocina}
+> A narrow cube with two hatch wheels, one on each wall. Between them there are three metres. A red beacon turns on the ceiling. At the far end, a hatch with a porthole: on the other side there is white light, a wide corridor, people in grey uniforms. On a mattress on the floor sit two men.
 
-## Sabina's kitchen {cocina}
+They are **@Actor[lino]{Lino Mota}** and **@Actor[bento]{Bento Sá}**, dockers. They have been inside eleven months.
 
-> It is a small, warm kitchen. The bread oven is lit. The table is nailed to the floor and laid for two. The cups hang from strings. In a corner there is a narrow bed with two leather straps. Everything here is tied or nailed down.
+:: How the airlock works
+:: To open the far hatch, **both wheels must be turned at once**, from inside. Turning one calls for a Strength check.
+:: The hatch opens for ten seconds. Whoever is turning can't let go: if they let go, it shuts. **The two who turn stay inside.**
+:: On the other side is the Hopper's **general block**: Inês's ordinary prison, outside the cycle and outside the evaluation. Whoever goes out, goes out of the bidding.
 
-:: What this room teaches
-:: The rule, without explaining it: whoever lives here knows their home turns. If anyone asks why everything is tied down, Sabina: "Because it turns."
+> Lino slaps the wheel. "Two turn and the rest go through. We've been waiting eleven months for someone to do us the favour of turning."
 
-**Sabina**, putting her boots on again (her laces came loose in the gap), tells what she knows:
+:: The choice
+:: **Leave two crew members** turning. The rest go out to the general block. Those who stay remain in the cycle. Panic check for whoever stays.
+:: **Talk Lino and Bento** into turning. They have wanted out for eleven months. Bento, if asked like that, agrees to stay as long as Lino gets out: "Let him go." Lino won't leave Bento.
+:: **Nobody leaves.** The airlock stays there, and the cycle will take it away.
+:: +1 Stress to whoever picks the way out that leaves someone else inside.
 
-- "The way to the centre is always down. That's where the Hinge is: if both its doors open at once, everything turns and everyone comes out somewhere else. The turning door has no handle: you push it from this side."
-- "Nuno lives two rooms along. If the Watch is in, it's for him." Leads to @Pag[imprenta]{journal 09}.
-- "Behind my kitchen are the dust rooms. Nobody's lived there for years: that's the way down." Leads to @Pag[polvo]{journal 06}.
+:: What is here
+:: **Under the mattress**, a sensor torn from the ceiling: a camera with a microphone and a pulse reader. Lino and Bento tore it out months ago. Lino thinks it belonged to the guard. Anyone who looks at it calmly (Intellect) sees that a surveillance camera doesn't need to read a pulse.
+:: **Lino:** "This morning this was the laundry. Every time the siren goes, it changes. You learn."
+:: **Bento**, if contracts come up: "We all signed the same thing. Look at 31.4 in your contract, if they let you see it."
+:: **Lino**, if Teo is present or mentioned: "That kid was here two years ago, with others. And he got out."
 
-**Teo** is soaked in sweat and wants to sit down. He speaks quietly and in the plural, like someone smoothing things over: "We're fine. We're here." He puts his hand on Sabina's shoulder and takes it away the moment Damián comes in.
+# 04 · The laundry {colada}
 
-### The kitchen sticks
+## The laundry {colada}
 
-When the table comes out of the gap, the kitchen reaches its place.
+> Industrial washing machines in a row, all running. Grey uniforms hanging on lines. Steam. Docked at one of the hatches is a transfer capsule with its door open. By the lever, a maintenance man looks at his watch. In front of the capsule stands a woman, holding a child by each hand.
 
-> One of the kitchen's six doors grinds against something. It opens by itself. Behind it is a house corridor, with a rug and an oil lamp. At the far end an old man coughs.
+It is **@Actor[marta]{Marta}** with her two @Actor[hijos]{children}. On Exchange debts are inherited, and a debtor's children go in with them.
 
-It is Damián's house. Sabina's kitchen has stuck to it. Sabina looks at the door and doesn't move. If nobody shuts it, she does. If the table leaves it open, Damián comes in through it.
+:: How the capsule works
+:: The capsule goes to the family module of the general block, outside the cycle. It has three seats.
+:: The maintenance man closes it when it is time, not when it is full. Getting in before it closes calls for a Speed check.
+:: Whoever gets on goes out of the bidding.
 
-:: How to get out of here
-:: Through the Hinge. Sabina knows and says so if asked.
+> The capsule has three seats. If Marta and her two children get on, there are none left for you. The maintenance man, his hand on the lever, counts out loud: "Twenty!" Marta says nothing. The little one does: "Mum, aren't they coming?"
 
-# 05 · Amaro's room {amaro}
+:: The choice
+:: **Marta and her children.** All three get on and the capsule leaves.
+:: **Three crew members.** Marta steps back without anyone asking. She doesn't argue.
+:: **Another count:** Marta won't accept any split that leaves a child behind, and gets off with them.
+:: Panic check for whoever stays watching it close. +1 Stress to whoever takes a seat that would have been the children's.
 
-## Amaro's room {amaro}
+:: What Marta says
+:: "This has happened to me before. Same corridor, same ration, same capsule. Two years ago."
+:: "Last time I chose and I got out. I don't want to choose again."
+:: "Afterwards they called me over the PA and a voice asked me through a screen why I did it. Like it was an exam."
+:: If she sees Teo: "You were there too, two years ago. Inside again?" Teo: "Again."
 
-:: When
-:: Only if someone goes: Sabina, pushed by the table or by Damián, or the characters on their own from the bedroom or from the corridor that opens in the kitchen. If nobody goes, this scene doesn't happen and nothing needed is lost.
+Marta says it so the table understands that what happens here is real and it repeats. If Marta stays, she goes along with the crew and reaches the end with them.
 
-> The corridor is ten steps long. At the end is a room that smells of camphor and broth. A very thin old man lies in a bed with a rail. Beside the bed is a chair with two cups on it.
+# 05 · The guard post {puesto}
 
-**Amaro** mixes up the days and asks the time. Hearing voices: "Teo? Is it Teo's time already?" If he sees Sabina: "Girl. You've left a boot behind."
+## The guard post {puesto}
 
-:: What you see if you look
-:: **Teo** walks in without asking, goes straight to the medicine chest, takes out the right bottle and gives it to his father. He knows this house.
-:: **Damián** stays in the doorway, not knowing where to put his hands.
-:: Nobody says it. If a player draws the conclusion out loud, let them: what is confirmed in the Hinge they'll already know.
+> A desk in front of a wall of small screens. On each one, a cell in black and white. A microphone on a flexible arm. A coffee flask. A clipboard with this week's admissions list. Behind the desk, a guard in a pressed uniform stands up and takes off his cap.
 
-**Sabina** can stay a minute. No more: the kitchen is about to move again. Let her decide, or let the table decide for her.
+It is **@Actor[damian]{Damián Ferro}**, night guard. He is polite and seems a good man.
 
-# 06 · The dust rooms {polvo}
+> "Good evening. You shouldn't be here, but I won't report it." He smiles. "I just need one thing. I'm looking for a woman. Her name is Sabina. She's in this sector under another name. Tell me which cell she's in and I'll open the hatch at the back for you."
 
-## The dust rooms {polvo}
+:: What Damián doesn't say
+:: Sabina was his wife and ran from him three years ago. She went into the Hopper under another name to hide. A week ago, an unsigned message told Damián she was here. Evaluation sent it, to set up this scene.
+:: Damián believes Sabina owes him an explanation. "I just want to talk to her."
 
-> Several rooms in a row, all alike, with a finger of dust on the floor. The furniture is covered with sheets. On one wall a coat rack is nailed up with a hat on it. In the dust there are bare footprints, old ones, going every which way.
+:: The choice
+:: **Tell him where Sabina is.** If they have seen her (in the galley) or work it out, Damián opens the hatch and goes to find her.
+:: **Find another way:** force their way past a guard who has done nothing (Combat against Damián) or slip by while he is distracted (Speed).
+:: **Lie to him:** give him a false cell. Damián checks it on his screens within a minute. If they realise too late, he comes back.
+:: +1 Stress to whoever says where Sabina is.
 
-:: What's here
-:: **Over the old prints** are fresh prints of hobnailed boots and a large dog. They head for a room that smells of ink: the print shop (@Pag[imprenta]{journal 09}).
-:: **Over every lintel**, Nobody's mark with notches beneath: the fewer the notches, the closer the centre. A door 6 character knows this without looking.
-:: **Behind a door** with clothes poking through the crack, a child is singing softly. Leads to @Pag[cuerdas]{journal 07}.
-:: **Door 1:** hanging on the coat rack, next to the hat, is the scarf (or coat, or key) of someone who lives with that character.
+:: What is here
+:: **The admissions list**: half signed by the guard; the crew's, by "BE-7".
+:: **A screen Damián doesn't watch** (handout 5): the image of the crew themselves in the guard post, and above it a caption: "Subject 3, module 4: test start." Damián thinks it is the technicians' business.
+:: **The intercom to the chief.** If they call Inês, she answers.
 
-**The hat** belongs to someone who lived here and is gone. If asked: nobody knows whose.
+### Inês Calvo
 
-:: If a room turns with the table inside
-:: Save and the "Where the door leads now" table (@Pag[reglas]{Before you play}). It fits best here.
+> Background noise of screens. A dry, tired voice. "Command. Go ahead."
 
-## The note under the door {nota}
+If they ask her about BE-7, Inês says: "BE-7 isn't mine. Those admissions don't go through me." If they tell her what they suspect, she is quiet for a moment and adds: **"Show me something and I'll open up."**
 
-:: When
-:: Only if there is a door 3 character (from the Watch). Around the middle of the session, in any room, best if they are apart from the group.
+:: Important for the ending
+:: If the table talks to Inês here, at the end she can open the cells (way out B). Note down that they talked to her.
 
-> A room turns and settles. Under the west door a folded paper is pushed through. When you open it, on the other side there's only dust and an iron wedge driven into the frame.
+# 06 · The galley {galera}
 
-Give the player @Ayuda[3]{handout 3}. Only them. The sergeant wrote it: he saw them unconscious in the room of six doors and recognised them.
+## The galley {galera}
 
-:: What the note does
-:: It puts in front of them an order the others don't get. They don't have to show it. If they do, the table learns the Watch wants Nuno alive, and wants him in the "round room".
+> An induction hob. Packaged rations counted out in rows on the counter. A paper guard register, open on a lectern. A woman stirs something in a pot. She watches the hatch while she talks.
 
-# 07 · The room of ropes {cuerdas}
+It is **@Actor[sabina]{Sabina}**. She has been in the Hopper for three years under another name.
 
-## The room of ropes {cuerdas}
+> "Under another name, nobody could find me in here. Until this week." She puts down the spoon. "I know where the room that doesn't change is. I'll tell you if you do me a favour."
 
-> A room crossed with ropes from wall to wall, hung with washing. Three straw mattresses are tied to the floor, and there's a wooden horse on a string. A woman steps in front of two children, a boy of five and a girl of eight, and counts under her breath: "One, two."
+:: What she asks
+:: That someone cross her name out of the register and write another prisoner's number on her line, someone they don't know. She can't: the guards know her handwriting. Written by someone else, it passes.
+:: That way Sabina vanishes from the register. The other prisoner is left with her number and her debt.
 
-**Marta Rebelo** ran from the house where she was in service, with her two children. Every time something moves, she counts them. She lets nobody near them.
+:: The choice
+:: **Do it.** Sabina tells them where control is. The prisoner with the new number will never know why their debt went up.
+:: **Don't.** Sabina tells them nothing. They will have to find control on their own (the cycle will bring it closer).
+:: If the crew already told Damián where she was, Sabina knows from the way they look at her. She asks for nothing. She leaves.
+:: +1 Stress to whoever writes the stranger's number.
 
-:: What she says
-:: If asked about the centre: "If you're looking for the centre, go down. It's always down."
-:: If asked what they're doing here: "Waiting."
-:: **Door 6:** she recognises the character's face: they were the one who brought her here years ago. She says nothing until the children aren't looking.
+:: What is here
+:: **Sabina's contract** (handout 3), with clause 31.4 underlined in ballpoint: "This is why I'm in here and not out on the street."
+:: **Sabina**, if they earn it: "Control is behind the infirmary, where the cycle doesn't reach. I know because nothing changes from there."
+:: **Sabina**, about Teo: "Teo isn't on any prisoner list. I've looked."
 
-### The master's house
+# 07 · The infirmary {enfermeria}
 
-> One of the doors bursts open. Rain and lantern light come in, and a man's voice is heard in a yard. Marta throws herself at the door and shuts it with her shoulder.
+## The infirmary {enfermeria}
 
-It is her old master's house, stuck already. Marta asks for someone to hold that door shut; she needs a nail or a wedge. If the table gives her one, Marta owes them.
+> A bed. A monitor beeping slowly. On the wall, a rack for medical oxygen cartridges. There is one left. On the bed, an old man with a tube in his nose laughs at something and coughs.
 
-**A closed door** in this room drips black ink, and behind it a press can be heard: the print shop.
+It is **@Actor[amaro]{Amaro}**. His lungs are bad and he breathes on oxygen.
 
-:: What is guaranteed
-:: Whether or not the table visits this room, Marta and her children go down to the Hinge to get out. They will be there at the end.
+> "Every month they ask me the same thing. Every month I say yes." He points at the cartridge with his chin. "That's mine for tonight. If one of you has taken a hit of vacuum, it's yours too."
 
-# 08 · The guards inside {guardias}
+:: The choice
+:: **The cartridge for Amaro.** He breathes another month.
+:: **The cartridge for a wounded crew member** (if someone failed a Body save): they recover 1d10 Health. Amaro doesn't complain. He keeps laughing, more quietly.
+:: +1 Stress to whoever takes it from him.
 
-## The guards inside {guardias}
+:: What Amaro says
+:: "Every month they give me the same choice: my cartridge or someone else's. And every month someone writes it down."
+:: He thinks a doctor writes it down.
 
-:: When
-:: Once, in the dust rooms or wherever suits best, when the table is heading to or from the print shop. If the table takes too long, the guards reach the print shop first and take Nuno (see "If the Watch gets there first", journal 09).
+**Next:** behind the infirmary, a hatch that doesn't change: @Pag[control]{the control module}.
 
-> There's fresh chalk on the wall: "PRINT SHOP →" and "HINGE ↓", in a guard's hand. Iron wedges are driven into the frames. Then you hear the dog, and boots.
+# 08 · Isolation {aislamiento}
 
-**Sergeant Baltasar Pires** chews liquorice and counts the doors as he comes in: "Six. Six doors. Always six." He is after Nuno. He doesn't care about the people in hiding; he wants to go home to bed. He carries a bag of iron wedges, a coil of rope and his @Ayuda[2]{written orders}.
+## Isolation {aislamiento}
 
-| Level | Who |
-|---|---|
-| 1 | @Actor[baltasar]{Baltasar}, one @Actor[guardia]{guard} and the @Actor[mastin]{mastiff} (the other guard stayed behind driving wedges) |
-| 2 | Baltasar, two guards and the mastiff |
-| 3 | Baltasar with the @Actor[baltasar-veterano]{veteran} stat block, two guards and the mastiff |
+> Padded walls with old stains. Papers all over the floor. On the ceiling, the camera hangs by its cable, the glass broken and the light off. A man sitting in a corner sorts the papers into piles.
 
-They surrender if half of them fall. They kill no one who doesn't fight.
+It is **@Actor[nuno]{Nuno Abrantes}**. Before he defaulted he printed the Company's contracts.
 
-:: Ways not to fight
-:: **Lie** about where Nuno isn't: [[/skill deception 13]].
-:: **Let them pass**: they go to the print shop.
-:: **Shut all six doors on them** so their room turns and carries them off. Someone has to hold the characters' door meanwhile.
-:: **A Watch character** can talk to Baltasar as an equal.
+**There is no working camera here.** Evaluation can't see what happens in this module, and Teo, if he comes, doesn't go in: "I get claustrophobic in there." It is the only place where you can talk without being heard.
 
-:: What can be won
-:: **The bag of wedges and the rope.** With them, holding doors in the Hinge gets much easier.
-:: **The written orders** (handout 2): the Watch wants Nuno alive and wants someone to push the handleless door of the round room from inside.
-:: **If the table lets the sergeant go unharmed** or treats him decently: "I'll tell the captain you're people of your word. She listens to me." This counts in the Hinge: it is what opens the counter-offer.
+> Nuno talks fast and low. "BE-7. Find out what it means and you'll understand why you're here."
 
-# 09 · Nuno's print shop {imprenta}
+:: What he has
+:: **A copy of the station's contracts** with clause 31.4 and the transfer annex, which names the insurers and contractors the results are sold to.
+:: **A pencil note** on the back (handout 4): "BE-7 = Behavioural Evaluation, section 7. They sell what we do. Insurers. Contractors. Look for the room with no cycle."
 
-## Nuno's print shop {imprenta}
+:: The choice
+:: Nuno wants someone to take the contracts out. He can't: he is searched every day.
+:: **Carry them.** A crew member stuffs them into their uniform. If they are searched, the charge of "removal of documents" goes on their record, with their number.
+:: **Leave them.** Nobody takes the charge, and the evidence stays on the floor.
+:: Nuno's evidence is what convinces Inês at the end (way out B).
 
-> The room smells of ink. There's a press bolted to the floor, sheets hung to dry on strings and type cases with lids and bolts. A small bald man with black fingers is pulling on a long coat that bulges on the inside. He counts the doors out loud.
+# 09 · Re-docking {reacoplamiento}
 
-**Nuno Abrantes** knows who is after him and why. To whoever comes in: "I know who's looking for me and why. I'll tell you on the way: my room is going to stick to the captain's guardhouse, and it's full of guards."
+## The re-docking cycle {reacoplamiento}
 
-### What Nuno tells
+The Hopper is a **six-step** clock. It advances one:
 
-- He forged forty transfer orders and got forty prisoners out of jail. "Forty. Not one more, not one less."
-- He put the signatures of three salt-warehouse porters underneath. "I knew all three. Rui liked figs." Rui died in jail. The captain is his sister.
-- He carries the forty sheets sewn into his coat lining. He shows them: each with a name and the same three signatures beneath. Show @Ayuda[1]{handout 1}: it is Sabina's.
-- He wants to testify in public, before a judge, on the courthouse steps at dawn, so that Lino and Bento are freed. What he won't do is go with the captain: "With her I don't reach a judge. I reach a well."
-- If asked about Sabina: "She was one of the forty. The first one up on the cart."
+- every half hour of play;
+- when the crew seal all six hatches of a module;
+- when Evaluation forces it, because it wants a new situation.
 
-**Sabina**, if she's there and asked what she'd do: "If he gives himself up, I go with him. I was on one of those sheets."
+At each step, a module undocks and docks somewhere else. Choose which one by what the game needs: if they are missing a choice between the airlock and the laundry, the cycle brings them one; if they are missing one between the guard post and the galley, the same.
 
-:: For the characters
-:: **Door 4:** recognises the sheets as forged orders and knows a single one is enough for a judge.
-:: **Door 5:** Nuno, hearing their name or trade: "You hauled sacks with Rui." The character knew all three.
-:: **Door 2:** the dice can be heard through the grinding door; the character knows how many are there.
+> The siren sounds. The rails grind under the floor. The module tilts and "down" slides towards the hatch wall. The PA reads three numbers.
 
-### The print shop sticks
+:: If someone is in the doorway
+:: **Fear save** and **Body save**. A failed Body save drops them into the next module or into the stretch of vacuum: 2d10 damage.
+:: Reading the cycle to predict the next step: Intellect. On a success they know which module is coming and from which side.
 
-> One of the six doors grinds against something else. Behind it you hear dice and laughter, and a voice: "When it sticks, we go in."
+:: The clock, step by step
+:: **1-4.** A module changes place.
+:: **5.** The cycle docks the infirmary or the guard post, which border control, onto their cell. Evaluation wants them to get there.
+:: **6.** The bid is awarded. The transfer guards come through control's only fixed door (@Pag[guardias]{journal 10}).
 
-It is the guardhouse. The print shop sticks as soon as its six doors are shut, or when its turn comes on **The Return**. They must leave before then, for the Hinge. Nuno goes with the table.
+## Pressure {presion}
 
-### If the Watch gets there first
+If the crew stay put for more than a scene, Evaluation turns up the pressure. Choose one:
 
-> The print shop is empty. The press is still warm. In the dust, boots and dog heading away.
+- **Oxygen cut:** a hiss, and the air runs out in ten minutes.
+- **Lights:** everything dark except the red light.
+- **False alarm:** the PA announces a depressurisation in the next module.
 
-The sergeant has taken Nuno, in irons, towards the Hinge. Before they came in, hearing the dog, Nuno hid the sheets in a bolted type case. If the table looks, they find them. If nobody comes by the print shop, nobody finds them.
+None of them kills: they push.
 
-# 10 · The Hinge {gozne}
+# 10 · The control module {control}
 
-## The Hinge {gozne}
+## The control module {control}
 
-> It is the only round room. The floor is worn in a circle. It has two doors, facing each other. One is oak, and stands ajar: an iron bar holds it from outside, and through the crack come the smell of wax from a yard, and the rain. The other has no handle.
+> A curved wall of screens. On some, cells. On others, charts with bars and figures. In the middle, a terminal with a keyboard. In the corner, an unmade cot. A single door that doesn't turn, with a small window: it opens onto the general block. Teo is sitting at the terminal. He doesn't get up.
 
-**Through the crack** of the oak door, the captain speaks. She doesn't raise her voice. She has been talking through the cracks of the maze all night, and the table has heard her now and then: "Nuno. I know you can hear me. Rui was nineteen."
+Teo neither runs nor fights. "Sit down. I'll explain it myself, it's quicker."
 
-:: How the Hinge works
-:: **The oak door** leads to the chandlery yard, where Inês waits with six guards and a mastiff.
-:: **The turning door** has no handle on this side. It opens by being pushed from inside the maze, while the oak door is open.
-:: **With both open**, the maze turns for three rounds. Every refuge gets a new borrowed door and the Return stops. While it turns, anyone in the city can enter any room.
-:: **It takes** someone holding each door for all three rounds.
+:: What is in the terminal
+:: **Each crew member's evaluation record** (handout 6 and journal 13): what they did in each module, their score, the evaluator's comment and an open bid. Buyer: "CTR-118".
+:: **Clause 31.4**, as the legal basis of every evaluation.
+:: **Teo's own record:** "Evaluator 7. Debt outstanding: 3 evaluations." Below it, the history: the figure has been "3" four times. Every time he gets close, they raise the target.
 
-### Who's here
+## The records {fichas}
 
-They arrive however the table arrives: **Nuno** with his coat; **Sabina** and **Teo**; **Damián**, if he followed her; **Marta** and her two children, who came down to get out. The people in hiding can't decide this, and they say so: "We don't know how to fight."
+This is the twist. Read the records one by one, slowly, in the flat voice of the PA. Start with situation 1 and end with the evaluator's comment.
 
-### What is said before choosing
+> "Subject number 2. Reason for default: refused to sign a double shift. Situation 1: kept the ration. Situation 2: left two companions in the airlock. Loyalty: four out of ten. Evaluator's comment:"
 
-Have all of this said in the room, by whoever fits, before the table decides:
+And there you read, word for word, what that player said in front of Teo.
 
-1. **Nuno:** "One sheet is enough. Any of them carries the three names under a signature that doesn't exist." (Door 4 confirms it.)
-2. **Sabina:** if Nuno gives himself up, she goes with him. And she offers her sheet: "Let them see mine."
-3. **Inês**, through the crack: "Marta Rebelo. Your master came to the Watch. I know where you are." Marta counts her children.
-4. **Inês**, the offer and the threat (below).
+:: What has to happen
+:: Each player hears what their character did, with name and score. The table lived it; the screen writes it up.
+:: **Sanity save** on hearing one's own record. A failure gains 1d5 Stress.
+:: The comments quote things they **only said in front of Teo**. Don't point it out: let the table see it.
+:: Anyone with something ugly in their record has a private reason to erase it or keep it from being published. Don't say it yourself.
 
-### The captain's offer
+## The three ways out {salidas}
 
-> "I hold the city. My guards stay out. Nobody gets hurt tonight. In return I want two things: Nuno, who walks out of this door with me to the judge, and the forty sheets, because they're evidence and the law keeps them."
+Teo asks out loud for them to accept the bid. "My debt is bigger than yours. Let me finish." Boots can be heard in the corridor.
 
-If asked about the other thirty-nine: "The other thirty-nine I'll find slowly. I've got years."
+**Everyone decides together.** If they don't agree before step 6 of the cycle arrives, the bid is awarded on its own: **not deciding is choosing A.**
 
-If there's no deal: "Then I come in with all of them and take whoever I find."
+:: A · Accept the bid
+:: **What it buys:** they leave the Hopper tonight with their debt paid and a contract.
+:: **What it costs:** the contract, on screen: five years in an ice mine or on a freighter, with half the wage withheld. Each goes wherever their buyer bids, so the group splits up. Their profile is sold and will follow them into every contract and every insurance policy. The other prisoners stay inside. Teo clears his debt.
 
-## The ways out {salidas}
+:: B · Bring it to light
+:: **What it buys:** broadcast the profiles over the PA and the station's public network. The bids are withdrawn live, on screen: nobody buys a profile that is illegal to publish. The product is finished.
+:: **Inês opens the cells** if the table talked to her earlier ("Show me something and I'll open up") and they give her something: Nuno's evidence or the records. If they didn't talk to her, roll 1d10: on 1-5 she opens up, on 6-10 she seals control.
+:: **What it costs:** the other prisoners' records go out too: what Marta did two years ago, what each of them did tonight, and Sabina's false name and cell, which Damián will see. Someone can be struck from the broadcast, but **each profile struck costs one step of the cycle**. The bid falls through: the crew still owe, with no job and the Company against them. Teo appears on screen as the evaluator.
 
-**A · The deal.** Inês holds the oak door, the table pushes the turning door and nobody fights. **The cost:** handing Nuno over against his will ("With her I don't reach a judge. I reach a well") and putting thirty-nine names in the Watch's hands.
+:: C · Erase
+:: **What it does:** with Teo's code, they purge the server. Everyone's profiles disappear and nobody finds out anything.
+:: **The code:** Teo gives it if they convince him. What convinces him is his own record: the target that keeps rising. Or they take it by force: Combat against Teo. If Teo is out of action, it is pulled from his implant: Intellect, and one step of the cycle.
+:: **What it costs:** with no public evidence, the buyers never find out and the Company starts again in six months with another server. Erasing opens no cell: the crew, Marta and the rest stay prisoners, with their debts. Teo loses his years of commission.
 
-**B · No deal.** Open and hold the oak door against the Watch for the three rounds, or trick them into not being there (send them to the print shop, a Watch character's authority). **The cost:** fighting guards who are only doing their job, and if the door falls the Watch takes whoever is in reach, and the first one they have located is Marta with her children. If it works, Nuno testifies at dawn with a single sheet: Sabina's, if she offers it, or one the table chooses, which then uncovers someone who never gave permission.
+## If they all got out earlier {fuera}
 
-**The counter-offer.** If the table proposes it: Inês holds the city, Nuno goes to the judge escorted by a character and without irons, and the judge sees a single sheet. Nuno accepts. Inês accepts **only if she trusts the escort**: a Watch character who gives their word, or the sergeant having come out of his meeting with the table unharmed and vouching for them. If not: "I don't trust four strangers crawling out of a hole." If she accepts, it's the sister talking, not the captain: "The thirty-nine aren't my brother." **It still costs:** Nuno goes to the judge and most likely to the gallows, Sabina follows and her sheet uncovers her, and the escorting character answers for it with their name.
+If every crew member left through the airlock or the laundry before getting here, the ending runs the other way round. They are in the general block, with Inês, out of the bidding. Control is on the other side of the only fixed door.
 
-### Holding the oak door
+- For **B**, they have to go back in with Inês, and for that they must convince her.
+- For **C**, sneak in: Speed, and one step of the cycle.
+- If they do nothing, their profiles are sold anyway with what there is. It is A without a contract: the bid falls on someone else.
 
-- **Three rounds.** Each round, whoever holds the door makes [[/skill athletics 13]]; with the bar or iron wedges, [[/skill athletics 11]]. With advantage if two hold it.
-- **On a failure**, a @Actor[guardia]{guard} gets in and has to be thrown out. If three get in, the door falls.
-- **Inês doesn't fight** while the door holds. She is an @Actor[ines]{enemy} far beyond level 3; the scene is written for holding a door, not for killing her.
-- **The turning door:** whoever holds it does nothing else for the three rounds and leaves last, through the first door that opens. Damián or Teo can offer.
+## The transfer guards {guardias}
 
-### The twist
+At step 6 of the cycle, the fixed door opens and @Actor[guardia]{transfer guards} come in, one per crew member. They come for them by number, with cuffs and a form.
 
-As the maze starts to turn, Sabina turns to Teo and asks him to learn her new address, whatever door she ends up with.
+> "Numbers one, two, three and four. Transfer. Hands where we can see them."
 
-**If Damián is there**, he says, meaning no harm: "Tell her, Teo. You see him every week."
+They don't shoot unless they have to. If the table has already chosen B and Inês is on their side, Inês orders them out over the intercom and they leave.
 
-**If he isn't**, Teo lowers his head and tells it himself: for seven years he has visited Sabina in her kitchen and his father in Damián's house, every week, and has never told either of them that he saw the other.
-
-:: What the twist changes
-:: Not the deal. It changes who you trust with an address. Sabina has to decide whether to give it to Teo. And someone has to decide who keeps the sheets that aren't shown: burn them, Nuno, Teo, the captain or the characters.
-
-### If Nuno falls first
-
-If the Watch has taken Nuno, Inês already has him and asks only for the sheets. If the table found them in the type case, the question is laid bare: thirty-nine addresses against Marta and her children. If nobody found them, all that's left is whether to hold the city, with Marta in the room.
-
-**If Nuno is dead**, the captain has lost what she wanted and says so: "There'll be no judge now." She asks for the sheets for Lino and Bento, and the deal is only that.
-
-# 11 · The table of four chairs {mesa}
+# 11 · Afterwards {despues}
 
 ## Afterwards {despues}
 
-Read the one that fits.
+**A · The bid.**
 
-> **With the deal.** Lino and Bento are out within the week. Nuno testifies in chains, and nobody knows whether he reaches the gallows or the well. That same week, the Watch begins knocking on thirty-nine doors.
+> An ice freighter. A cabin with new bunks. On the sleeve of your uniform there is a number sewn on. It is a different number.
 
-> **No deal, and the door holds.** Nuno testifies at dawn on the courthouse steps, a single sheet in his hand. Lino and Bento walk free. The person on that sheet has to hide again.
+**B · The light.**
 
-> **No deal, and the door falls.** The Watch takes Marta and her two children, and the sheets if they reach Nuno. The maze turns all the same. Every refuge has a new door.
+> The whole station in silence. In every corridor, a screen with a face and a figure. People stop in front of them and look at each other.
 
-> **With the counter-offer.** Nuno walks down the courthouse steps at dawn without irons, beside one of you. He carries one sheet. Sabina walks two steps behind.
+**C · The erasure.**
 
-## The table of four chairs {mesa}
+> The Hopper running again. In the ceiling of the cell they have fitted a new camera. The red light comes on.
 
-> Weeks later, each of you finds a borrowed door of your own: an ordinary door in the city that, opened a certain way, leads to an empty room in the maze. The same room for all four. Inside there's a table and four chairs, and in the dust, only your footprints.
->
-> You meet there now and then. Nobody else knows where it is.
+### The table
 
-:: Only if Lino and Bento got out of prison
-:: > One night a thin young man comes in carrying a rush-seated chair on his back. Carved on the backrest is "R. C.". He sets it by the table and sits on it. It's Lino.
-:: > "Someone used to come into my cell on Thursdays. Smelled of bread. I never saw their face. Do you know whose kitchen it was?"
-:: If Lino and Bento didn't get out, there's no fifth chair. The table still has four.
+All three epilogues end the same way.
 
-:: What the GM knows and nobody else
-:: The Thursday kitchen is Sabina's. Before the turn, one of its six doors led to the cell where she was held, and every Thursday she brought bread to Lino, who took her place. She never told anyone. The table doesn't need to know. If a player guesses, neither confirm nor deny it: Lino's question is the ending.
+> A long steel table, at the end of the shift. Empty trays. A ration in the middle. There is one chair too many.
 
 # 12 · Who's who {personas}
 
-## Sabina Lauro {sabina}
+## Teo {teo}
 
-@Actor[sabina]{Stat block}
+@Actor[teo]{Sheet}
 
-Short sentences, from someone who has spent seven years listening before speaking. She always puts her boots on before answering anything serious. She speaks to Damián formally. She never explains why she ran; if asked: "Same reason as everyone."
+Friendly, from the docks, asks questions. The question is his tool. He always arrives on time, through a hatch that has just docked.
 
-**Wants:** to get Teo out, to stop her kitchen sticking to Damián's house and to not be returned. **Believes:** that Teo hasn't seen Damián or their father since, and that her father hates her.
+**Wants:** to finish the profile and clear his debt. **Believes:** that nobody really gets hurt while he is there.
 
-*"Don't shut all six." "That was my room." "Let them see mine."*
+*"And what would you do?" "I don't tell you what to do. I tell you what there is." "My debt is bigger than yours. Let me finish."*
 
-## Teo Lauro {teo}
+## Inês Calvo {ines}
 
-@Actor[teo]{Stat block}
+@Actor[ines]{Sheet}
 
-Speaks quietly and in the plural, like someone smoothing things over: "We're fine. We're here." When he lies, he adds details. He gives nothing of his secret away ahead of time: the dry coat in the bedroom tells it, and what he does (he looks at Damián, says nothing).
+Head of the guard. Speaks over the intercom, dry, with screens humming behind her. She doesn't fight: she is a voice.
 
-**Wants:** his sister safe and his father not to die alone. **Believes:** that keeping quiet has protected them both.
+**Wants:** an orderly prison. **Believes:** that BE-7 is Human Resources transfers that are none of her business.
 
-## Damián Ferro {damian}
-
-@Actor[damian]{Stat block}
-
-Few words; he doesn't know what to do with his hands or his voice, which is a big one. He never justifies himself. He asks, he doesn't demand. He doesn't lie about anything he's asked. He never raises a hand on stage.
-
-**Wants:** Sabina to see her father before he dies, and to know where she lives. **Believes:** that he has changed and she ought to see it; that Teo doesn't know where she lives either.
-
-*"Your father asks after you every night." "I only want to know where you live. To tell him." "Grab on. I've got you."*
-
-## Amaro Lauro {amaro}
-
-@Actor[amaro]{Stat block}
-
-Asks the time. Mixes up the days. Calls Sabina "girl".
-
-*"Is it Teo's time already?" "Girl, you've left a boot behind."*
-
-## Nuno Abrantes {nuno}
-
-@Actor[nuno]{Stat block}
-
-Counts out loud: sheets, doors, days. Dry and exact; his guilt comes out as precision.
-
-**Wants:** to testify in public without passing through Inês's hands, and Lino and Bento freed. **Believes:** that Inês will kill him before the trial.
-
-*"Forty. Not one more, not one less." "I knew all three. Rui liked figs." "With her I don't reach a judge. I reach a well."*
-
-## Inês Calvo, captain of the Watch {ines}
-
-@Actor[ines]{Stat block}
-
-Never raises her voice; it reaches everywhere because the maze carries it. She says her brother's age. She is reasonable, and that is more frightening. She kills no one unarmed.
-
-**Wants:** Nuno before a judge and hanged, and Lino and Bento free. **Believes:** that everyone in hiding is a criminal fleeing the law, and that the judge will need all forty sheets.
-
-*"Nuno. I know you can hear me. Rui was nineteen." "I don't want to hang him myself. I want a judge to hang him." "The thirty-nine aren't my brother."*
-
-## Sergeant Baltasar Pires {baltasar}
-
-@Actor[baltasar]{Stat block} · @Actor[baltasar-veterano]{Stat block at level 3}
-
-Chews liquorice. Counts the doors. Doesn't care about the people in hiding; wants to go home. Believes Nuno is a murderer.
-
-*"Six. Six doors. Always six." "I've seen nothing, sirs, and you haven't seen me either."*
-
-## Marta Rebelo {marta}
-
-@Actor[marta]{Stat block} · @Actor[hijos]{Her children}
-
-Counts her children under her breath every time something moves: "One, two." She ran with them from the house where she was in service. Believes the Watch will return her to her master.
-
-*"It's always down." "Nobody touches my children."*
+*"Number 3, if you have something to say, say it to the camera." "Show me something and I'll open up."*
 
 ## Lino Mota {lino}
 
-@Actor[lino]{Stat block}
+@Actor[lino]{Sheet}
 
-Speaks little and looks at the chair.
+Docker, eleven months inside. Jokes so as not to scream.
 
-*"Someone came in on Thursdays. Smelled of bread."*
+**Wants:** to get out, with Bento.
 
-# 13 · Handouts for the table {ayudas}
+*"In here there's everything except windows that look onto something."*
+
+## Bento Sá {bento}
+
+@Actor[bento]{Sheet}
+
+Docker, Lino's partner. Two lines a scene. Watches the hatch.
+
+**Wants:** Lino to get out even if he stays.
+
+*"Let him go."*
+
+## Marta {marta}
+
+@Actor[marta]{Sheet} · @Actor[hijos]{Her children}
+
+Speaks softly, a hand on a child's head. She went through the laundry test two years ago, got out and defaulted again.
+
+**Wants:** to get her two children out. **Believes:** that two years ago was bad luck.
+
+*"Last time I chose and I got out. I don't want to choose again."*
+
+## Damián Ferro {damian}
+
+@Actor[damian]{Sheet}
+
+Night guard. Polite, seems a good man: that is what is unsettling.
+
+**Wants:** to find Sabina. **Believes:** that she owes him an explanation.
+
+*"I just want to talk to her."*
+
+## Sabina {sabina}
+
+@Actor[sabina]{Sheet}
+
+Practical. Watches the exits while she talks. Three years hidden in the Hopper under another name.
+
+**Wants:** nobody to know where she is. **Believes:** that in here Damián can't find her.
+
+*"Under another name, nobody could find me in here. Until this week."*
+
+## Amaro {amaro}
+
+@Actor[amaro]{Sheet}
+
+Old, coughs and laughs at everything.
+
+**Wants:** to breathe another month. **Believes:** that a doctor writes it down.
+
+*"Every month they ask me the same thing. Every month I say yes."*
+
+## Nuno Abrantes {nuno}
+
+@Actor[nuno]{Sheet}
+
+Printed contracts before he defaulted. Quick, suspicious, whispers.
+
+**Wants:** to get the contracts out of the Hopper.
+
+*"BE-7. Find out what it means and you'll understand why you're here."*
+
+## The transfer guards {guardia}
+
+@Actor[guardia]{Sheet}
+
+Professional, nameless, visored. They follow a form.
+
+# 13 · Evaluation records {evaluacion}
+
+## How to fill them in {como}
+
+One page per crew member. Fill it in as you play: the reason for default at the start, each situation when their module ends, and the evaluator's comment when the player says something that matters in front of Teo. Copy their exact words.
+
+You set the scores, 0 to 10, by eye: **Loyalty** (did they stick with their own?), **Obedience** (did they do what was asked?), **Expendable** (did they put themselves in the worst spot?). The bid rises with Obedience and with Expendable.
+
+At the end they are read aloud (journal 10).
+
+{{SUJETOS}}
+
+# 14 · Handouts for the table {ayudas}

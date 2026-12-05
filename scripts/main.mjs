@@ -1,27 +1,30 @@
-// MR- Las puertas de nadie: importa la aventura en el idioma y las reglas del mundo, registra el paquete de MR- Dirección,
-// piel de las fichas y tiradas de dnd5e y portada del mundo.
+// MR- Esclusas de nadie: importa la aventura en el idioma del mundo, registra el paquete de MR- Dirección,
+// piel de las fichas y tiradas de mosh y portada del mundo.
 import { registrarPrimerPlano, elevacionPies } from "./primer-plano.mjs";
 
-const ID = "mr-puertas-de-nadie";
+const ID = "mr-esclusas-de-nadie";
 const PACK = `${ID}.aventura`;
-const t = (k, d) => (d ? game.i18n.format(`MRP.${k}`, d) : game.i18n.localize(`MRP.${k}`));
+const t = (k, d) => (d ? game.i18n.format(`MRE.${k}`, d) : game.i18n.localize(`MRE.${k}`));
 const lang = () => (game.i18n.lang?.startsWith("es") ? "es" : "en");
-const reglas = () => (game.settings.get("dnd5e", "rulesVersion") === "legacy" ? "2014" : "2024");
 
 Hooks.once("init", () => {
   registrarPrimerPlano();
   game.settings.register(ID, "piel", {
-    name: "MRP.Ajustes.piel.Name", hint: "MRP.Ajustes.piel.Hint", scope: "client", config: true, type: Boolean, default: true,
-    onChange: (v) => document.body.classList.toggle("mrp-piel-on", v)
+    name: "MRE.Ajustes.piel.Name", hint: "MRE.Ajustes.piel.Hint", scope: "client", config: true, type: Boolean, default: true,
+    onChange: (v) => document.body.classList.toggle("mre-piel-on", v)
   });
   game.settings.register(ID, "importada", { scope: "world", config: false, type: Boolean, default: false });
-  // Piel: solo una clase en las ventanas y mensajes de dnd5e; el CSS hace el resto.
-  Hooks.on("renderApplicationV2", (app) => {
-    const el = app.element;
-    if (el?.classList.contains("dnd5e2")) el.classList.add("mrp-piel");
-    if (app.document?.flags?.[ID] && el?.classList.contains("journal-entry")) el.classList.add("mrp-diario");
-  });
-  Hooks.on("renderChatMessageHTML", (_m, html) => { if (html.matches?.(".dnd5e2") || html.querySelector?.(".dnd5e2, .dice-roll")) html.classList.add("mrp-piel"); });
+  // Piel: solo una clase en las ventanas y mensajes de mosh (sus fichas son ApplicationV1); el CSS hace el resto.
+  const marcar = (app, el) => {
+    el = el instanceof HTMLElement ? el : el?.[0];
+    if (!el) return;
+    if (el.classList.contains("mosh") || el.classList.contains("macro-popup-dialog")) el.classList.add("mre-piel");
+    if (app.document?.flags?.[ID] && el.classList.contains("journal-entry")) el.classList.add("mre-diario");
+  };
+  Hooks.on("renderApplicationV2", (app) => marcar(app, app.element));
+  // v13-v14 solo avisan de las ApplicationV1 por su propia cadena de clases (renderActorSheet…), no con renderApplication.
+  for (const h of ["renderApplication", "renderActorSheet", "renderItemSheet", "renderDialog"]) Hooks.on(h, (app, html) => marcar(app, app.element ?? html));
+  Hooks.on("renderChatMessageHTML", (_m, html) => { if (html.querySelector?.(".dice-roll, .mosh, .rollTable, img[src*='mosh']")) html.classList.add("mre-piel"); });
 });
 
 /** Vacío = sin escenas ni actores: entonces se importa sin preguntar. */
@@ -31,18 +34,17 @@ const importada = () => game.settings.get(ID, "importada") || game.scenes.some((
 async function importar({ preguntar = true } = {}) {
   const pack = game.packs.get(PACK);
   if (!pack) return ui.notifications.error(t("Importar.SinPack"));
-  const r = reglas();
   if (preguntar) {
     const ok = await foundry.applications.api.DialogV2.confirm({
-      window: { title: t("Importar.Titulo"), icon: "fa-solid fa-door-open" },
-      content: `<p>${t("Importar.Aviso", { reglas: r })}</p>`, yes: { label: t("Importar.Si"), icon: "fa-solid fa-file-import" },
+      window: { title: t("Importar.Titulo"), icon: "fa-solid fa-dungeon" },
+      content: `<p>${t("Importar.Aviso")}</p>`, yes: { label: t("Importar.Si"), icon: "fa-solid fa-file-import" },
       no: { label: t("Importar.No"), icon: "fa-solid fa-xmark" }, rejectClose: false
     });
     if (!ok) { await game.settings.set(ID, "importada", true); return; }
   }
   ui.notifications.info(t("Importar.Empieza"));
   const indice = await pack.getIndex({ fields: [`flags.${ID}`] });
-  const elegida = indice.find((e) => e.flags?.[ID]?.lang === lang() && e.flags?.[ID]?.reglas === r) ?? indice.contents[0];
+  const elegida = indice.find((e) => e.flags?.[ID]?.lang === lang()) ?? indice.contents[0];
   const adv = await pack.getDocument(elegida._id);
   await adv.import({ dialog: false });
   await game.settings.set(ID, "importada", true);
@@ -87,7 +89,7 @@ async function ponerPortada() {
   } catch (e) { console.warn(`${ID} | portada del mundo:`, e); }
 }
 
-// MR- Dirección: el paquete del idioma del mundo (los ids son los mismos en las cuatro versiones de la aventura).
+// MR- Dirección: el paquete del idioma del mundo (los ids son los mismos en las dos versiones de la aventura).
 let registrado = false;
 async function registrarDireccion(api) {
   if (registrado || !api?.registerPack) return;
@@ -99,7 +101,7 @@ async function registrarDireccion(api) {
 Hooks.on("mrDireccion.ready", registrarDireccion);
 
 Hooks.once("ready", async () => {
-  document.body.classList.toggle("mrp-piel-on", game.settings.get(ID, "piel"));
+  document.body.classList.toggle("mre-piel-on", game.settings.get(ID, "piel"));
   const dir = game.modules.get("mr-direccion");
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };

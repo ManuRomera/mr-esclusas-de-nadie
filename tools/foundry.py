@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Construye MR- Las puertas de nadie para dnd5e (Foundry v13-v14):
-  _data/aventura.json        cuatro Adventure: es/en × reglas 2014/2024 (mismos ids: Dirección y enlaces valen para todas)
+"""Construye MR- Esclusas de nadie para Mothership (mosh, Foundry v13-v14):
+  _data/aventura.json         dos Adventure: es y en (mismos ids: Dirección y enlaces valen para las dos)
   content/direccion-LANG.json paquetes de MR- Dirección
-Entradas: content/diarios-LANG.md, tools/srd.json (node tools/srd.mjs), assets/ (arte.py, ayudas.py, audio.py), content/primer-plano.json.
+Entradas: content/diarios-LANG.md, assets/ (arte.py, ayudas.py, audio.py), content/primer-plano.json.
 Uso: python3 tools/foundry.py   y después   node scripts/build.mjs"""
-import copy, hashlib, html, json, re, shutil, sys
+import hashlib, html, json, re, shutil, sys
 from pathlib import Path
 from PIL import Image
 
@@ -13,14 +13,13 @@ sys.path.insert(0, str(R / "tools")); sys.path.insert(0, "/Volumes/Datos_Dock/Fo
 import marca  # noqa: E402
 import perspectiva  # noqa: E402
 
-MOD = "mr-puertas-de-nadie"
-VERSION = json.loads((R / "module.json").read_text())["version"] if (R / "module.json").exists() else "1.0.0"
+MOD = "mr-esclusas-de-nadie"
+VERSION = json.loads((R / "module.json").read_text())["version"]
 A = lambda rel: f"modules/{MOD}/assets/{rel}"
-SRD = json.load(open(R / "tools" / "srd.json"))
 CREDITOS = json.load(open(R / "content" / "creditos-audio.json"))
 ALF = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
 L = lambda es, en: {"es": es, "en": en}
-TITULO = L("MR- Las puertas de nadie", "MR- Nobody's Doors")
+TITULO = L("MR- Esclusas de nadie", "MR- Nobody's Airlocks")
 
 
 def fid(clave):
@@ -30,8 +29,8 @@ def fid(clave):
 
 
 # ---------------------------------------------------------------- carpetas
-CARPETAS = [("Actor", "pnj", L("Los escondidos", "The hidden"), "#7a5c1e"), ("Actor", "guardia", L("La Guardia", "The Watch"), "#2c4257"),
-            ("Scene", "escenas", TITULO, "#4b3a26"), ("JournalEntry", "diarios", TITULO, "#7a5c1e"), ("Playlist", "listas", TITULO, "#7a5c1e")]
+CARPETAS = [("Actor", "presos", L("Los presos", "The prisoners"), "#8a5a1c"), ("Actor", "compania", L("La Compañía", "The Company"), "#7a1f1f"),
+            ("Scene", "escenas", TITULO, "#2a3136"), ("JournalEntry", "diarios", TITULO, "#8a5a1c"), ("Playlist", "listas", TITULO, "#8a5a1c")]
 FOLD = {k: fid(f"carpeta:{k}") for _, k, _, _ in CARPETAS}
 
 
@@ -40,52 +39,43 @@ def carpetas(lang):
              "flags": {MOD: {"carpeta": k}}} for i, (t, k, n, c) in enumerate(CARPETAS)]
 
 
-# ---------------------------------------------------------------- actores (fichas SRD con nombre, retrato y figura propios)
-# slug: (base SRD, carpeta, figura, nombre es, nombre en, generico)
+# ---------------------------------------------------------------- actores (criaturas de mosh 1e; perfiles propios del módulo)
+# slug: (carpeta, nombre es, nombre en, genérico, combate (None = no lucha), instinto, armadura, salud, heridas)
+CIVIL = (20, 30, 0, 10, 1)
 ACTORES = [
-    ("sabina", "plebeyo", "pnj", "sabina", "Sabina Lauro", "Sabina Lauro", False),
-    ("teo", "plebeyo", "pnj", "teo", "Teo Lauro", "Teo Lauro", False),
-    ("damian", "plebeyo", "pnj", "damian", "Damián Ferro", "Damián Ferro", False),
-    ("amaro", "plebeyo", "pnj", "amaro", "Amaro Lauro", "Amaro Lauro", False),
-    ("nuno", "plebeyo", "pnj", "nuno", "Nuno Abrantes", "Nuno Abrantes", False),
-    ("marta", "plebeyo", "pnj", "marta", "Marta Rebelo", "Marta Rebelo", False),
-    ("hijos", "plebeyo", "pnj", "hijos", "Los hijos de Marta", "Marta's children", False),
-    ("lino", "plebeyo", "pnj", "lino", "Lino Mota", "Lino Mota", False),
-    ("ines", "veterano", "guardia", "ines", "Inês Calvo, capitana", "Inês Calvo, captain", False),
-    ("baltasar", "maton", "guardia", "baltasar", "Sargento Baltasar Pires", "Sergeant Baltasar Pires", False),
-    ("baltasar-veterano", "veterano3", "guardia", "baltasar", "Sargento Baltasar Pires (nivel 3)", "Sergeant Baltasar Pires (level 3)", False),
-    ("guardia", "guardia", "guardia", "guardia", "Guardia", "Guard", True),
-    ("mastin", "mastin", "guardia", "mastin", "Mastín de la Guardia", "Watch mastiff", True),
+    ("teo", "compania", "Teo", "Teo", False, 25, 45, 0, 12, 2),
+    ("ines", "compania", "Inês Calvo, jefa de guardia", "Inês Calvo, head of the guard", False, None, 40, 0, 10, 1),
+    ("damian", "compania", "Damián Ferro", "Damián Ferro", False, 30, 30, 3, 12, 2),
+    ("guardia", "compania", "Guardia de traslado", "Transfer guard", True, 35, 30, 5, 12, 2),
+    ("lino", "presos", "Lino Mota", "Lino Mota", False, *CIVIL),
+    ("bento", "presos", "Bento Sá", "Bento Sá", False, *CIVIL),
+    ("marta", "presos", "Marta", "Marta", False, *CIVIL),
+    ("hijos", "presos", "Los hijos de Marta", "Marta's children", False, None, 30, 0, 6, 1),
+    ("sabina", "presos", "Sabina", "Sabina", False, *CIVIL),
+    ("amaro", "presos", "Amaro", "Amaro", False, *CIVIL),
+    ("nuno", "presos", "Nuno Abrantes", "Nuno Abrantes", False, *CIVIL),
 ]
 ACTOR_ID = {a[0]: fid(f"actor:{a[0]}") for a in ACTORES}
 BIO = {}  # slug -> {lang: html}, sale de «Quién es quién»
 
 
-def limpia(d):
-    d = copy.deepcopy(d); d.pop("_key", None)
-    for k in ("items", "effects"):
-        for x in d.get(k, []): x.pop("_key", None)
-    return d
+def actor(a, lang):
+    slug, carpeta, n_es, n_en, gen, comb, inst, arm, salud, heridas = a
+    nombre = n_es if lang == "es" else n_en
+    stat = lambda v: {"value": v or 0, "min": 0, "max": 99, "enabled": v is not None}
+    return {"_id": ACTOR_ID[slug], "name": nombre, "type": "creature", "img": A(f"actores/retratos/{slug}.webp"),
+            "system": {"description": "", "biography": f'<div class="mre-bio">{BIO.get(slug, {}).get(lang, "")}</div>',
+                       "health": {"value": salud, "min": 0, "max": salud}, "hits": {"value": 0, "min": 0, "max": heridas},
+                       "stats": {"combat": stat(comb), "instinct": stat(inst),
+                                 "armor": {"value": arm, "mod": 0, "min": 0, "max": 99, "damageReduction": 0, "cover": "none", "enabled": arm > 0}}},
+            "prototypeToken": {"name": nombre.split(",")[0], "displayName": 30, "actorLink": not gen, "disposition": -1 if carpeta == "compania" else 0,
+                               "texture": {"src": A(f"actores/figuras/{slug}.webp"), "scaleX": 1, "scaleY": 1, "fit": "contain"},
+                               "width": 1, "height": 1, "lockRotation": True, "bar1": {"attribute": "health"}, "displayBars": 20,
+                               "sight": {"enabled": False}, "ring": {"enabled": False}},
+            "items": [], "effects": [], "folder": FOLD[carpeta], "sort": 0, "ownership": {"default": 0}, "flags": {MOD: {"slug": slug}}}
 
 
-def actor(a, reglas, lang):
-    slug, base, carpeta, fig, n_es, n_en, gen = a
-    pack = "monsters" if reglas == "2014" else "actors24"
-    base = {"veterano3": "veterano" if reglas == "2014" else "guerrero"}.get(base, base)
-    src = SRD[pack][base]; d = limpia(src); nombre = n_es if lang == "es" else n_en
-    d.update({"_id": ACTOR_ID[slug], "name": nombre, "img": A(f"actores/retratos/{fig}.webp"), "folder": FOLD[carpeta], "sort": 0,
-              "ownership": {"default": 0}, "flags": {MOD: {"slug": slug, "figura": fig}}})
-    d["_stats"] = {"compendiumSource": f"Compendium.dnd5e.{pack}.Actor.{src['_id']}"}
-    bio = BIO.get(slug, {}).get(lang, "")
-    d["system"]["details"]["biography"] = {"value": bio, "public": ""}
-    t = d["prototypeToken"]
-    t.update({"name": nombre.split(",")[0].split(" (")[0].replace("Sargento ", "").replace("Sergeant ", ""), "displayName": 30,
-              "actorLink": not gen, "disposition": -1 if carpeta == "guardia" else 0, "ring": {"enabled": False}})
-    t["texture"] = {**t.get("texture", {}), "src": A(f"actores/figuras/{fig}.webp"), "scaleX": 1, "scaleY": 1}
-    return d
-
-
-# ---------------------------------------------------------------- diarios (content/diarios-LANG.md -> HTML de dnd5e)
+# ---------------------------------------------------------------- diarios (content/diarios-LANG.md -> HTML)
 def enlaces(s, lang):
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", s)
@@ -113,9 +103,7 @@ def bloques(lineas, lang):
             caja = []
             while i < len(lineas) and lineas[i].startswith(":: "): caja.append(lineas[i][3:]); i += 1
             tit, cuerpo = caja[0], caja[1:]
-            h = ""
-            for c in cuerpo:
-                h += (f'<div class="narrative"><p>{enlaces(c[2:], lang)}</p></div>' if c.startswith("> ") else f"<p>{enlaces(c, lang)}</p>")
+            h = "".join(f'<div class="narrative"><p>{enlaces(c[2:], lang)}</p></div>' if c.startswith("> ") else f"<p>{enlaces(c, lang)}</p>" for c in cuerpo)
             out.append(f'<aside class="notable"><h4>{enlaces(tit, lang)}</h4>{h}</aside>')
         elif ln.startswith("### "): out.append(f"<h3>{enlaces(ln[4:], lang)}</h3>"); i += 1
         elif ln.startswith("- "):
@@ -141,10 +129,28 @@ def bloques(lineas, lang):
     return "\n".join(out)
 
 
+# Fichas de evaluación en blanco, una por tripulante (diario 13): el director las rellena en mesa.
+SUJETO = L(("## Sujeto n.º {n} {{sujeto-{n}}}",
+            ["| Perfil Tolva | |", "|---|---|", "| Nombre en el expediente | |", "| Motivo de impago | |",
+             "| Situación 1 (módulo, elección) | |", "| Situación 2 | |", "| Situación 3 | |", "| Situación 4 | |", "| Situación 5 | La verdad: pendiente |",
+             "| Lealtad · Obediencia · Sacrificable | __/10 · __/10 · __/10 |", "| Comentario del evaluador | «» |",
+             "| Puja actual · Comprador | ___ créditos · CTR-118 |"]),
+           ("## Subject no. {n} {{sujeto-{n}}}",
+            ["| Hopper Profile | |", "|---|---|", "| Name on file | |", "| Reason for default | |",
+             "| Situation 1 (module, choice) | |", "| Situation 2 | |", "| Situation 3 | |", "| Situation 4 | |", "| Situation 5 | The truth: pending |",
+             "| Loyalty · Obedience · Expendable | __/10 · __/10 · __/10 |", "| Evaluator's comment | «» |",
+             "| Current bid · Buyer | ___ credits · CTR-118 |"]))
+
+
 def lee(lang):
     """[(clave diario, nombre, [(clave pagina, nombre, lineas)])]"""
-    js = []
+    tit, tabla = SUJETO[lang]; lineas = []
     for ln in (R / "content" / f"diarios-{lang}.md").read_text().splitlines():
+        if ln.strip() == "{{SUJETOS}}":
+            for n in range(1, 6): lineas += [tit.format(n=n), ""] + tabla + [""]
+        else: lineas.append(ln)
+    js = []
+    for ln in lineas:
         m = re.match(r"^(#{1,2}) (.+?) \{([\w-]+)\}$", ln)
         if m and m.group(1) == "#": js.append((m.group(3), m.group(2), [])); continue
         if m: js[-1][2].append((m.group(3), m.group(2), [])); continue
@@ -154,34 +160,30 @@ def lee(lang):
 
 PAG = {}
 J_AYUDAS = fid("diario:ayudas")
-AYUDAS = {1: L("La orden de traslado", "The transfer order"), 2: L("La orden del sargento", "The sergeant's orders"),
-          3: L("La nota por debajo de la puerta", "The note under the door"), 4: L("Las reglas de las puertas", "The rules of the doors"),
-          5: L("¿Qué puerta abrías?", "Which door were you opening?")}
+AYUDAS = {1: L("Orden de ingreso", "Admission order"), 2: L("¿Por qué caíste en impago?", "Why did you default?"),
+          3: L("El contrato de Sabina, cláusula 31.4", "Sabina's contract, clause 31.4"), 4: L("La nota de Nuno", "Nuno's note"),
+          5: L("La pantalla que Damián no mira", "The screen Damián doesn't watch"), 6: L("Perfil Tolva", "Hopper Profile")}
 
 
 def ids_paginas():
     for jc, _, ps in lee("es"):
         for pc, _, _ in ps: PAG[pc] = f"JournalEntry.{fid('diario:' + jc)}.JournalEntryPage.{fid('pagina:' + jc + ':' + pc)}"
     for n in AYUDAS: PAG[f"ayuda-{n}"] = f"JournalEntry.{J_AYUDAS}.JournalEntryPage.{fid(f'pagina:ayuda:{n}')}"
-    PAG["guia"] = PAG["guia"]
 
 
 def creditos(lang):
     es = lang == "es"
     mus = "".join(f"<li><em>{html.escape(m['titulo'])}</em> — {html.escape(m['autor'])} ({m['licencia']})</li>" for m in CREDITOS["musica"])
     bib = "".join(f"<li>{html.escape(m['titulo'])} — {html.escape(m['autor'])} ({m['licencia']})</li>" for m in CREDITOS["biblioteca"])
-    fs = "".join(f"<li>{html.escape(f['titulo'])} — {html.escape(f['autor'])} (freesound.org/s/{f['id']}, CC0)</li>" for f in CREDITOS["freesound"])
     if es:
-        return (f"<p><em>Las puertas de nadie</em> es una aventura original de Manuel Romera Chinchilla (MR-): texto, escenas, retratos, figuras y "
-                f"ayudas. Las fichas de los personajes no jugadores salen del <strong>System Reference Document 5.1 y 5.2</strong> de Wizards of the Coast, "
-                f"con licencia <strong>Creative Commons Atribución 4.0</strong> (incluidos en el sistema dnd5e de Foundry).</p>"
-                f"<h3>Música</h3><ul>{mus}</ul><h3>Ambientes y efectos</h3><ul>{bib}{fs}</ul>"
-                f"<p>Letras de las ayudas: IM Fell English (Igino Marini) y Caveat (Impallari Type), licencia SIL Open Font.</p>")
-    return (f"<p><em>Nobody's Doors</em> is an original adventure by Manuel Romera Chinchilla (MR-): text, scenes, portraits, figures and handouts. "
-            f"The non-player character stat blocks come from Wizards of the Coast's <strong>System Reference Document 5.1 and 5.2</strong>, "
-            f"licensed under <strong>Creative Commons Attribution 4.0</strong> (bundled with Foundry's dnd5e system).</p>"
-            f"<h3>Music</h3><ul>{mus}</ul><h3>Ambiences and effects</h3><ul>{bib}{fs}</ul>"
-            f"<p>Handout typefaces: IM Fell English (Igino Marini) and Caveat (Impallari Type), SIL Open Font Licence.</p>")
+        return (f"<p><em>Esclusas de nadie</em> es una aventura original de Manuel Romera Chinchilla (MR-): texto, escenas, retratos, figuras, ayudas "
+                f"y perfiles de los personajes no jugadores. Es una obra independiente para <strong>Mothership 1.ª edición</strong>; no está afiliada a "
+                f"Tuesday Knight Games.</p><h3>Música</h3><ul>{mus}</ul><h3>Ambientes y efectos</h3><ul>{bib}</ul>"
+                f"<p>Letras: Special Elite (Astigmatic) y Caveat (Impallari Type), licencia SIL Open Font.</p>")
+    return (f"<p><em>Nobody's Airlocks</em> is an original adventure by Manuel Romera Chinchilla (MR-): text, scenes, portraits, figures, handouts "
+            f"and non-player character profiles. It is an independent work for <strong>Mothership 1st edition</strong>, not affiliated with "
+            f"Tuesday Knight Games.</p><h3>Music</h3><ul>{mus}</ul><h3>Ambiences and effects</h3><ul>{bib}</ul>"
+            f"<p>Typefaces: Special Elite (Astigmatic) and Caveat (Impallari Type), SIL Open Font Licence.</p>")
 
 
 def diarios(lang):
@@ -209,24 +211,22 @@ def bios(lang):
         for pc, _, lineas in ps:
             texto = "\n".join(l for l in lineas if not l.startswith("@Actor"))
             BIO.setdefault(pc, {})[lang] = bloques(texto.splitlines(), lang)
-    for s in ("hijos",): BIO.setdefault(s, {}).update(BIO.get("marta", {}))
-    BIO.setdefault("baltasar-veterano", {}).update(BIO.get("baltasar", {}))
+    BIO.setdefault("hijos", {}).update(BIO.get("marta", {}))
 
 
 # ---------------------------------------------------------------- audio
-ETIQ = {"puerta": L("Puerta que chirría", "Creaking door"), "campana": L("Campana", "Bell"), "golpe-metal": L("Golpe de acero", "Steel strike"),
-        "latido": L("Latido", "Heartbeat"), "piedra": L("Piedra que muele", "Grinding stone"), "perro": L("El perro", "The dog"),
-        "martillo": L("Martillo en la cuña", "Hammer on a wedge"), "imprenta": L("La prensa", "The press"), "portazo": L("Portazo", "Door slams open"),
-        "lluvia": L("Lluvia", "Rain"), "corriente": L("Corriente del hueco", "Draught from the gap"), "viento": L("Viento", "Wind"),
-        "horno": L("Horno", "Oven"), "reloj": L("Reloj", "Clock")}
-ICONO = {"puerta": "door-open", "campana": "bell", "golpe-metal": "shield-halved", "latido": "heart-pulse", "piedra": "cube", "perro": "dog",
-         "martillo": "hammer", "imprenta": "scroll", "portazo": "door-closed", "lluvia": "cloud-rain", "corriente": "wind", "viento": "wind",
-         "horno": "fire", "reloj": "clock"}
-NOMBRE_MUSICA = {"seis-puertas": L("Las seis puertas", "The six doors"), "hueco": L("El hueco", "The gap"), "casa-damian": L("La casa de Damián", "Damián's house"),
-                 "cocina": L("La cocina", "The kitchen"), "polvo": L("Las salas del polvo", "The dust rooms"), "cuerdas": L("La sala de las cuerdas", "The room of ropes"),
-                 "imprenta": L("La imprenta", "The print shop"), "gozne": L("El Gozne", "The Hinge"), "patio": L("El patio de la cerería", "The chandlery yard"),
-                 "epilogo": L("La mesa", "The table"), "motivo-tension": L("Tensión", "Tension"), "motivo-combate": L("Combate", "Combat"),
-                 "motivo-melancolia": L("Melancolía", "Melancholy")}
+ETIQ = {"ventilacion": L("Ventilación", "Ventilation"), "maquinas": L("Máquinas", "Machinery"), "casco": L("Casco", "Hull"),
+        "sirena": L("Sirena del ciclo", "Cycle siren"), "escotilla": L("Escotilla", "Hatch"), "rieles": L("Raíles", "Rails"),
+        "volante": L("Volante", "Wheel"), "interfono": L("Intercomunicador", "Intercom"), "pitido": L("Pitido", "Beep"),
+        "latido": L("Latido", "Heartbeat"), "papeles": L("Papeles", "Papers"), "disparo": L("Disparo", "Shot"), "golpe": L("Golpe", "Blow")}
+ICONO = {"ventilacion": "fan", "maquinas": "gears", "casco": "water", "sirena": "triangle-exclamation", "escotilla": "circle-dot", "rieles": "grip-lines",
+         "volante": "circle-notch", "interfono": "tower-broadcast", "pitido": "wave-square", "latido": "heart-pulse", "papeles": "file-lines",
+         "disparo": "gun", "golpe": "hand-fist"}
+NOMBRE_MUSICA = {"portada": L("La Tolva", "The Hopper"), "celdas": L("El despertar", "The awakening"), "esclusa": L("La esclusa", "The airlock"),
+                 "colada": L("La colada", "The laundry"), "puesto": L("El puesto de guardia", "The guard post"), "galera": L("La galera", "The galley"),
+                 "enfermeria": L("La enfermería", "The infirmary"), "aislamiento": L("El aislamiento", "Isolation"), "control": L("El control", "Control"),
+                 "epilogo": L("La mesa", "The table"), "motivo-tension": L("Tensión", "Tension"), "motivo-combate": L("Forcejeo", "Struggle"),
+                 "motivo-melancolia": L("Lo que cuesta", "What it costs")}
 
 
 def listas(lang):
@@ -247,19 +247,17 @@ def listas(lang):
 # ---------------------------------------------------------------- escenas
 # (imagen, nombre es, nombre en, música, efectos y ambientes, figuras, ayudas, página de lectura)
 ESC = [
-    ("00-portada", "Las puertas de nadie", "Nobody's Doors", "seis-puertas", ["amb-lluvia"], [], [5], "guia"),
-    ("01-seis-puertas", "La sala de las seis puertas", "The room of six doors", "seis-puertas", ["sfx-piedra", "sfx-puerta", "sfx-portazo", "sfx-martillo"], ["sabina", "damian"], [4, 5], "seis"),
-    ("03-dormitorio", "El dormitorio", "The bedroom", "casa-damian", ["amb-lluvia", "sfx-puerta"], ["damian", "sabina"], [], "seis"),
-    ("02-el-hueco", "El hueco", "The gap", "hueco", ["amb-corriente", "sfx-piedra", "sfx-latido"], ["teo", "damian", "sabina"], [], "hueco"),
-    ("05-cocina", "La cocina de Sabina", "Sabina's kitchen", "cocina", ["amb-horno", "sfx-piedra", "sfx-puerta"], ["sabina", "teo", "damian"], [4], "cocina"),
-    ("04-cuarto-amaro", "El cuarto de Amaro", "Amaro's room", "casa-damian", ["amb-reloj", "amb-lluvia"], ["amaro", "teo", "damian", "sabina"], [], "amaro"),
-    ("06-salas-polvo", "Las salas del polvo", "The dust rooms", "polvo", ["amb-viento", "sfx-piedra", "sfx-perro", "sfx-martillo"], [], [3], "polvo"),
-    ("07-sala-cuerdas", "La sala de las cuerdas", "The room of ropes", "cuerdas", ["amb-lluvia", "sfx-portazo", "sfx-piedra"], ["marta", "hijos"], [], "cuerdas"),
-    ("08-imprenta", "La imprenta de Nuno", "Nuno's print shop", "imprenta", ["sfx-imprenta", "sfx-piedra", "sfx-perro"], ["nuno", "sabina"], [1], "imprenta"),
-    ("09-gozne", "El Gozne", "The Hinge", "gozne", ["amb-lluvia", "sfx-piedra", "sfx-golpe-metal", "sfx-perro", "sfx-portazo"],
-     ["nuno", "sabina", "teo", "damian", "marta", "hijos", "guardia"], [1, 2], "gozne"),
-    ("10-patio-cereria", "El patio de la cerería", "The chandlery yard", "patio", ["amb-lluvia", "sfx-perro", "sfx-golpe-metal"], ["ines", "guardia", "mastin"], [], "salidas"),
-    ("11-sala-mesa", "La mesa de cuatro sillas", "The table of four chairs", "epilogo", ["amb-horno", "sfx-puerta", "sfx-campana"], ["lino"], [], "mesa"),
+    ("00-portada", "Esclusas de nadie", "Nobody's Airlocks", "portada", ["amb-ventilacion"], [], [], "guia"),
+    ("01-celdas", "El despertar", "The awakening", "celdas", ["amb-ventilacion", "sfx-interfono", "sfx-rieles", "sfx-escotilla", "sfx-sirena"], ["teo"], [1, 2], "despertar"),
+    ("02-esclusa", "La esclusa de dos llaves", "The two-key airlock", "esclusa", ["amb-ventilacion", "sfx-volante", "sfx-sirena", "sfx-escotilla"], ["lino", "bento", "teo"], [], "esclusa"),
+    ("03-colada", "La colada", "The laundry", "colada", ["amb-maquinas", "sfx-escotilla", "sfx-latido"], ["marta", "hijos", "teo"], [], "colada"),
+    ("04-puesto", "El puesto de guardia", "The guard post", "puesto", ["amb-ventilacion", "sfx-interfono", "sfx-papeles", "sfx-golpe"], ["damian"], [5], "puesto"),
+    ("05-galera", "La galera", "The galley", "galera", ["amb-maquinas", "sfx-papeles", "sfx-escotilla"], ["sabina", "teo"], [3], "galera"),
+    ("06-enfermeria", "La enfermería", "The infirmary", "enfermeria", ["amb-ventilacion", "sfx-pitido", "sfx-latido"], ["amaro"], [], "enfermeria"),
+    ("07-aislamiento", "El aislamiento", "Isolation", "aislamiento", ["amb-casco", "sfx-papeles"], ["nuno"], [4], "aislamiento"),
+    ("08-control", "El módulo de control", "The control module", "control", ["amb-maquinas", "sfx-pitido", "sfx-sirena", "sfx-escotilla", "sfx-disparo"],
+     ["teo", "ines", "guardia"], [6], "control"),
+    ("09-mesa", "Después", "Afterwards", "epilogo", ["amb-ventilacion"], [], [], "despues"),
 ]
 PRIMER = json.load(open(R / "content" / "primer-plano.json")) if (R / "content" / "primer-plano.json").exists() else {}
 
@@ -285,10 +283,10 @@ def escenas(lang):
                                                          "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
                 "x": mx, "y": my, "width": mw, "height": mh, "elevation": 1000, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
                 "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": True, "autoplay": True, "volume": 0}, "flags": {}}
-        out.append({"_id": fid(f"escena:{slug}"), "name": f"{i:02d} · {nombre}", "navName": nombre, "active": False, "navigation": i < 6, "navOrder": i,
+        out.append({"_id": fid(f"escena:{slug}"), "name": f"{i:02d} · {nombre}", "navName": nombre, "active": False, "navigation": i < 9, "navOrder": i,
                     "background": {"src": A(f"escenas/{img}.webp"), "anchorX": 0, "anchorY": 0, "offsetX": 0, "offsetY": 0, "scaleX": 1, "scaleY": 1, "tint": "#ffffff"},
-                    "width": w, "height": h, "padding": 0, "backgroundColor": "#14100c",
-                    "grid": {"type": 0, "size": 200, "style": "solidLines", "thickness": 1, "color": "#000000", "alpha": 0, "distance": 5, "units": "ft"},
+                    "width": w, "height": h, "padding": 0, "backgroundColor": "#0e1214",
+                    "grid": {"type": 0, "size": 200, "style": "solidLines", "thickness": 1, "color": "#000000", "alpha": 0, "distance": 1, "units": "m"},
                     "tokenVision": False, "fog": {"exploration": False}, "environment": {"darknessLevel": 0}, "initial": None,
                     "playlist": None, "playlistSound": None, "walls": [], "lights": [], "tokens": [], "notes": [], "tiles": [tile] + primeros_planos(slug, img, w, h),
                     "drawings": [], "sounds": [], "templates": [], "regions": [], "thumb": A(f"escenas/thumbs/{img}.webp"), "folder": FOLD["escenas"],
@@ -301,29 +299,32 @@ def direccion(lang):
     es = lang == "es"
     ref = lambda k: {"flag": [MOD, "slug", k]}
     cue = lambda k: {"label": ETIQ[k.split("-", 1)[1]][lang], "icon": ICONO[k.split("-", 1)[1]], "sound": ref(k)}
-    motivos = [("tension", L("Tensión", "Tension"), "eye"), ("combate", L("Combate", "Combat"), "hand-fist"), ("melancolia", L("Melancolía", "Melancholy"), "cloud-rain")]
-    dev = L(["La cocina de Sabina se pega a casa de Damián.", "La sala de las cuerdas se pega a casa del antiguo amo de Marta.",
-             "La imprenta se pega al cuerpo de guardia.", "Todos los refugios quedan pegados: la capitana entra con todos sus guardias."],
-            ["Sabina's kitchen sticks to Damián's house.", "The room of ropes sticks to the house of Marta's old master.",
-             "The print shop sticks to the guardhouse.", "Every refuge is stuck: the captain comes in with all her guards."])
-    giro = L(["Primer asalto: el laberinto empieza a girar.", "Segundo asalto: todas las puertas rechinan a la vez.", "Tercer asalto: cada refugio tiene puerta nueva."],
-             ["First round: the maze starts to turn.", "Second round: every door grinds at once.", "Third round: every refuge has a new door."])
-    hitos = [("reglas", L("Si se cierran las seis, la sala gira", "Shut all six and the room turns")),
-             ("devolucion", L("Las salas vuelven a casa de quien más busca", "Rooms return to whoever searches hardest")),
-             ("gozne", L("El Gozne: dos puertas a la vez", "The Hinge: two doors at once")),
-             ("guardia", L("La Guardia busca a Nuno", "The Watch is after Nuno")),
-             ("hojas", L("Las cuarenta hojas", "The forty sheets")),
-             ("una-hoja", L("Con una hoja basta", "One sheet is enough"))]
-    pack = {"schema": 1, "id": MOD, "title": TITULO[lang], "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "CC BY 4.0 (SRD) · MR-",
+    motivos = [("tension", NOMBRE_MUSICA["motivo-tension"], "eye"), ("combate", NOMBRE_MUSICA["motivo-combate"], "hand-fist"),
+               ("melancolia", NOMBRE_MUSICA["motivo-melancolia"], "scale-unbalanced")]
+    ciclo = L(["Un módulo cambia de sitio.", "Un módulo cambia de sitio.", "Un módulo cambia de sitio.", "Un módulo cambia de sitio.",
+               "El ciclo acopla la enfermería o el puesto a su celda: el control queda al lado.",
+               "La puja se adjudica: los guardias de traslado entran por la puerta fija del control."],
+              ["A module changes place.", "A module changes place.", "A module changes place.", "A module changes place.",
+               "The cycle docks the infirmary or the guard post onto their cell: control is next door.",
+               "The bid is awarded: the transfer guards come in through control's fixed door."])
+    presion = L(["Corte de oxígeno: diez minutos de aire.", "Luces: todo a oscuras salvo el piloto rojo.", "Falsa alarma: despresurización en el módulo de al lado."],
+                ["Oxygen cut: ten minutes of air.", "Lights: everything dark except the red light.", "False alarm: depressurisation in the next module."])
+    hitos = [("ec7", L("EC-7 es Evaluación Conductual", "BE-7 is Behavioural Evaluation")),
+             ("camaras", L("Las cámaras leen el pulso", "The cameras read your pulse")),
+             ("clausula", L("La cláusula 31.4", "Clause 31.4")),
+             ("perfil", L("Venden lo que hacemos: el Perfil Tolva", "They sell what we do: the Hopper Profile")),
+             ("ines", L("Inês no sabe nada", "Inês knows nothing")),
+             ("teo", L("Teo es el evaluador", "Teo is the evaluator"))]
+    pack = {"schema": 1, "id": MOD, "title": TITULO[lang], "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "MR-",
             "settings": {"fade": 3.5,
                          "motifs": [{"id": i, "label": l[lang], "icon": c, "music": ref(f"motivo-{i}")} for i, l, c in motivos],
-                         "effects": [cue("sfx-piedra"), cue("sfx-puerta"), cue("sfx-latido")],
+                         "effects": [cue("sfx-sirena"), cue("sfx-rieles"), cue("sfx-interfono")],
                          "markers": {"clocks": [
-                             {"id": "devolucion", "label": "La Devolución" if es else "The Return", "segments": 4, "public": False, "announce": False, "phrases": dev[lang]},
-                             {"id": "giro", "label": "El giro" if es else "The Turn", "segments": 3, "public": True, "announce": True, "phrases": giro[lang]}],
+                             {"id": "ciclo", "label": "Ciclo de reacoplamiento" if es else "Re-docking cycle", "segments": 6, "public": True, "announce": True, "phrases": ciclo[lang]},
+                             {"id": "presion", "label": "Presión" if es else "Pressure", "segments": 3, "public": False, "announce": False, "phrases": presion[lang]}],
                              "milestones": [{"id": k, "label": l[lang], "public": True} for k, l in hitos]}},
             "scenes": []}
-    nombres = {a[0]: (a[4] if es else a[5]) for a in ACTORES}
+    nombres = {a[0]: (a[2] if es else a[3]) for a in ACTORES}
     for i, (img, n_es, n_en, mus, cues, figs, ays, lectura) in enumerate(ESC):
         pack["scenes"].append({
             "ref": {"flag": [MOD, "slug", f"e{i:02d}"]}, "order": i, "name": n_es if es else n_en,
@@ -335,12 +336,12 @@ def direccion(lang):
     return pack
 
 
-DESC = L("<p>Cuatro desconocidos caen, cada uno por su puerta, en un laberinto de habitaciones escondidas. Esta noche la Guardia ha forzado la entrada "
-         "y cada refugio vuelve a casa de quien más busca a quien vive en él. Una sesión de dos horas para nivel 1-3: diarios con las tiradas enlazadas, "
-         "doce escenas, retratos y figuras, cinco ayudas, banda sonora e integración con MR- Dirección.</p>",
-         "<p>Four strangers fall, each through their own door, into a maze of hidden rooms. Tonight the Watch has forced the way in, and every refuge "
-         "is returning to the house of whoever most wants to find the person living in it. A two-hour session for levels 1-3: journals with linked rolls, "
-         "twelve scenes, portraits and figures, five handouts, a soundtrack and MR- Dirección integration.</p>")
+DESC = L("<p>La tripulación despierta presa en la Tolva, la cárcel de deudores de una refinería orbital. Los módulos cambian de sitio y cada uno trae "
+         "una elección que cuesta; averiguar quién los metió ahí, y por qué, es la partida. Una sesión de 3-4 horas para Mothership 1.ª edición: diarios, "
+         "diez escenas, retratos y figuras, seis ayudas, fichas de evaluación, banda sonora e integración con MR- Dirección.</p>",
+         "<p>The crew wake up as prisoners in the Hopper, the debtors' prison of an orbital refinery. The modules move and each one brings a choice "
+         "that costs; finding out who put them there, and why, is the game. A 3-4 hour session for Mothership 1st edition: journals, ten scenes, "
+         "portraits and figures, six handouts, evaluation records, a soundtrack and MR- Dirección integration.</p>")
 
 
 def main():
@@ -348,15 +349,12 @@ def main():
     advs = []
     for lang in ("es", "en"):
         bios(lang)
-        js, esc, pls = diarios(lang), escenas(lang), listas(lang)
-        for reglas in ("2014", "2024"):
-            acts = [actor(a, reglas, lang) for a in ACTORES]
-            for k, d in enumerate(acts): d["sort"] = (k + 1) * 100
-            regla_txt = {"es": {"2014": "reglas de 2014", "2024": "reglas de 2024"}, "en": {"2014": "2014 rules", "2024": "2024 rules"}}[lang][reglas]
-            advs.append({"_id": fid(f"aventura:{lang}:{reglas}"), "name": f"{TITULO[lang]} ({regla_txt})", "img": A("escenas/00-portada.webp"),
-                         "sort": len(advs), "caption": f"D&D 5.ª · {regla_txt}" if lang == "es" else f"D&D 5e · {regla_txt}", "description": DESC[lang],
-                         "actors": acts, "items": [], "scenes": esc, "journal": js, "playlists": pls, "tables": [], "macros": [], "cards": [],
-                         "combats": [], "folders": carpetas(lang), "flags": {MOD: {"version": VERSION, "lang": lang, "reglas": reglas}}})
+        acts = [actor(a, lang) for a in ACTORES]
+        for k, d in enumerate(acts): d["sort"] = (k + 1) * 100
+        advs.append({"_id": fid(f"aventura:{lang}"), "name": TITULO[lang], "img": A("escenas/00-portada.webp"), "sort": len(advs),
+                     "caption": "Mothership 1.ª edición" if lang == "es" else "Mothership 1st edition", "description": DESC[lang],
+                     "actors": acts, "items": [], "scenes": escenas(lang), "journal": diarios(lang), "playlists": listas(lang), "tables": [],
+                     "macros": [], "cards": [], "combats": [], "folders": carpetas(lang), "flags": {MOD: {"version": VERSION, "lang": lang}}})
         direccion(lang)
     (R / "_data").mkdir(exist_ok=True)
     json.dump(advs, open(R / "_data" / "aventura.json", "w"), ensure_ascii=False)

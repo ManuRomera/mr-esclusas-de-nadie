@@ -2,7 +2,7 @@
 // elevación = base × 100), cada ficha toma la elevación de sus pies (altura en la escena × 100). Quien tiene los pies por encima de
 // la base de un objeto está detrás y queda tapado; quien los tiene por debajo, delante y encima. Sin dependencias: copiable a otro
 // módulo cambiando ID.
-const ID = "mr-puertas-de-nadie";
+const ID = "mr-esclusas-de-nadie";
 const OPT = "mrPrimerPlano";
 
 const tienePrimerPlano = scene => !!scene?.tiles?.some(t => t.flags?.[ID]?.primerPlano !== undefined);
