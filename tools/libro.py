@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Maqueta el libro de Esclusas de nadie (HTML → Chrome headless → PDF A4), en español y en inglés, desde la misma fuente
 que el módulo: content/diarios-LANG.md y el arte de assets/. Portada a sangre, créditos e índice con páginas, un capítulo por diario
-(01-13) a dos columnas justificadas con guionado, perfiles de Mothership, las seis ayudas y contraportada.
+(01-07 y las hojas) a dos columnas justificadas con guionado, perfiles de Mothership, las ocho ayudas y contraportada.
 Salida: docs/pdf/Esclusas-de-nadie.pdf y docs/pdf/Nobodys-Airlocks.pdf
 Uso: python3 tools/libro.py"""
 import html, json, re, subprocess, sys
@@ -23,16 +23,16 @@ esc = html.escape
 NOMBRE = {"es": "Esclusas-de-nadie", "en": "Nobodys-Airlocks"}
 
 # capítulo (clave del diario) -> escena de cabecera
-CABECERA = {"antes": "00-portada", "despertar": "01-celdas", "esclusa": "02-esclusa", "colada": "03-colada", "puesto": "04-puesto",
-            "galera": "05-galera", "enfermeria": "06-enfermeria", "aislamiento": "07-aislamiento", "control": "08-control", "despues": "09-mesa"}
+CABECERA = {"antes": "10-memorial", "sesion-1": "20-tambor-1", "sesion-2": "21-tambor-2", "final": "12-control",
+            "trampas-y-vacias": "13-foso", "recuerdos": "11-santa-barbara", "personas": "14-muelle", "hojas": "00-portada"}
 LAMINAS = {}
 
 TX = {
-    "es": dict(sub="¿Quién tiene derecho a saber quién eres?", pie="Aventura para <b>Mothership 1.ª edición</b> · 3–5 tripulantes · una sesión de 3–4 horas",
+    "es": dict(sub="Hace seis años salisteis vivos de aquel bote.", pie="Aventura para <b>Mothership 1.ª edición</b> · cuatro pregenerados · dos sesiones",
                indice="Índice", cap="Capítulo", perfiles="Apéndice A · Perfiles", ayudas="Apéndice B · Ayudas para la mesa",
-               ayuda="Ayuda", gancho="La tripulación despierta, cada uno en una celda de seis escotillas, con un número cosido en la manga. Es la Tolva, la cárcel de deudores de una refinería en órbita. Los módulos cambian de sitio, cada uno trae una elección que cuesta, y averiguar quién los metió ahí, y por qué, es la partida.",
-               contra_t="Cada escotilla tiene un precio", contra="Una esclusa que solo se abre si dos se quedan dentro. Una cápsula con tres asientos y una madre con dos hijos. Un guardia amable que busca a una mujer. Y una cámara con el piloto rojo encendido que lo apunta todo.",
-               contra2="Aventura de una sesión para <b>Mothership 1.ª edición</b>. Tiene módulo para Foundry VTT con escenas, música, fichas y MR- Dirección.",
+               ayuda="Ayuda", gancho="Despertáis atados a los asientos del bote salvavidas 2 del Santa Bárbara, la plataforma minera donde murieron treinta y una personas. Pero no estáis en el bote: estáis en el Tambor, un cilindro de salas que gira cada pocos minutos. El lunes declaráis ante el juez. Alguien quiere saber qué vais a decir.",
+               contra_t="Alguien tiene que quedarse", contra="Una escotilla que hay que sujetar con alguien al otro lado. Una caja de víveres para uno menos. Una grabación de cuarenta y siete segundos que se corta justo al final. Y una mujer educada en una pantalla que nunca dice «muerte»: dice «quedarse».",
+               contra2="Aventura de dos sesiones para <b>Mothership 1.ª edición</b>. Tiene módulo para Foundry VTT con el Tambor en 3D, escenas, voces, música, fichas y MR- Dirección.",
                quien="Quién", comb="Combate", inst="Instinto", arm="Armadura", salud="Salud", her="Heridas", no="no lucha",
                nota_perf="Perfiles propios de este módulo, con el formato de criatura de Mothership 1.ª edición. Daño de las armas: el del manual.",
                cred=lambda: (f"<p><b>Historia, texto, arte, maquetación y módulo de Foundry:</b> Manuel Romera Chinchilla (MR-). Edición {VERSION}. "
@@ -40,11 +40,11 @@ TX = {
                              "<p>Obra independiente para <i>Mothership</i> 1.ª edición. No está afiliada a Tuesday Knight Games ni cuenta con su respaldo.</p>"
                              "<p>Letras: Special Elite (Astigmatic), Crimson Text (Sebastian Kosch) y Caveat (Impallari Type), licencia SIL Open Font. "
                              "Se permite imprimir y fotocopiar para uso personal.</p>")),
-    "en": dict(sub="Who has the right to know who you are?", pie="An adventure for <b>Mothership 1st edition</b> · 3–5 crew members · one 3–4 hour session",
+    "en": dict(sub="Six years ago you got out of that boat alive.", pie="An adventure for <b>Mothership 1st edition</b> · four pregenerated characters · two sessions",
                indice="Contents", cap="Chapter", perfiles="Appendix A · Profiles", ayudas="Appendix B · Handouts for the table",
-               ayuda="Handout", gancho="The crew wake up, each in a cell with six hatches, with a number sewn on their sleeve. It is the Hopper, the debtors' prison of a refinery in orbit. The modules move, each one brings a choice that costs, and finding out who put them there, and why, is the game.",
-               contra_t="Every hatch has a price", contra="An airlock that only opens if two stay inside. A capsule with three seats and a mother with two children. A kind guard looking for a woman. And a camera with its red light on, writing it all down.",
-               contra2="A one-session adventure for <b>Mothership 1st edition</b>. Comes with a Foundry VTT module with scenes, music, sheets and MR- Dirección.",
+               ayuda="Handout", gancho="You wake up strapped into the seats of lifeboat 2 from the Santa Bárbara, the mining platform where thirty-one people died. But you are not in the boat: you are in the Drum, a cylinder of rooms that turns every few minutes. On Monday you testify before the judge. Someone wants to know what you'll say.",
+               contra_t="Someone has to stay", contra="A hatch you have to hold shut with someone on the other side. A crate of supplies for one fewer. A forty-seven-second recording that cuts off right at the end. And a polite woman on a screen who never says \"death\": she says \"stay\".",
+               contra2="A two-session adventure for <b>Mothership 1st edition</b>. Comes with a Foundry VTT module with the 3D Drum, scenes, voices, music, sheets and MR- Dirección.",
                quien="Who", comb="Combat", inst="Instinct", arm="Armour", salud="Health", her="Wounds", no="doesn't fight",
                nota_perf="This module's own profiles, in the Mothership 1st edition creature format. Weapon damage: as in the rulebook.",
                cred=lambda: (f"<p><b>Story, text, art, layout and Foundry module:</b> Manuel Romera Chinchilla (MR-). Edition {VERSION}. "
@@ -92,9 +92,9 @@ def guiona(h, lang):
 # ------------------------------------------------------------------ perfiles de mosh
 def perfiles(lang):
     t = TX[lang]; filas = []
-    for slug, _, n_es, n_en, _, comb, inst, arm, salud, her in F.ACTORES:
+    for slug, _, n_es, n_en, comb, inst, arm, salud, her in F.PNJS:
         filas.append(f"<tr><td class='quien'>{esc(n_es if lang == 'es' else n_en)}</td><td>{comb if comb is not None else t['no']}</td>"
-                     f"<td>{inst}</td><td>{arm}</td><td>{salud}</td><td>{her}</td></tr>")
+                     f"<td>{inst if inst is not None else '—'}</td><td>{arm}</td><td>{salud}</td><td>{her}</td></tr>")
     k, tit = t["perfiles"].split(" · ")
     return (f'<section class="cap nueva apendice"><header><p class="kick">{esc(k)}</p><h1>{esc(tit)}</h1></header>'
             f'<p class="nota">{t["nota_perf"]}</p><table class="perfiles"><thead><tr><th>{t["quien"]}</th><th>{t["comb"]}</th><th>{t["inst"]}</th>'
@@ -114,11 +114,11 @@ def quien_es_quien(ps, lang):
 
 def capitulos(lang):
     caps = []
-    for jc, nombre, ps in F.lee(lang):
+    for jc, nombre, ps in F.lee(lang) + [(jc, f"08 · {n}", ps) for jc, n, ps in F.lee(lang, "hojas")]:
         if jc in ("guia", "ayudas"):
             continue
         num, titulo = nombre.split(" · ", 1)
-        if jc == "personas":
+        if jc in ("personas", "hojas"):
             cuerpo = quien_es_quien(ps, lang)
         else:
             partes = []
@@ -166,7 +166,7 @@ def documento(lang, pags=None):
 {"".join(c["html"] for c in caps)}
 {perfiles(lang)}
 {ayudas(lang)}
-<section class="contra"><img src="{u("escenas/09-mesa.webp", 2560)}" alt=""><div><h2>{esc(t["contra_t"])}</h2><p>{esc(t["contra"])}</p><p>{t["contra2"]}</p>
+<section class="contra"><img src="{u("escenas/15-despues.webp", 2560)}" alt=""><div><h2>{esc(t["contra_t"])}</h2><p>{esc(t["contra"])}</p><p>{t["contra2"]}</p>
 <img class="logo" src="{logo}" alt="MR"></div></section>
 </body></html>"""
 

@@ -1,5 +1,27 @@
 # Cambios · Changelog
 
+## 2.0.0
+
+**ES ·** Aventura nueva, que sustituye a la 1.0.0. Dos sesiones para Mothership 1.ª edición. Despertáis atados a los asientos del bote salvavidas 2 del Santa Bárbara, dentro del Tambor, un cilindro de salas que gira cada pocos minutos. Hace seis años salisteis vivos de aquel bote y treinta y una personas no; el lunes declaráis.
+- **El Tambor**:
+  - panel del Guardián con reloj de pulsos, quién está en cada sala, asomarse y cruzar escotillas, víveres y hambre, estado de cada sala y aviso cuando una pieza de la verdad se queda con una sola persona viva;
+  - **visor para cada jugador** con su sala en 3D vista desde la escotilla por la que entró: barrido rojo del letargo, luz, cuatro trampas y sacudida en cada pulso;
+  - cada preso oye los golpes de su altura.
+- **Cuatro pregenerados y cinco de recambio**, fichas de Mothership completas con sus habilidades y su hoja, y los PNJ con retrato y figura.
+- **Nueve escenas**, **ocho ayudas** como imagen, **voces** de la Voz y la grabación de Elena, banda sonora (Scott Buckley y Kevin MacLeod), efectos y ambientes hechos de grabaciones reales.
+- **MR- Dirección**: cada escena con su música, ambiente, avisos y voces, figuras, ayudas y lectura; reloj *Cuenta atrás de la lanzadera*; hitos.
+- Libro en PDF, portada del mundo y del módulo nuevas.
+
+**EN ·** A new adventure, replacing 1.0.0. Two sessions for Mothership 1st edition. You wake up strapped into the seats of the Santa Bárbara's lifeboat 2, inside the Drum, a cylinder of rooms that turns every few minutes. Six years ago you got out of that boat alive and thirty-one people didn't; on Monday you testify.
+- **The Drum**:
+  - a Warden's panel with the pulse clock, who is in each room, peeking and crossing through hatches, supplies and hunger, each room's state, and a warning when a piece of the truth is left with only one living person;
+  - **a viewer for each player** showing their room in 3D from the hatch they came in through: the red sweep of lethargy, light, four traps and a shake on every pulse;
+  - each prisoner hears the knocks from their own height.
+- **Four pregenerated characters and five spares**, full Mothership sheets with their skills and character sheet, and the NPCs with portrait and figure.
+- **Nine scenes**, **eight handouts** as images, **voices** for the Voice and Elena's recording, a soundtrack (Scott Buckley and Kevin MacLeod), effects and ambiences made from real recordings.
+- **MR- Dirección**: every scene with its music, ambience, cues and voices, figures, handouts and reading; a *Shuttle countdown* clock; milestones.
+- New PDF book, world cover and module cover.
+
 ## 1.0.0
 
 **ES ·** Primera versión. Aventura completa de una sesión para Mothership 1.ª edición, en español e inglés: la tripulación despierta presa en la Tolva y cada módulo trae una elección que cuesta. Diez escenas ilustradas (con primer plano en el puesto de guardia), once personajes con retrato y figura en fichas de criatura de mosh, seis ayudas, fichas de evaluación para rellenar en mesa, banda sonora con ambientes y efectos de estación, y paquete de MR- Dirección (música, efectos, figuras, ayudas y lectura por escena; relojes *Ciclo de reacoplamiento* y *Presión*; hitos). Libro en PDF listo para imprimir, piel de fichas y tiradas de mosh con modo claro y oscuro, y portada del mundo.

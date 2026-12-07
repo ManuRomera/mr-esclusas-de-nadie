@@ -127,7 +127,9 @@
         "letargo": "Letargo: luz roja y barrido",
         "luz": "Luz blanca",
         "trampa": "La trampa se dispara"
-      }
+      },
+      "Pieza": "La pieza de la verdad solo la lleva ya {nombre}: si muere, se pierde.",
+      "PiezaPerdida": "La pieza de {nombre} se ha perdido: mira «Si muere alguien clave»."
     }
   }
 }

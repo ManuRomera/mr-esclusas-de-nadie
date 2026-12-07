@@ -93,6 +93,18 @@ function percepcion(p) {
   return t("Movida", { golpes, hacia: t(`Hacia.${p.hacia}`) }) + (p.gira ? t(`Gira.${p.gira}`) : "") + ".";
 }
 
+/** Cada pieza de la verdad la llevan un pregenerado y su espejo: avisa cuando solo queda uno vivo (o ninguno). */
+const PIEZAS = [["iria", "tomi"], ["dario", "ventura"], ["celia", "gaspar"], ["bruno", "nadia"], ["ocho"]];
+const muerto = (a) => !a || a.system.hits?.value >= a.system.hits?.max;
+function piezas() {
+  const porSlug = (s) => game.actors.find((a) => a.flags?.[ID]?.slug === s);
+  return PIEZAS.flatMap((par) => {
+    const vivos = par.map(porSlug).filter((a) => !muerto(a));
+    if (vivos.length === par.length) return [];
+    return [vivos.length ? t("Pieza", { nombre: esc(vivos[0].name) }) : t("PiezaPerdida", { nombre: esc(porSlug(par[0])?.name ?? par[0]) })];
+  });
+}
+
 // ---------- el panel ----------
 let panel = null;
 export function abrirPanel() { (panel ??= new PanelTambor()).render({ force: true }); }
@@ -122,6 +134,7 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
         <button type="button" data-action="reiniciar" data-tooltip="${t("ReiniciarTip")}"><i class="fa-solid fa-rotate-left"></i></button>
       </div>
       ${reloj.avisado ? `<p class="mre-tambor-aviso">${t("Aviso")}</p>` : ""}
+      ${piezas().map((p) => `<p class="mre-tambor-aviso"><i class="fa-solid fa-puzzle-piece"></i> ${p}</p>`).join("")}
       <p class="mre-tambor-pista"><i class="fa-solid fa-temperature-high"></i> ${t("Caliente", { lista: ahora })}</p>
       ${Object.entries(g).map(([sala, gente]) => this.grupo(e, tb, sala, gente)).join("") || `<p class="mre-tambor-nadie">${t("Nadie")}</p>`}
       <div class="mre-tambor-anadir">
@@ -267,6 +280,7 @@ export function registrarTambor() {
     name: "MRE.Tambor.Ajuste.Name", hint: "MRE.Tambor.Ajuste.Hint", scope: "world", config: true, type: Number,
     range: { min: 2, max: 5, step: 0.5 }, default: 3
   });
+  Hooks.on("updateActor", () => panel?.rendered && panel.render());   // el aviso de piezas sigue a las Heridas
   Hooks.on("getSceneControlButtons", (controls) => {
     if (!game.user.isGM) return;
     const fichas = controls.tokens ?? controls.token;

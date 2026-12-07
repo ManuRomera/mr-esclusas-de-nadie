@@ -16,7 +16,8 @@ export const tipoDe = (sid) => TIPO[sid] ?? "vacia";
 export const ENTRADA = "espalda";             // al despertar miran a la rejilla: la cámara está a su espalda
 export const estadoDe = (e, sid) => e.estados?.[sid] ?? "letargo";
 const imagen = (sid, est, entrada) => `modules/${ID}/assets/tambor/${tipoDe(sid)}-${est === "luz" ? "luz" : "letargo"}-${entrada}.webp`;
-const api = () => game.modules.get(ID).api.tambor;
+// El ajuste directamente: en «ready» la api del módulo aún no está puesta.
+const api = () => ({ estado: () => ({ pos: {}, entrada: {}, estados: {}, asomo: {}, pulso: 0, ...game.settings.get(ID, "tambor") }) });
 
 let visor = null;
 /** Abre el visor del jugador o, para el Guardián, el de una sala concreta. */

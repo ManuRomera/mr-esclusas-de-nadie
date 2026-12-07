@@ -9,15 +9,14 @@ from pathlib import Path
 # imagen: (eye, k, [(x, y_pies), ...])
 PERSPECTIVA = {
     "00-portada": (0.50, 1.00, [(0.50, 0.95), (0.35, 0.92), (0.65, 0.92)]),
-    "01-celdas": (0.45, 1.25, [(0.50, 0.85), (0.35, 0.92), (0.65, 0.92)]),
-    "02-esclusa": (0.45, 1.25, [(0.40, 0.85), (0.60, 0.85), (0.50, 0.95)]),
-    "03-colada": (0.45, 1.10, [(0.45, 0.75), (0.60, 0.80), (0.35, 0.88)]),
-    "04-puesto": (0.45, 1.25, [(0.72, 0.75), (0.86, 0.78), (0.58, 0.75)]),
-    "05-galera": (0.45, 1.25, [(0.45, 0.75), (0.75, 0.80), (0.30, 0.92)]),
-    "06-enfermeria": (0.45, 1.25, [(0.86, 0.88), (0.30, 0.92), (0.42, 0.97)]),
-    "07-aislamiento": (0.45, 1.25, [(0.35, 0.80), (0.65, 0.82), (0.50, 0.95)]),
-    "08-control": (0.45, 1.25, [(0.55, 0.85), (0.75, 0.80), (0.40, 0.95)]),
-    "09-mesa": (0.45, 1.20, [(0.25, 0.92), (0.82, 0.88), (0.62, 0.72)]),
+    "10-memorial": (0.45, 1.25, [(0.55, 0.80), (0.72, 0.88), (0.40, 0.93)]),     # suelo mojado de la derecha, delante del banco
+    "11-santa-barbara": (0.45, 1.25, [(0.55, 0.80), (0.75, 0.85), (0.62, 0.95)]),
+    "12-control": (0.45, 1.25, [(0.12, 0.96), (0.62, 0.99), (0.88, 0.99)]),       # solo hay suelo delante: consola y mesa ocupan el centro
+    "13-foso": (0.45, 1.25, [(0.10, 0.93), (0.60, 0.57), (0.75, 0.57)]),          # la rejilla de delante y la pasarela del fondo
+    "14-muelle": (0.45, 1.25, [(0.45, 0.75), (0.60, 0.80), (0.35, 0.88)]),
+    "15-despues": (0.33, 0.75, [(0.40, 0.80), (0.55, 0.75), (0.70, 0.72)]),       # horizonte bajo: la llanura helada
+    "20-tambor-1": (0.50, 1.40, [(0.40, 0.88), (0.60, 0.88), (0.50, 0.96), (0.30, 0.96)]),  # 2,5 m de pared al fondo
+    "21-tambor-2": (0.50, 1.40, [(0.40, 0.88), (0.60, 0.88), (0.50, 0.96), (0.30, 0.96)]),
 }
 
 
@@ -47,7 +46,7 @@ def alto(img, x, y):
 def simula(out, solo=None):
     from PIL import Image, ImageDraw
     R = Path(__file__).resolve().parent.parent
-    figs = ["sabina", "damian", "nuno", "guardia", "teo"]
+    figs = ["iria", "marcos", "nadia", "ocho", "bruno"]
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     for img, (eye, k, anchors) in PERSPECTIVA.items():
         if solo and img not in solo: continue

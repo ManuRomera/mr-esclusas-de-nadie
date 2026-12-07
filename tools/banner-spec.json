@@ -1,230 +1,230 @@
 [
- {
-  "src": "art_src/raw/escena-00-portada.png",
-  "focus": 0.5,
-  "accent": [
-   227,
-   154,
-   59
-  ],
-  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
-  "title": [
-   "ESCLUSAS DE NADIE",
-   "NOBODY'S AIRLOCKS"
-  ],
-  "subtitle": [
-   "¿Quién tiene derecho a saber quién eres?",
-   "Who has the right to know who you are?"
-  ],
-  "tagline": [
-   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
-  ],
-  "fonts": {
-   "kicker": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "title": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ]
+  {
+    "src": "art_src/raw/escena-00-portada.png",
+    "focus": 0.5,
+    "accent": [
+      227,
+      154,
+      59
+    ],
+    "kicker": "Mothership 1.ª / 1e · 4 pregenerados / pregens · 2 sesiones / sessions",
+    "title": [
+      "ESCLUSAS DE NADIE",
+      "NOBODY'S AIRLOCKS"
+    ],
+    "subtitle": [
+      "Hace seis años salisteis vivos de aquel bote.",
+      "Six years ago you got out of that boat alive."
+    ],
+    "tagline": [
+      "Aventura de dos sesiones · Two-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+    ],
+    "fonts": {
+      "kicker": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "title": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "subtitle": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "tagline": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ]
+    },
+    "colors": {
+      "kicker": [
+        227,
+        154,
+        59
+      ],
+      "subtitle": [
+        227,
+        154,
+        59
+      ]
+    },
+    "title_max": 0.12,
+    "out": "docs/img/banner.webp",
+    "size": [
+      1600,
+      560
+    ]
   },
-  "colors": {
-   "kicker": [
-    227,
-    154,
-    59
-   ],
-   "subtitle": [
-    227,
-    154,
-    59
-   ]
+  {
+    "src": "art_src/raw/escena-00-portada.png",
+    "focus": 0.5,
+    "accent": [
+      227,
+      154,
+      59
+    ],
+    "kicker": "Mothership 1.ª / 1e · 4 pregenerados / pregens · 2 sesiones / sessions",
+    "title": [
+      "ESCLUSAS DE NADIE",
+      "NOBODY'S AIRLOCKS"
+    ],
+    "subtitle": [
+      "Hace seis años salisteis vivos de aquel bote.",
+      "Six years ago you got out of that boat alive."
+    ],
+    "tagline": [
+      "Aventura de dos sesiones · Two-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+    ],
+    "fonts": {
+      "kicker": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "title": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "subtitle": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "tagline": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ]
+    },
+    "colors": {
+      "kicker": [
+        227,
+        154,
+        59
+      ],
+      "subtitle": [
+        227,
+        154,
+        59
+      ]
+    },
+    "title_max": 0.12,
+    "out": "assets/cover.webp",
+    "size": [
+      1280,
+      720
+    ]
   },
-  "title_max": 0.12,
-  "out": "docs/img/banner.webp",
-  "size": [
-   1600,
-   560
-  ]
- },
- {
-  "src": "art_src/raw/escena-00-portada.png",
-  "focus": 0.5,
-  "accent": [
-   227,
-   154,
-   59
-  ],
-  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
-  "title": [
-   "ESCLUSAS DE NADIE",
-   "NOBODY'S AIRLOCKS"
-  ],
-  "subtitle": [
-   "¿Quién tiene derecho a saber quién eres?",
-   "Who has the right to know who you are?"
-  ],
-  "tagline": [
-   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
-  ],
-  "fonts": {
-   "kicker": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "title": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ]
+  {
+    "src": "art_src/raw/escena-00-portada.png",
+    "focus": 0.5,
+    "accent": [
+      227,
+      154,
+      59
+    ],
+    "kicker": "Mothership 1.ª / 1e · 4 pregenerados / pregens · 2 sesiones / sessions",
+    "title": [
+      "ESCLUSAS DE NADIE",
+      "NOBODY'S AIRLOCKS"
+    ],
+    "subtitle": [
+      "Hace seis años salisteis vivos de aquel bote.",
+      "Six years ago you got out of that boat alive."
+    ],
+    "tagline": [
+      "Aventura de dos sesiones · Two-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+    ],
+    "fonts": {
+      "kicker": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "title": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "subtitle": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "tagline": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ]
+    },
+    "colors": {
+      "kicker": [
+        227,
+        154,
+        59
+      ],
+      "subtitle": [
+        227,
+        154,
+        59
+      ]
+    },
+    "title_max": 0.12,
+    "out": "docs/img/social.png",
+    "size": [
+      1280,
+      640
+    ]
   },
-  "colors": {
-   "kicker": [
-    227,
-    154,
-    59
-   ],
-   "subtitle": [
-    227,
-    154,
-    59
-   ]
-  },
-  "title_max": 0.12,
-  "out": "assets/cover.webp",
-  "size": [
-   1280,
-   720
-  ]
- },
- {
-  "src": "art_src/raw/escena-00-portada.png",
-  "focus": 0.5,
-  "accent": [
-   227,
-   154,
-   59
-  ],
-  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
-  "title": [
-   "ESCLUSAS DE NADIE",
-   "NOBODY'S AIRLOCKS"
-  ],
-  "subtitle": [
-   "¿Quién tiene derecho a saber quién eres?",
-   "Who has the right to know who you are?"
-  ],
-  "tagline": [
-   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
-  ],
-  "fonts": {
-   "kicker": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "title": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ]
-  },
-  "colors": {
-   "kicker": [
-    227,
-    154,
-    59
-   ],
-   "subtitle": [
-    227,
-    154,
-    59
-   ]
-  },
-  "title_max": 0.12,
-  "out": "docs/img/social.png",
-  "size": [
-   1280,
-   640
-  ]
- },
- {
-  "src": "art_src/raw/escena-00-portada.png",
-  "focus": 0.5,
-  "accent": [
-   227,
-   154,
-   59
-  ],
-  "kicker": "Mothership 1.ª / 1e · 3-5 tripulantes / crew · 3-4 h",
-  "title": [
-   "ESCLUSAS DE NADIE",
-   "NOBODY'S AIRLOCKS"
-  ],
-  "subtitle": [
-   "¿Quién tiene derecho a saber quién eres?",
-   "Who has the right to know who you are?"
-  ],
-  "tagline": [
-   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
-  ],
-  "fonts": {
-   "kicker": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "title": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "subtitle": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ],
-   "tagline": [
-    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
-    0
-   ]
-  },
-  "colors": {
-   "kicker": [
-    227,
-    154,
-    59
-   ],
-   "subtitle": [
-    227,
-    154,
-    59
-   ]
-  },
-  "title_max": 0.12,
-  "out": "assets/portada-mundo.webp",
-  "size": [
-   1920,
-   1080
-  ]
- }
+  {
+    "src": "art_src/raw/escena-00-portada.png",
+    "focus": 0.5,
+    "accent": [
+      227,
+      154,
+      59
+    ],
+    "kicker": "Mothership 1.ª / 1e · 4 pregenerados / pregens · 2 sesiones / sessions",
+    "title": [
+      "ESCLUSAS DE NADIE",
+      "NOBODY'S AIRLOCKS"
+    ],
+    "subtitle": [
+      "Hace seis años salisteis vivos de aquel bote.",
+      "Six years ago you got out of that boat alive."
+    ],
+    "tagline": [
+      "Aventura de dos sesiones · Two-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+    ],
+    "fonts": {
+      "kicker": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "title": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "subtitle": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ],
+      "tagline": [
+        "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-esclusas-de-nadie/assets/fonts/SpecialElite-Regular.ttf",
+        0
+      ]
+    },
+    "colors": {
+      "kicker": [
+        227,
+        154,
+        59
+      ],
+      "subtitle": [
+        227,
+        154,
+        59
+      ]
+    },
+    "title_max": 0.12,
+    "out": "assets/portada-mundo.webp",
+    "size": [
+      1920,
+      1080
+    ]
+  }
 ]

@@ -92,3 +92,4 @@ figcaption { font-family: Maq; font-size: 9.5pt; color: var(--ve2); margin-top: 
 .ayuda img { height: 226mm; max-width: 100%; object-fit: contain; box-shadow: 0 1mm 4mm rgba(0, 0, 0, .25); }
 /* ajustes de paginación: cabecera más baja donde dos líneas pasaban solas a la página siguiente */
 #seis .cabecera { height: 36mm; }
+#hojas .persona { break-inside: auto; }   /* las hojas ocupan más de una columna: se parten */

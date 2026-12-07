@@ -26,27 +26,29 @@
 
 # MR- Esclusas de nadie
 
-**¿Quién tiene derecho a saber quién eres?** La tripulación despierta, cada uno en una celda de seis escotillas, con un número cosido en la manga. Es la Tolva, la cárcel de deudores de una refinería en órbita. Los módulos cambian de sitio, cada uno trae una elección que cuesta, y averiguar quién los metió ahí, y por qué, es la partida.
+**Hace seis años salisteis vivos de aquel bote.** Despertáis atados a los asientos del bote salvavidas 2 del Santa Bárbara, la plataforma minera donde murieron treinta y una personas. Pero no estáis en el bote: estáis en el Tambor, un cilindro de salas que gira cada pocos minutos con un golpe que se oye en los huesos. El lunes declaráis ante el juez. Alguien quiere saber qué vais a decir.
 
-Aventura original de **una sesión (3-4 horas)** para **Mothership 1.ª edición**, de 3 a 5 tripulantes que hacen los jugadores. No hay monstruo: hay presos de verdad, una cámara con el piloto rojo encendido y una puja abierta por el perfil de cada uno.
+Aventura original de **dos sesiones** para **Mothership 1.ª edición**, con **cuatro pregenerados** y cinco presos de recambio. Mothership mata: cada pieza de la verdad la llevan dos personas, y si un personaje muere, su jugador sigue con el otro.
 
-<p align="center"><img src="docs/img/escena-es.webp" alt="La esclusa de dos llaves con la barra de MR- Dirección" width="49%"> <img src="docs/img/diario-es.webp" alt="Diario de la colada con recuadros" width="49%"></p>
+<p align="center"><img src="docs/img/escena-es.webp" alt="El Tambor con el visor de un jugador y la barra de MR- Dirección" width="49%"> <img src="docs/img/diario-es.webp" alt="Un diario de la aventura" width="49%"></p>
 
 ### Qué trae
 
-- **La aventura entera en diarios**, módulo a módulo: texto para leer en voz alta en recuadros, la elección de cada módulo con su precio, y las pruebas y salvaciones de cada momento.
-- **Diez escenas ilustradas**, vacías para poner encima las figuras, con **primer plano** en el puesto de guardia (la mesa tapa a quien está detrás).
-- **Once personajes** con retrato y figura de cuerpo entero, en fichas de criatura de Mothership.
-- **Seis ayudas** como imagen: la orden de ingreso, «¿Por qué caíste en impago?», el contrato con la cláusula 31.4, la nota de Nuno, la pantalla que Damián no mira y el Perfil Tolva.
-- **Fichas de evaluación** en blanco, una por tripulante, que el director rellena en mesa y lee en voz alta al final.
-- **Banda sonora** (Kevin MacLeod), ambientes y efectos de estación, en listas de reproducción.
-- **MR- Dirección**: cada escena con su música, efectos, figuras, ayudas y lectura; motivos con fundido cruzado; relojes *Ciclo de reacoplamiento* y *Presión*; hitos de lo que se descubre.
-- **El libro en PDF** ([descargar](https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/latest/download/Esclusas-de-nadie.pdf)), 27 páginas A4 listas para imprimir: la aventura por capítulos con sus ilustraciones, los perfiles y las ayudas a página completa. Sirve para dirigir sin Foundry.
-- **Piel de fichas y tiradas de mosh** (acero, luz de sodio y piloto rojo) con modo claro y oscuro, y **portada del mundo**.
+- **El Tambor**, con dos piezas:
+  - un **panel del Guardián** que calcula la máquina por ti: el reloj de pulsos, quién está en cada sala, asomarse y cruzar escotillas, los víveres y el hambre, el estado de cada sala y un aviso cuando una pieza de la verdad se queda con una sola persona viva;
+  - un **visor para cada jugador**, que ve su sala en 3D desde la escotilla por la que entró, con el barrido rojo, la luz, las trampas y la sacudida de cada pulso. Cada preso oye solo los golpes de su altura.
+- **La aventura entera en diarios**: texto para leer en voz alta, cada sesión con su decisión que cuesta, el final con sus salidas y sus precios, los recuerdos para entregar a solas y las trampas y salas vacías.
+- **Cuatro pregenerados y cinco de recambio** en fichas de Mothership completas, con sus habilidades y su hoja de personaje, y los personajes no jugadores con retrato y figura de cuerpo entero.
+- **Nueve escenas** ilustradas, vacías para poner encima las figuras.
+- **Ocho ayudas** como imagen: la placa del bote, el móvil de Nadia, el cuaderno de Arnau, la acreditación, el panel, el expediente, la pantalla del muelle y la transcripción de la grabación de Elena.
+- **Voces** de la Voz y la grabación de Elena, **banda sonora** (Scott Buckley y Kevin MacLeod), efectos y ambientes hechos de grabaciones reales.
+- **MR- Dirección**: cada escena con su música, ambiente, avisos, voces, figuras, ayudas y lectura; motivos con fundido cruzado; el reloj *Cuenta atrás de la lanzadera*; hitos de lo que se descubre.
+- **El libro en PDF** ([descargar](https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/latest/download/Esclusas-de-nadie.pdf)), listo para imprimir.
+- **Piel de fichas y tiradas de mosh** con modo claro y oscuro, y **portada del mundo**.
 
-<p align="center"><img src="docs/img/escenas.webp" alt="Las diez escenas" width="100%"></p>
+<p align="center"><img src="docs/img/escenas.webp" alt="Las nueve escenas" width="100%"></p>
 <p align="center"><img src="docs/img/personajes.webp" alt="Figuras de los personajes" width="100%"></p>
-<p align="center"><img src="docs/img/ayudas.webp" alt="Las seis ayudas" width="100%"></p>
+<p align="center"><img src="docs/img/ayudas.webp" alt="Las ocho ayudas" width="100%"></p>
 
 ### Instalación
 
@@ -60,7 +62,7 @@ Actívalo en un mundo de **Mothership (mosh) 0.6** o posterior, junto con [MR- D
 
 ### Contenido
 
-Trata **encierro, vigilancia y sedación sin consentimiento**, **violencia de pareja (pasada, en elipsis)**, **niños en peligro** y **muerte en el vacío**. Al final se lee en voz alta la ficha de cada tripulante, que juzga a su personaje: el diario *Antes de jugar* explica cómo avisar y cómo llevarlo.
+Trampas que hieren y pueden mutilar, muerte de personas que los personajes conocen, declaraciones arrancadas bajo amenaza, cadáveres de semanas y un menor en el pasado. Lo explícito va en elipsis; el diario *Antes de jugar* explica cómo hablarlo con la mesa y qué quitar.
 
 ---
 
@@ -68,23 +70,25 @@ Trata **encierro, vigilancia y sedación sin consentimiento**, **violencia de pa
 
 # MR- Nobody's Airlocks
 
-**Who has the right to know who you are?** The crew wake up, each in a cell with six hatches, with a number sewn on their sleeve. It is the Hopper, the debtors' prison of a refinery in orbit. The modules move, each one brings a choice that costs, and finding out who put them there, and why, is the game.
+**Six years ago you got out of that boat alive.** You wake up strapped into the seats of lifeboat 2 from the Santa Bárbara, the mining platform where thirty-one people died. But you are not in the boat: you are in the Drum, a cylinder of rooms that turns every few minutes with a bang you feel in your bones. On Monday you testify before the judge. Someone wants to know what you'll say.
 
-An original **one-session adventure (3-4 hours)** for **Mothership 1st edition**, for 3 to 5 crew members made by the players. There is no monster: there are real prisoners, a camera with its red light on and an open bid for each crew member's profile.
+An original **two-session adventure** for **Mothership 1st edition**, with **four pregenerated characters** and five spare prisoners. Mothership kills: every piece of the truth is carried by two people, and if a character dies, their player goes on with the other.
 
-<p align="center"><img src="docs/img/escena-en.webp" alt="The laundry with the MR- Dirección bar" width="49%"> <img src="docs/img/diario-en.webp" alt="The three ways out journal page" width="49%"></p>
+<p align="center"><img src="docs/img/escena-en.webp" alt="The Drum with a player's viewer and the MR- Dirección bar" width="49%"> <img src="docs/img/diario-en.webp" alt="An adventure journal" width="49%"></p>
 
 ### What's inside
 
-- **The whole adventure as journals**, module by module: read-aloud boxes, each module's choice and its price, and the checks and saves for every moment.
-- **Ten illustrated scenes**, left empty for your figures, with **foreground depth** in the guard post (the desk hides whoever stands behind it).
-- **Eleven characters** with portrait and full-body figure, on Mothership creature sheets.
-- **Six handouts** as images: the admission order, "Why did you default?", the contract with clause 31.4, Nuno's note, the screen Damián doesn't watch and the Hopper Profile.
-- **Blank evaluation records**, one per crew member, which the Warden fills in during play and reads aloud at the end.
-- **Soundtrack** (Kevin MacLeod), station ambiences and effects, in playlists.
-- **MR- Dirección**: every scene with its music, effects, figures, handouts and reading; crossfading motifs; *Re-docking cycle* and *Pressure* clocks; milestones for what the table finds out.
-- **The PDF book** ([download](https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/latest/download/Nobodys-Airlocks.pdf)), 28 print-ready A4 pages: the adventure chapter by chapter with its illustrations, the profiles and the handouts at full page. You can run it without Foundry.
-- **mosh sheet and roll skin** (steel, sodium light and the red light) in light and dark modes, plus a **world cover**.
+- **The Drum**, in two parts:
+  - a **Warden's panel** that runs the machine for you: the pulse clock, who is in each room, peeking and crossing through hatches, supplies and hunger, each room's state and a warning when a piece of the truth is left with only one living person;
+  - a **viewer for each player**, who sees their room in 3D from the hatch they came in through, with the red sweep, the light, the traps and the shake of every pulse. Each prisoner hears only the knocks from their own height.
+- **The whole adventure as journals**: read-aloud text, each session with its costly decision, the ending with its ways out and their prices, the memories to hand out privately, and the traps and empty rooms.
+- **Four pregens and five spares** on full Mothership sheets, with their skills and character sheet, and the non-player characters with portrait and full-body figure.
+- **Nine illustrated scenes**, left empty for your figures.
+- **Eight handouts** as images: the boat's plate, Nadia's phone, Arnau's notebook, the pass, the panel, the file, the dock screen and the transcript of Elena's recording.
+- **Voices** for the Voice and Elena's recording (in Spanish), a **soundtrack** (Scott Buckley and Kevin MacLeod), effects and ambiences made from real recordings.
+- **MR- Dirección**: every scene with its music, ambience, cues, voices, figures, handouts and reading; crossfading motifs; the *Shuttle countdown* clock; milestones for what the table finds out.
+- **The PDF book** ([download](https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/latest/download/Nobodys-Airlocks.pdf)), print-ready.
+- **mosh sheet and roll skin** in light and dark modes, plus a **world cover**.
 
 ### Installation
 
@@ -98,8 +102,8 @@ Enable it in a **Mothership (mosh) 0.6** or later world, together with [MR- Dire
 
 ### Content
 
-It deals with **confinement, surveillance and sedation without consent**, **intimate-partner violence (past, in ellipsis)**, **children in danger** and **death in vacuum**. At the end each crew member's record is read aloud and judges their character: the *Before you play* journal explains how to warn the table and how to handle it.
+Traps that wound and can maim, the death of people the characters know, statements extracted under threat, weeks-old corpses and a minor in the past. Explicit content is left in ellipsis; the *Before playing* journal explains how to talk it through with the table and what to cut.
 
 ---
 
-**Licencias · Licences:** [NOTICE.md](NOTICE.md) — música CC BY 4.0 · efectos CC0 / CC BY 3.0 / dominio público · código MIT. Obra independiente, no afiliada a Tuesday Knight Games · Independent work, not affiliated with Tuesday Knight Games.
+**Licencias · Licences:** [NOTICE.md](NOTICE.md) — música CC BY 4.0 · efectos y grabaciones CC0 / dominio público · código MIT. Obra independiente, no afiliada a Tuesday Knight Games · Independent work, not affiliated with Tuesday Knight Games.

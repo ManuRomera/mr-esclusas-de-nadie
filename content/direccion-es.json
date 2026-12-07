@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-esclusas-de-nadie",
  "title": "MR- Esclusas de nadie",
- "version": "1.0.0",
+ "version": "2.0.0",
  "author": "Manuel Romera Chinchilla",
  "license": "MR-",
  "settings": {
@@ -34,7 +34,7 @@
    },
    {
     "id": "melancolia",
-    "label": "Lo que cuesta",
+    "label": "El Santa Bárbara",
     "icon": "scale-unbalanced",
     "music": {
      "flag": [
@@ -47,29 +47,18 @@
   ],
   "effects": [
    {
-    "label": "Sirena del ciclo",
-    "icon": "triangle-exclamation",
+    "label": "Trinquete: va a girar",
+    "icon": "gear",
     "sound": {
      "flag": [
       "mr-esclusas-de-nadie",
       "slug",
-      "sfx-sirena"
+      "sfx-trinquete"
      ]
     }
    },
    {
-    "label": "Raíles",
-    "icon": "grip-lines",
-    "sound": {
-     "flag": [
-      "mr-esclusas-de-nadie",
-      "slug",
-      "sfx-rieles"
-     ]
-    }
-   },
-   {
-    "label": "Intercomunicador",
+    "label": "Altavoz",
     "icon": "tower-broadcast",
     "sound": {
      "flag": [
@@ -78,67 +67,74 @@
       "sfx-interfono"
      ]
     }
+   },
+   {
+    "label": "Latido",
+    "icon": "heart-pulse",
+    "sound": {
+     "flag": [
+      "mr-esclusas-de-nadie",
+      "slug",
+      "sfx-latido"
+     ]
+    }
    }
   ],
   "markers": {
    "clocks": [
     {
-     "id": "ciclo",
-     "label": "Ciclo de reacoplamiento",
-     "segments": 6,
+     "id": "cuenta",
+     "label": "Cuenta atrás de la lanzadera",
+     "segments": 4,
      "public": true,
      "announce": true,
      "phrases": [
-      "Un módulo cambia de sitio.",
-      "Un módulo cambia de sitio.",
-      "Un módulo cambia de sitio.",
-      "Un módulo cambia de sitio.",
-      "El ciclo acopla la enfermería o el puesto a su celda: el control queda al lado.",
-      "La puja se adjudica: los guardias de traslado entran por la puerta fija del control."
-     ]
-    },
-    {
-     "id": "presion",
-     "label": "Presión",
-     "segments": 3,
-     "public": false,
-     "announce": false,
-     "phrases": [
-      "Corte de oxígeno: diez minutos de aire.",
-      "Luces: todo a oscuras salvo el piloto rojo.",
-      "Falsa alarma: despresurización en el módulo de al lado."
+      "Un pulso: la lanzadera iguala presión en el muelle.",
+      "Dos pulsos: la oferta sigue en pie.",
+      "Tres pulsos: Quirós mira el reloj.",
+      "Gira el anillo de arriba: la lanzadera se va con la declaración que haya, y vuelve el rojo."
      ]
     }
    ],
    "milestones": [
     {
-     "id": "ec7",
-     "label": "EC-7 es Evaluación Conductual",
+     "id": "asientos",
+     "label": "Son los asientos del bote 2",
      "public": true
     },
     {
-     "id": "camaras",
-     "label": "Las cámaras leen el pulso",
+     "id": "anillos",
+     "label": "El Tambor gira por anillos",
      "public": true
     },
     {
-     "id": "clausula",
-     "label": "La cláusula 31.4",
+     "id": "compania",
+     "label": "El Tambor es de la Compañía",
      "public": true
     },
     {
-     "id": "perfil",
-     "label": "Venden lo que hacemos: el Perfil Tolva",
+     "id": "nadia",
+     "label": "Nadia no escribió los mensajes",
      "public": true
     },
     {
-     "id": "ines",
-     "label": "Inês no sabe nada",
+     "id": "marcos",
+     "label": "Marcos es de la Compañía",
      "public": true
     },
     {
-     "id": "teo",
-     "label": "Teo es el evaluador",
+     "id": "ocho",
+     "label": "La caja negra está en Ocho",
+     "public": true
+    },
+    {
+     "id": "elena",
+     "label": "Lo que dijo Elena",
+     "public": true
+    },
+    {
+     "id": "juez",
+     "label": "El lunes, el juez está comprado",
      "public": true
     }
    ]
@@ -166,20 +162,14 @@
     ]
    },
    "motifs": null,
-   "cues": [
-    {
-     "label": "Ventilación",
-     "icon": "fan",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "amb-ventilacion"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
+   "cues": [],
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-ventilacion"
+    ]
+   },
    "figures": [],
    "handouts": [],
    "notes": "",
@@ -215,82 +205,44 @@
     ]
    },
    "order": 1,
-   "name": "El despertar",
+   "name": "El memorial de los 31",
    "reading": {
-    "uuid": "JournalEntry.a2JzB8gVe1Pr4nE9.JournalEntryPage.yDBzI6T505zve0Ad"
+    "uuid": "JournalEntry.3hA1XdOpDhDEnfjP.JournalEntryPage.1AJfjeRHjRMv3npC"
    },
    "music": {
     "flag": [
      "mr-esclusas-de-nadie",
      "slug",
-     "celdas"
+     "calma-tensa"
     ]
    },
    "motifs": null,
    "cues": [
     {
-     "label": "Ventilación",
-     "icon": "fan",
+     "label": "Latido",
+     "icon": "heart-pulse",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "amb-ventilacion"
-      ]
-     }
-    },
-    {
-     "label": "Intercomunicador",
-     "icon": "tower-broadcast",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-interfono"
-      ]
-     }
-    },
-    {
-     "label": "Raíles",
-     "icon": "grip-lines",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-rieles"
-      ]
-     }
-    },
-    {
-     "label": "Escotilla",
-     "icon": "circle-dot",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-escotilla"
-      ]
-     }
-    },
-    {
-     "label": "Sirena del ciclo",
-     "icon": "triangle-exclamation",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-sirena"
+       "sfx-latido"
       ]
      }
     }
    ],
-   "ambient": null,
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-ventilacion"
+    ]
+   },
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.yUow5CpnW3mCHVbG"
+      "uuid": "Actor.mB1PxHFD46644BFo"
      },
-     "label": "Teo"
+     "label": "Marcos Rey"
     }
    ],
    "handouts": [
@@ -298,17 +250,17 @@
      "ref": {
       "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.fW97EPkJ7zuibEF7"
      },
-     "label": "1 · Orden de ingreso"
+     "label": "1 · La placa del bote 2"
     },
     {
      "ref": {
       "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.mGWr5wHc4fuG2SCi"
      },
-     "label": "2 · ¿Por qué caíste en impago?"
+     "label": "2 · El móvil de Nadia"
     }
    ],
    "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/01-celdas.webp",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/10-memorial.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
@@ -317,16 +269,16 @@
     "fine": 1,
     "anchors": [
      [
-      0.5,
-      0.85
+      0.55,
+      0.8
      ],
      [
-      0.35,
-      0.92
+      0.72,
+      0.88
      ],
      [
-      0.65,
-      0.92
+      0.4,
+      0.93
      ]
     ]
    }
@@ -340,27 +292,60 @@
     ]
    },
    "order": 2,
-   "name": "La esclusa de dos llaves",
+   "name": "El Tambor · Los asientos",
    "reading": {
-    "uuid": "JournalEntry.BJW3MmP8tyVxDkQe.JournalEntryPage.Ky9H5kO7OwdenBLK"
+    "uuid": "JournalEntry.yS6bTCQbshXSeFSn.JournalEntryPage.uPwD0MoyrGiDoNGK"
    },
    "music": {
     "flag": [
      "mr-esclusas-de-nadie",
      "slug",
-     "esclusa"
+     "arranque"
     ]
    },
    "motifs": null,
    "cues": [
     {
-     "label": "Ventilación",
-     "icon": "fan",
+     "label": "Voz 1 · Bienvenidos",
+     "icon": "comment-dots",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "amb-ventilacion"
+       "voz-1"
+      ]
+     }
+    },
+    {
+     "label": "Voz 2 · Ella les escribió",
+     "icon": "comment-dots",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "voz-2"
+      ]
+     }
+    },
+    {
+     "label": "Trinquete: va a girar",
+     "icon": "gear",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "sfx-trinquete"
+      ]
+     }
+    },
+    {
+     "label": "Escotilla",
+     "icon": "circle-dot",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "sfx-escotilla"
       ]
      }
     },
@@ -376,7 +361,116 @@
      }
     },
     {
-     "label": "Sirena del ciclo",
+     "label": "Golpe",
+     "icon": "hand-fist",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "sfx-golpe"
+      ]
+     }
+    }
+   ],
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-maquinas"
+    ]
+   },
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.mB1PxHFD46644BFo"
+     },
+     "label": "Marcos Rey"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.dElu8y3MaGpJZHiV"
+     },
+     "label": "Tomi Vidal"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.CDNxDVYL7HnG813N"
+     },
+     "label": "Nadia Ibarra"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.tbxWduxNwpkB9G8N"
+     },
+     "label": "Gaspar"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.OCdtp4vy5eb6SPWs"
+     },
+     "label": "3 · El cuaderno de Arnau"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.TCjWFWJTjcVM8mMT"
+     },
+     "label": "4 · La acreditación"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/20-tambor-1.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "k": 1.4,
+    "fine": 1,
+    "anchors": [
+     [
+      0.4,
+      0.88
+     ],
+     [
+      0.6,
+      0.88
+     ],
+     [
+      0.5,
+      0.96
+     ],
+     [
+      0.3,
+      0.96
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "e03"
+    ]
+   },
+   "order": 3,
+   "name": "El Santa Bárbara",
+   "reading": {
+    "uuid": "JournalEntry.3hA1XdOpDhDEnfjP.JournalEntryPage.lLfy2AqbKs9HBinx"
+   },
+   "music": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "motivo-melancolia"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Sirena",
      "icon": "triangle-exclamation",
      "sound": {
       "flag": [
@@ -399,29 +493,17 @@
     }
    ],
    "ambient": null,
-   "figures": [
+   "figures": [],
+   "handouts": [
     {
      "ref": {
-      "uuid": "Actor.HfoJfJZedTfHwl5l"
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.fW97EPkJ7zuibEF7"
      },
-     "label": "Lino Mota"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.TBxNd9uSkMhrKhwX"
-     },
-     "label": "Bento Sá"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.yUow5CpnW3mCHVbG"
-     },
-     "label": "Teo"
+     "label": "1 · La placa del bote 2"
     }
    ],
-   "handouts": [],
    "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/02-esclusa.webp",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/11-santa-barbara.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
@@ -430,118 +512,16 @@
     "fine": 1,
     "anchors": [
      [
-      0.4,
-      0.85
-     ],
-     [
-      0.6,
-      0.85
-     ],
-     [
-      0.5,
-      0.95
-     ]
-    ]
-   }
-  },
-  {
-   "ref": {
-    "flag": [
-     "mr-esclusas-de-nadie",
-     "slug",
-     "e03"
-    ]
-   },
-   "order": 3,
-   "name": "La colada",
-   "reading": {
-    "uuid": "JournalEntry.kjqsFvvWoubOVu77.JournalEntryPage.7OObEtjVgxs41aN3"
-   },
-   "music": {
-    "flag": [
-     "mr-esclusas-de-nadie",
-     "slug",
-     "colada"
-    ]
-   },
-   "motifs": null,
-   "cues": [
-    {
-     "label": "Máquinas",
-     "icon": "gears",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "amb-maquinas"
-      ]
-     }
-    },
-    {
-     "label": "Escotilla",
-     "icon": "circle-dot",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-escotilla"
-      ]
-     }
-    },
-    {
-     "label": "Latido",
-     "icon": "heart-pulse",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-latido"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.9OOe3SyOlegSPpti"
-     },
-     "label": "Marta"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.tKwBZJguVHGYnPYT"
-     },
-     "label": "Los hijos de Marta"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.yUow5CpnW3mCHVbG"
-     },
-     "label": "Teo"
-    }
-   ],
-   "handouts": [],
-   "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/03-colada.webp",
-   "stage": {
-    "method": "manual",
-    "mode": "horizon",
-    "eye": 0.45,
-    "k": 1.1,
-    "fine": 1,
-    "anchors": [
-     [
-      0.45,
-      0.75
-     ],
-     [
-      0.6,
+      0.55,
       0.8
      ],
      [
-      0.35,
-      0.88
+      0.75,
+      0.85
+     ],
+     [
+      0.62,
+      0.95
      ]
     ]
    }
@@ -555,32 +535,202 @@
     ]
    },
    "order": 4,
-   "name": "El puesto de guardia",
+   "name": "El Tambor · El freno",
    "reading": {
-    "uuid": "JournalEntry.CsgXTMfQvmGfsJnb.JournalEntryPage.GRNhBT24fYbnYJSE"
+    "uuid": "JournalEntry.zMtcoXREA1TV16iF.JournalEntryPage.qcpSBCA7epFHuvcY"
    },
    "music": {
     "flag": [
      "mr-esclusas-de-nadie",
      "slug",
-     "puesto"
+     "tension-baja"
     ]
    },
    "motifs": null,
    "cues": [
     {
-     "label": "Ventilación",
-     "icon": "fan",
+     "label": "Voz 3 · Doctora Amat",
+     "icon": "comment-dots",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "amb-ventilacion"
+       "voz-3"
       ]
      }
     },
     {
-     "label": "Intercomunicador",
+     "label": "Voz 4 · Señor Sainz",
+     "icon": "comment-dots",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "voz-4"
+      ]
+     }
+    },
+    {
+     "label": "Voz 5 · Elena abandonó su puesto",
+     "icon": "comment-dots",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "voz-5"
+      ]
+     }
+    },
+    {
+     "label": "La grabación de Elena",
+     "icon": "record-vinyl",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "grabacion-elena"
+      ]
+     }
+    },
+    {
+     "label": "Trinquete: va a girar",
+     "icon": "gear",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "sfx-trinquete"
+      ]
+     }
+    },
+    {
+     "label": "Siseo de gas",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "sfx-siseo"
+      ]
+     }
+    }
+   ],
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-maquinas"
+    ]
+   },
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.ry0JdnoQySjEXJZ8"
+     },
+     "label": "Ventura"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.eU5vEm2U8oYXVWTZ"
+     },
+     "label": "Pilar"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.3sLKmUXMVNIxjRWN"
+     },
+     "label": "Ocho"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.mB1PxHFD46644BFo"
+     },
+     "label": "Marcos Rey"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.V5IC4INwExt8SDYr"
+     },
+     "label": "5 · El panel de Bruno"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.Y77CFdPyRNVbm1sM"
+     },
+     "label": "6 · El expediente"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.iZcB8tvC6IDapyoE"
+     },
+     "label": "8 · La grabación de Elena"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/21-tambor-2.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "k": 1.4,
+    "fine": 1,
+    "anchors": [
+     [
+      0.4,
+      0.88
+     ],
+     [
+      0.6,
+      0.88
+     ],
+     [
+      0.5,
+      0.96
+     ],
+     [
+      0.3,
+      0.96
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "e05"
+    ]
+   },
+   "order": 5,
+   "name": "La sala de control",
+   "reading": {
+    "uuid": "JournalEntry.KkOQWzetbF2BtQIh.JournalEntryPage.MMG8XtvKAjJGfCba"
+   },
+   "music": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "final"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Voz 6 · Iria, suba",
+     "icon": "comment-dots",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "voz-6"
+      ]
+     }
+    },
+    {
+     "label": "Altavoz",
      "icon": "tower-broadcast",
      "sound": {
       "flag": [
@@ -591,13 +741,13 @@
      }
     },
     {
-     "label": "Papeles",
-     "icon": "file-lines",
+     "label": "Disparo",
+     "icon": "gun",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "sfx-papeles"
+       "sfx-disparo"
       ]
      }
     },
@@ -613,25 +763,43 @@
      }
     }
    ],
-   "ambient": null,
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-ventilacion"
+    ]
+   },
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.yd4xJtqWOtrATk9F"
+      "uuid": "Actor.mB1PxHFD46644BFo"
      },
-     "label": "Damián Ferro"
+     "label": "Marcos Rey"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.CDNxDVYL7HnG813N"
+     },
+     "label": "Nadia Ibarra"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.3sLKmUXMVNIxjRWN"
+     },
+     "label": "Ocho"
     }
    ],
    "handouts": [
     {
      "ref": {
-      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.V5IC4INwExt8SDYr"
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.cymKs4fyRswy0qq0"
      },
-     "label": "5 · La pantalla que Damián no mira"
+     "label": "7 · La pantalla del muelle"
     }
    ],
    "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/04-puesto.webp",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/12-control.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
@@ -640,119 +808,16 @@
     "fine": 1,
     "anchors": [
      [
-      0.72,
-      0.75
+      0.12,
+      0.96
      ],
      [
-      0.86,
-      0.78
+      0.62,
+      0.99
      ],
      [
-      0.58,
-      0.75
-     ]
-    ]
-   }
-  },
-  {
-   "ref": {
-    "flag": [
-     "mr-esclusas-de-nadie",
-     "slug",
-     "e05"
-    ]
-   },
-   "order": 5,
-   "name": "La galera",
-   "reading": {
-    "uuid": "JournalEntry.69dQdmpiaWl0n7dj.JournalEntryPage.EyC8xYNz6jsMEhAW"
-   },
-   "music": {
-    "flag": [
-     "mr-esclusas-de-nadie",
-     "slug",
-     "galera"
-    ]
-   },
-   "motifs": null,
-   "cues": [
-    {
-     "label": "Máquinas",
-     "icon": "gears",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "amb-maquinas"
-      ]
-     }
-    },
-    {
-     "label": "Papeles",
-     "icon": "file-lines",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-papeles"
-      ]
-     }
-    },
-    {
-     "label": "Escotilla",
-     "icon": "circle-dot",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-escotilla"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.vJ3URgskBDAIpiP5"
-     },
-     "label": "Sabina"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.yUow5CpnW3mCHVbG"
-     },
-     "label": "Teo"
-    }
-   ],
-   "handouts": [
-    {
-     "ref": {
-      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.OCdtp4vy5eb6SPWs"
-     },
-     "label": "3 · El contrato de Sabina, cláusula 31.4"
-    }
-   ],
-   "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/05-galera.webp",
-   "stage": {
-    "method": "manual",
-    "mode": "horizon",
-    "eye": 0.45,
-    "k": 1.25,
-    "fine": 1,
-    "anchors": [
-     [
-      0.45,
-      0.75
-     ],
-     [
-      0.75,
-      0.8
-     ],
-     [
-      0.3,
-      0.92
+      0.88,
+      0.99
      ]
     ]
    }
@@ -766,65 +831,83 @@
     ]
    },
    "order": 6,
-   "name": "La enfermería",
+   "name": "El Foso",
    "reading": {
-    "uuid": "JournalEntry.EiP2p67jUgZUtxCo.JournalEntryPage.BbOsXDlIlliB4bZd"
+    "uuid": "JournalEntry.KkOQWzetbF2BtQIh.JournalEntryPage.XPYOnuFgMY0Jhc58"
    },
    "music": {
     "flag": [
      "mr-esclusas-de-nadie",
      "slug",
-     "enfermeria"
+     "pico"
     ]
    },
    "motifs": null,
    "cues": [
     {
-     "label": "Ventilación",
-     "icon": "fan",
+     "label": "Trinquete: va a girar",
+     "icon": "gear",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "amb-ventilacion"
+       "sfx-trinquete"
       ]
      }
     },
     {
-     "label": "Pitido",
-     "icon": "wave-square",
+     "label": "Sirena",
+     "icon": "triangle-exclamation",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "sfx-pitido"
+       "sfx-sirena"
       ]
      }
     },
     {
-     "label": "Latido",
-     "icon": "heart-pulse",
+     "label": "Golpe",
+     "icon": "hand-fist",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "sfx-latido"
+       "sfx-golpe"
       ]
      }
     }
    ],
-   "ambient": null,
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-maquinas"
+    ]
+   },
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.XsuuFZJ5m2gKPG7K"
+      "uuid": "Actor.3sLKmUXMVNIxjRWN"
      },
-     "label": "Amaro"
+     "label": "Ocho"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.CDNxDVYL7HnG813N"
+     },
+     "label": "Nadia Ibarra"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.mB1PxHFD46644BFo"
+     },
+     "label": "Marcos Rey"
     }
    ],
    "handouts": [],
    "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/06-enfermeria.webp",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/13-foso.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
@@ -833,16 +916,16 @@
     "fine": 1,
     "anchors": [
      [
-      0.86,
-      0.88
+      0.1,
+      0.93
      ],
      [
-      0.3,
-      0.92
+      0.6,
+      0.57
      ],
      [
-      0.42,
-      0.97
+      0.75,
+      0.57
      ]
     ]
    }
@@ -856,61 +939,84 @@
     ]
    },
    "order": 7,
-   "name": "El aislamiento",
+   "name": "El muelle",
    "reading": {
-    "uuid": "JournalEntry.MKwygc059Kjs9Tek.JournalEntryPage.ceMx0DaJXlGG6gpa"
+    "uuid": "JournalEntry.KkOQWzetbF2BtQIh.JournalEntryPage.h271CeaTCTsOwQ4m"
    },
    "music": {
     "flag": [
      "mr-esclusas-de-nadie",
      "slug",
-     "aislamiento"
+     "tension-alta"
     ]
    },
    "motifs": null,
    "cues": [
     {
-     "label": "Casco",
-     "icon": "water",
+     "label": "Escotilla",
+     "icon": "circle-dot",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "amb-casco"
+       "sfx-escotilla"
       ]
      }
     },
     {
-     "label": "Papeles",
-     "icon": "file-lines",
+     "label": "Volante",
+     "icon": "circle-notch",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "sfx-papeles"
+       "sfx-volante"
+      ]
+     }
+    },
+    {
+     "label": "Sirena",
+     "icon": "triangle-exclamation",
+     "sound": {
+      "flag": [
+       "mr-esclusas-de-nadie",
+       "slug",
+       "sfx-sirena"
       ]
      }
     }
    ],
-   "ambient": null,
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-ventilacion"
+    ]
+   },
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.YW7D8UJt7WQo7jS6"
+      "uuid": "Actor.3sLKmUXMVNIxjRWN"
      },
-     "label": "Nuno Abrantes"
+     "label": "Ocho"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.CDNxDVYL7HnG813N"
+     },
+     "label": "Nadia Ibarra"
     }
    ],
    "handouts": [
     {
      "ref": {
-      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.TCjWFWJTjcVM8mMT"
+      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.cymKs4fyRswy0qq0"
      },
-     "label": "4 · La nota de Nuno"
+     "label": "7 · La pantalla del muelle"
     }
    ],
    "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/07-aislamiento.webp",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/14-muelle.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
@@ -919,16 +1025,16 @@
     "fine": 1,
     "anchors": [
      [
-      0.35,
+      0.45,
+      0.75
+     ],
+     [
+      0.6,
       0.8
      ],
      [
-      0.65,
-      0.82
-     ],
-     [
-      0.5,
-      0.95
+      0.35,
+      0.88
      ]
     ]
    }
@@ -942,140 +1048,9 @@
     ]
    },
    "order": 8,
-   "name": "El módulo de control",
-   "reading": {
-    "uuid": "JournalEntry.sfJJ4rifW6952RuZ.JournalEntryPage.QuDFNmL6FlwUNB3q"
-   },
-   "music": {
-    "flag": [
-     "mr-esclusas-de-nadie",
-     "slug",
-     "control"
-    ]
-   },
-   "motifs": null,
-   "cues": [
-    {
-     "label": "Máquinas",
-     "icon": "gears",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "amb-maquinas"
-      ]
-     }
-    },
-    {
-     "label": "Pitido",
-     "icon": "wave-square",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-pitido"
-      ]
-     }
-    },
-    {
-     "label": "Sirena del ciclo",
-     "icon": "triangle-exclamation",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-sirena"
-      ]
-     }
-    },
-    {
-     "label": "Escotilla",
-     "icon": "circle-dot",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-escotilla"
-      ]
-     }
-    },
-    {
-     "label": "Disparo",
-     "icon": "gun",
-     "sound": {
-      "flag": [
-       "mr-esclusas-de-nadie",
-       "slug",
-       "sfx-disparo"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.yUow5CpnW3mCHVbG"
-     },
-     "label": "Teo"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.KU5FU9AeTCU0fr6i"
-     },
-     "label": "Inês Calvo"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.tzOSFKFEUfZPpnFx"
-     },
-     "label": "Guardia de traslado"
-    }
-   ],
-   "handouts": [
-    {
-     "ref": {
-      "uuid": "JournalEntry.vpLRvZDmnpAzsGI1.JournalEntryPage.Y77CFdPyRNVbm1sM"
-     },
-     "label": "6 · Perfil Tolva"
-    }
-   ],
-   "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/08-control.webp",
-   "stage": {
-    "method": "manual",
-    "mode": "horizon",
-    "eye": 0.45,
-    "k": 1.25,
-    "fine": 1,
-    "anchors": [
-     [
-      0.55,
-      0.85
-     ],
-     [
-      0.75,
-      0.8
-     ],
-     [
-      0.4,
-      0.95
-     ]
-    ]
-   }
-  },
-  {
-   "ref": {
-    "flag": [
-     "mr-esclusas-de-nadie",
-     "slug",
-     "e09"
-    ]
-   },
-   "order": 9,
    "name": "Después",
    "reading": {
-    "uuid": "JournalEntry.rhtLgEllzKFH01gl.JournalEntryPage.r6Wxv9jjjDFoczBg"
+    "uuid": "JournalEntry.KkOQWzetbF2BtQIh.JournalEntryPage.SF213rUHlgOTtu21"
    },
    "music": {
     "flag": [
@@ -1087,39 +1062,45 @@
    "motifs": null,
    "cues": [
     {
-     "label": "Ventilación",
-     "icon": "fan",
+     "label": "Papeles",
+     "icon": "file-lines",
      "sound": {
       "flag": [
        "mr-esclusas-de-nadie",
        "slug",
-       "amb-ventilacion"
+       "sfx-papeles"
       ]
      }
     }
    ],
-   "ambient": null,
+   "ambient": {
+    "flag": [
+     "mr-esclusas-de-nadie",
+     "slug",
+     "amb-ventilacion"
+    ]
+   },
    "figures": [],
    "handouts": [],
    "notes": "",
-   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/09-mesa.webp",
+   "thumb": "modules/mr-esclusas-de-nadie/assets/escenas/thumbs/15-despues.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
-    "eye": 0.45,
-    "k": 1.2,
+    "eye": 0.33,
+    "k": 0.75,
     "fine": 1,
     "anchors": [
      [
-      0.25,
-      0.92
+      0.4,
+      0.8
      ],
      [
-      0.82,
-      0.88
+      0.55,
+      0.75
      ],
      [
-      0.62,
+      0.7,
       0.72
      ]
     ]

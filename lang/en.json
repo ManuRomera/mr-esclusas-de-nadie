@@ -127,7 +127,9 @@
         "letargo": "Lethargy: red light and sweep",
         "luz": "White light",
         "trampa": "The trap goes off"
-      }
+      },
+      "Pieza": "Only {nombre} still carries this piece of the truth: if they die, it is lost.",
+      "PiezaPerdida": "{nombre}'s piece is lost: see \"If a key character dies\"."
     }
   }
 }

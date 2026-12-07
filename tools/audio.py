@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Copia la música, ambientes y efectos de la Biblioteca Sonora MR (sin recomprimir) y escribe content/creditos-audio.json
-con el autor y la licencia de cada pista (del catálogo). Uso: python3 tools/audio.py"""
+con el autor y la licencia de cada pista (del catálogo). Uso: python3 tools/audio.py && tools/sonidos-tambor.sh"""
 import json, shutil
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
@@ -11,8 +11,7 @@ MUSICA = {  # clave -> ruta en la biblioteca (Scott Buckley de fondo, MacLeod pa
     "tension-alta": f"{T}/miedo/eyes-in-the-void.ogg", "pico": f"{T}/tension/katabasis-ii.ogg", "calma-tensa": f"{E}/investigacion/long-note-two.ogg",
     "final": f"{T}/miedo/katabasis-i.ogg", "epilogo": f"{T}/anoranza/home-was-you.ogg",
     "motivo-tension": f"{E}/miedo/unseen-horrors.ogg", "motivo-combate": f"{E}/accion/the-complex.ogg", "motivo-melancolia": f"{E}/anoranza/blue-feather.ogg"}
-AMBIENTES = {"ventilacion": "Ambientes/estacion-espacial-ventilacion.ogg", "maquinas": "Ambientes/nave-espacial-motor.ogg",
-             "casco": "Ambientes/submarino-casco-profundo.ogg"}
+AMBIENTES = {}  # los de la Biblioteca son síntesis: los ambientes salen de la grabación de vapor (tools/sonidos-tambor.sh, después de este)
 EFECTOS = {"sirena": "Efectos/scifi-tecnologia/alarma-sirena.ogg", "escotilla": "Efectos/puertas-pasos/sfx100v2-door-01.ogg",
            "volante": "Efectos/puertas-pasos/sfx100v2-metal-03.ogg", "interfono": "Efectos/scifi-tecnologia/switch-01.ogg",
            "latido": "Efectos/terror-tension/latido-corazon.ogg", "papeles": "Efectos/puertas-pasos/paper-01.ogg",

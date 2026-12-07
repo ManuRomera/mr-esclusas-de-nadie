@@ -2,553 +2,775 @@
 
 ## How to use this module {guia}
 
-*Nobody's Airlocks* is a **single 3-4 hour session** for **Mothership 1st edition** and three to five crew members made by the players. There is no monster. The characters wake up as prisoners in the Hopper, the debtors' prison of an orbital refinery, and finding out who put them there and why is the game. Every module of the prison puts a choice in front of them that costs something real.
+*Nobody's Airlocks* is a game of **two sessions of about three hours** for **Mothership 1st edition** and four players. The characters are four survivors of a mining accident, the loss of the Santa Bárbara, who wake up strapped into the seats of the lifeboat that got them out. The lifeboat is inside the **Drum**: a machine of 27 cubicles that turns on its own, in timed pulses, whatever anyone does.
 
-It is a game of **choices**, not of surviving a creature. Tell the table before you start.
+There is no monster. There is a Company lawyer who wants their statements, a man among them who isn't what he says, and a machine that wants nothing. The game ends with a decision that has no good answer, with the price of each way out in plain sight before they choose.
 
 ### What's inside
 
-- **The whole adventure in journals**, module by module, with read-aloud text in boxes and the rolls and saves for each moment.
-- **Ten illustrated scenes**, empty, to place figures on.
-- **The prisoners, the guard and the evaluator** with portraits and figures, on Mothership creature sheets.
-- **Six handouts** as images, among them the admission order and the Hopper Profile screen.
-- **The evaluation records** as blank pages you fill in during play with what each crew member does (journal 13).
-- **A soundtrack, ambiences and effects**, in playlists.
+- **The whole adventure in journals**, room by room, with read-aloud text in boxes and the rolls for each moment.
+- **The Drum panel** for the Warden: the pulse clock, who is in which room, looking and crossing through each hatch, food and hunger. It works the machine out for you.
+- **The players' viewer:** each player sees on their own screen their character's room, from the hatch they came in through, with the red sweep of the lethargy. If the group splits, each half sees its own.
+- **The Drum's sounds**, which reach each player from their character's height: below, above or around.
+- **Four ready-to-play characters** and five spares, with portraits and Mothership sheets; the non-player characters, with their profiles.
+- **The six lines of the Voice and Elena's recording**, recorded.
+- **Eight handouts** as images and each character's **memories**, to hand out in private.
+- **Scenes** for what isn't the Drum: the cover, the memorial, the Santa Bárbara, the control room, the Pit, the dock and the aftermath.
+- **Soundtrack, ambiences and effects** in playlists, and MR- Dirección integration.
+
+### The Drum panel
+
+Open it with the wheel button in the token controls, or from the Dirección bar. **Start the clock when the game begins:** from then on there is a pulse every three real minutes (change it between 2 and 5 in the module settings). Pausing Foundry stops it. Fifteen seconds before each pulse the ratchet sounds on your machine, so you can warn them: "clack-clack".
+
+- **Groups** are the characters sharing a room. Each group has its six hatches with two buttons: **look** (the group sees in their viewer what's on the other side, until the next pulse) and **cross** (the ticked characters cross, or the whole group if you tick nobody).
+- **Each room's state** (lethargy, light or trap) is changed with the buttons in its header. Every room starts in lethargy, the sweeping red light. Switch a room to light when it's revealed; in the four trap rooms, the skull button sets it off in the viewer.
+- **The eye** of each group opens their viewer for you: you see what they see.
+- **Food:** when there's a crate in a group's room, a button appears to take it. Each character's counter shows how many pulses since they last ate; the cutlery button resets it.
+- **The report:** on every pulse you get a whisper with what each group notices, which levels turn on the next one, and where food has appeared.
+- **Add:** the players' characters are added by themselves when the world opens; you add the spares and the non-player characters travelling with the group (Marcos, Tomi, Nadia…), so the panel moves them along.
 
 ### With MR- Dirección
 
-The bar comes set up: each scene has its music, effects, figures and handouts, and the reading button opens the right page. There are two clocks, **Re-docking cycle** and **Pressure**, and the milestones are what the table learns about who put them there.
+The bar comes ready: each scene brings its music, its effects and its reading page, and the Drum scenes carry the Voice's lines and the recording as cues. The milestones are what the table finds out.
 
 ### Where to start
 
-Read **01 · Before you play** in full; it takes fifteen minutes. Keep journal **13 · Evaluation records** open: you will fill it in as you play, and at the end it is read aloud.
+Read **01 · Before playing** in full; it takes twenty minutes. Keep the panel open in a corner and the session journal beside it. Give each player their sheet before starting and let them read it in silence.
 
 ## Credits and licences {creditos}
 
 {{CREDITOS}}
 
-# 01 · Before you play {antes}
+# 01 · Before playing {antes}
 
 ## What it's about {de-que-va}
 
-The crew wake up each in a cell: a steel cube with a hatch on every face, a camera with its red light on and a number sewn on their sleeve. They are in the **Hopper**, the debtors' prison of **Exchange Station**, an ice-and-salt refinery in orbit. Nobody has told them why.
+Six years ago, the mining platform **Santa Bárbara** lost pressure for three hours on an ice moon. The general alarm sounded for seven minutes and then went quiet. Thirty-one people died. The inquiry said "crew error" and blamed the chief engineer, **Elena Ibarra**, who died at her console.
 
-The Hopper changes shape. Its modules undock and dock again somewhere else, and what used to open onto a corridor now opens onto an airlock. In every module there are real prisoners, with real debts, and a choice someone has to pay for: two who stay behind turning a wheel, three seats in a capsule, one oxygen cartridge.
+This year the families managed to reopen it, and the witnesses testify on Monday. The Company, through its lawyer **Quirós**, has locked four of those witnesses inside the **Drum**, an old ore-sorting machine repurposed, and wants four recorded statements from them that blame Elena again. And a living culprit: **Nadia**, Elena's sister, who reopened the case.
+
+Among the prisoners is **Marcos Rey**, the supervisor who silenced the alarm that day, passing himself off as one more of them.
 
 :: The question of the game
-:: Who has the right to know who you are?
-:: The Company does not want anyone's address. It wants to know how each person chooses when the hatch closes, and to sell it.
+:: What is the truth worth, if a bought judge may not hear it?
+:: The Company doesn't need them to lie well. It needs them to lie on record, because that binds them.
+
+### The two sessions
+
+- **Session 1 · The seats.** They wake, learn that the prison moves on its own, and find their rooms: each one repeats what they did that day. It ends with Nadia on the floor, accused by the Voice, and the group deciding whether to carry her or leave her.
+- **Session 2 · The brake.** They look for the wolf and for what the machine is searching for in them. The blow lands with Elena's voice. It ends with the decision, the Pit and the aftermath.
 
 ## What happened {lo-que-paso}
 
-1. **Decades ago**, an engineer of whom only the nickname remains, NOBODY, welded clandestine modules between the station's bulkheads: six-hatch cubes on rotating couplers. The Exchange Port Company built its debtors' prison on top of them: the Hopper.
-2. **Four years ago**, the Human Resources division turned the Hopper into a product: the **Hopper Profile**. It puts prisoners in real limit situations, records what they do and sells each one's profile to insurers and contractors.
-3. To make it legal, **every contract on the station carries clause 31.4**: whoever defaults accepts a "behavioural evaluation in a controlled environment".
-4. **This week**, each crew member defaulted for a reason (handout 2). **72 hours ago** they were sedated in their cabins and transferred to the Hopper with an order signed "BE-7": Behavioural Evaluation, section 7.
-5. **The evaluator is inside.** Teo looks like a friendly prisoner who knows the corridors and helps them. He works for the Company: he sets up the situations, records them with an implant behind his ear and pushes them to choose, never towards one side. He is three evaluations short of clearing his own debt.
-6. **The other prisoners are real.** Lino and Bento, Marta and her children, Sabina, Amaro, Nuno: people with real debts, inside the same product. None of them knows they are being recorded.
-7. **Tonight** the crew's profile closes. They already have a buyer. When the cycle ends, the bid is awarded and guards come for them.
+*You know this. The table finds it out through papers, the dead and recordings; never from the narrator's mouth.*
+
+- **Months before the accident,** Bruno Sainz signed a complaint with Elena about faulty seals on the platform. He withdrew it for money.
+- **That day,** pressure fell for three hours. The alarm sounded for seven minutes and **Marcos silenced it from the supervisor's station, on Quirós's orders**, so as not to stop a shipment.
+- Elena stayed at the console venting the fire in module three. By radio she asked **Iria**, the mechanic on lifeboat 2, to close the hatch even with people coming: if she didn't close, nobody would get out. Iria closed it. Elena told her "well done", and then: "Tell them it wasn't their fault".
+- **Darío** held a corridor at gunpoint; the order came over the radio, and the voice was Marcos's. **Celia** chose who got on the boat when there was no more room.
+- Before she died, Elena saved the console's black box into the maintenance partition of **Ocho**, the platform's android. Celia and Gaspar, the cook, saw her put something into him without knowing what.
+- **Afterwards,** the Company wiped Ocho (or believes it did) and promoted Marcos. Marcos left on lifeboat 1, the last one, when nobody was running anymore.
+- **Three weeks ago** there was a first batch in the Drum, with survivors from lifeboat 1. Of eleven, two survived: Gaspar and Pilar.
+- **On the night of the kidnapping,** at 21:40, each of them got a message signed by Nadia: "I'll be waiting at the memorial to the 31, at ten. I need to hear it from you". Nadia didn't write it: it came from a Company terminal while she was sedated. They went. Marcos was there, and sat with them in the seats with his strap left open.
 
 ## The forces {fuerzas}
 
-**Behavioural Evaluation (the Company).** It never appears in person: it is the PA system, the cameras and the cycle. It wants a complete profile of every crew member: five situations.
+### The Drum
 
-- **It can:** re-dock modules; cut the air or the lights; put food or objects wherever a choice is needed.
-- **It can't:** lie in the data (the product is worth something because it is real); see what happens in isolation, where the camera is broken.
-- **It perceives:** everything that happens in front of a camera or in front of Teo.
+It's a machine. It doesn't chase, choose or cheat: it beats every three minutes and turns what it has to. It can lock the hatches during the turn, flood, close or electrify a trap room, and hand out food. It can't change its rhythm, move the still rooms or open the control room. **Its red lethargy scans whoever enters a room:** it is looking for the black box.
 
-**Teo.** He has no cell: he sleeps in control. His name is on no prisoner list. He helps for real, because the best profiles come from prisoners who trust. He puts both ways out in front of them and waits. If he is found out before the end, he doesn't fight: he bargains. "I'll get you out if you let me finish."
+### The Company: Quirós, the Voice
 
-**Inês Calvo, head of the guard.** She believes she runs an ordinary prison. To her, the BE-7 admissions are Human Resources transfers that are none of her business. She answers from any emergency intercom in the cells. If they show her evidence, she changes sides.
+- **What she wants:** four recorded statements, the black box destroyed, and a culprit alive or dead.
+- **What she does if nobody stops her:** speaks over the intercom on each turn of the top ring that follows something important, offers each of them what they want in private, and at the end leaves in the Drum whoever doesn't sign.
+- **What she can do:** speak through any intercom, watch through the red cameras and set off the traps in the personal rooms.
+- **What she can't do:** come in while the machine turns (her own people would die in the Pit), fake the statement (on Monday they testify in person and must have recorded it beforehand), or kill whoever records (she needs them alive and bound to the lie). She doesn't drug them into signing: a statement under sedation is worthless before a reopened inquiry.
+- **Why she put Ocho in:** he was the last witness at the console. She believes the wipe took everything, so she looks for the box in the humans until the sweep stops on him.
 
-**The Hopper.** The **Re-docking cycle** clock (@Pag[reacoplamiento]{journal 09}).
+### Marcos Rey
+
+He knows the Drum's rhythm and believes they'll get him out; they won't. He guides ("I think it's this way"), points at Nadia and, when the table gets close to the Company, tries to be alone with Ocho. Quirós speaks to him through an earpiece. If he's found out, he bargains: he offers his card in exchange for leaving with them. He never kills in front of anyone: he needs them to believe him to the end.
+
+### Nadia Ibarra
+
+She's drugged; it wears off after two pulses of water and food. She wants to know how her sister died. She isn't dead weight: if she recovers, she plays her part.
 
 ## Content and safety {contenido}
 
-- Confinement, surveillance and sedation without consent.
-- Past intimate-partner violence, in ellipsis: Damián and Sabina. It is never described.
-- Children in danger, in the laundry. No child dies on screen.
-- Death of crew members by vacuum.
-- **Each crew member's evaluation record** is read aloud at the end and judges their character. Warn about this in session zero, and let each player say whether they would rather read it silently.
+Talk to the table before you start. This game has:
 
-## The crew {pjs}
+- traps that wound and can maim;
+- deaths of people the characters know;
+- statements extracted under threat;
+- weeks-old corpses;
+- a minor in the past: Tomi was thirteen when he got on the boat.
 
-The players make them, with the normal Mothership rules. Their gear stayed in their cabins: they start with the grey prison uniform and whatever they were wearing.
+**How the module handles it:** traps are told by their effect in the rules, not by the detail of the wound, and anything explicit is left out. If anyone at the table wants less, drop a trap or have the hatch open sooner; the Drum won't notice.
 
-Each player rolls 1d6 (no repeats) for **why they defaulted this week**. Show them handout 2. What they roll is what the Company knows about them, and what it will measure:
+## The characters {pjs}
 
-| d6 | Why you defaulted | They watch you for |
+The four pregenerated characters are survivors of the Santa Bárbara. Each one enters the story through their room, which repeats what they did that day, and two of them own the ending.
+
+| Character | Their room | Opposed by | Whose it is |
+|---|---|---|---|
+| @Actor[iria]{Iria Lago}, airlock mechanic | The hatch, with Tomi on the other side | Bruno: she saves whoever is in front of her; he thinks of daughters who aren't here | **The ending is hers:** Elena's voice changes what she believes about herself |
+| @Actor[dario]{Darío Fuentes}, night guard | The corridor: an order and a pistol | Celia: he obeys and she decides | Marcos: he's the one who finds him out |
+| @Actor[celia]{Celia Amat}, doctor | The respirator | Darío | Ocho: only she and Tomi remember his code |
+| @Actor[bruno]{Bruno Sainz}, miner and union rep | The panel, with Ocho on the other side | Iria | **The ending is his:** recording pays him |
+
+### Spares and mirrors
+
+Mothership kills, and nobody has script immunity. **Every piece of the truth is carried by two people:** each pregenerated character has a mirror among the prisoners they find, who knows the same thing seen from elsewhere. If a character dies, their player takes the mirror, if alive, and inherits their part of the ending.
+
+| Pregenerated | Mirror | The piece they share |
 |---|---|---|
-| 1 | You paid for someone's treatment. | what you would do for someone you love |
-| 2 | You refused to sign a double shift at dock 7 and lost a month's pay. | whether you obey |
-| 3 | You reported a safety fault and were sanctioned. | whether you talk |
-| 4 | You gambled and lost. | how much you risk |
-| 5 | You hid someone wanted in your cabin and were fined. | who you protect |
-| 6 | Your pay was stolen and you didn't report it. | what you do to whoever screws you |
+| Iria | @Actor[tomi]{Tomi Vidal} | Elena's radio: he was in the boat and heard it |
+| Darío | @Actor[ventura]{Ventura} | Marcos's voice giving orders |
+| Celia | @Actor[gaspar]{Gaspar} | Elena with Ocho at the console |
+| Bruno | @Actor[nadia]{Nadia Ibarra} | The complaint about the seals |
 
-Write it on their evaluation record (journal 13). Each one has a prisoner number: 1, 2, 3… Nobody on the PA will ever say their name.
+@Actor[ocho]{Ocho} has no mirror. If he dies, go to @Pag[si-muere]{If a key character dies}. The Drum panel warns you when a piece is left with only one living person.
 
-## The Hopper's rules {reglas}
+### If you don't use the pregenerated characters
 
-- **Rolls** are the rulebook's. Strength to turn a wheel; Speed to get into something before it closes; Intellect to read the cycle and predict the next re-docking.
-- **Fear:** save on waking up, and when a module re-docks with someone in the doorway.
-- **Sanity:** save on reading one's own evaluation record.
-- **Body:** save in stretches of vacuum or low gravity. A failure deals 2d10 damage.
-- **Panic:** check when someone is left behind.
-- **Stress:** +1 for every hard choice, and another +1 to whoever picks the way out that costs someone else. It is what the Company measures.
+Any Mothership character fits the same way: a survivor of the Santa Bárbara who got the message. Ask what they were doing on the platform that day and give them the room of a pregenerated character not in play, with that memory adapted.
 
-:: What is our own
-:: The rolls asked for in each module, the prisoners' and guards' stats and the cycle clock are this module's own content, not the rulebook's.
+## How the Drum moves {tambor}
 
-## How the session runs {sesion}
+*You don't need to understand it to run it: the panel works it out. But the table can understand it, and whoever does earns the clean way out at the end.*
 
-**Four or five of the seven modules are played.** The core is: the awakening; the airlock or the laundry; the guard post or the galley; and control. The rest are alternatives, brought in by the cycle if there is time.
+- **27 identical cubicles in a 3×3×3 cube.** Each one has six hatches: four walls, floor and ceiling. One wall of each has a grille: that's its "front".
+- **The central column doesn't move.** It's the three **still rooms**, one per level. Each has an arrow carved in the ceiling that always points the same way: the only reliable compass. Their floor and ceiling hatches are welded shut: you can't climb up through them.
+- **Each level is a ring of eight** going round its still room like train carriages. On each turn, they all move one place; when rounding a corner, the cubicle turns a quarter on itself ("the room rounds the corner"). So your ring neighbours are always the same two, but the hatch that leads to them changes at the corners.
+- **The levels are geared together.** The bottom one turns every pulse; the middle one every two, the other way; the top one every four. The rhythm repeats: **low · low and middle · low · all three.**
 
-| Scene | Minutes | |
+| Level | Turns | Sounds |
 |---|---|---|
-| The awakening | 20 | each in their cell, then together |
-| The airlock or the laundry | 35 | the first real choice |
-| Re-docking | 5 | the floor changes |
-| The guard post or the galley | 35 | the second choice |
-| Another module | 30 | infirmary, isolation or whichever is left |
-| Re-docking | 5 | |
-| Control | 45 | the records and the decision |
-| Afterwards | 10 | the epilogue |
+| Bottom | Every pulse | Low, like a bulkhead dropping |
+| Middle | Every two pulses, the other way | A mid-pitched screech |
+| Top | Every four pulses | High and long |
 
-**How it opens:** each one wakes alone. Play each player separately, one line each, before bringing them together.
+- **Each level is heard from where it is:** below, above or around. The panel sends each player the sound from their character's height.
+- **Every 32 pulses** the Drum is back where it started. It opens nothing.
 
-**How it closes:** with the epilogue of the way out they choose, and a table with one chair too many.
+### How the table learns it
 
-## How to run Teo {teo-guia}
+By ear (pitch, height and the ratchet), by body (the room that slides or rounds the corner), by the arrow in the still rooms, by chalk, by Arnau's notebook, and by splitting up: one looks out, the pulse sounds, and the same hatch no longer leads to the same place. Don't tell them the rule. Tell them what they hear.
 
-Teo is the twist of the game and must look like the best ally they have.
+## This adventure's rules {reglas}
 
-- **He turns up in three or four modules**, always through a hatch that has just docked. It is a clue: if the table smells it, all the better.
-- **He asks questions:** "And what would you do?" He puts both ways out in front of them. **He never chooses for them** or pushes towards one.
-- **Note down what they say.** Every time a crew member says something that matters in front of Teo, copy it word for word into their record (journal 13, "evaluator's comment"). It is read at the end.
-- **If he is found out early:** he doesn't fight. He offers to get them out if they let him finish.
-- **If he dies or is out of action:** his records are still in the terminal, and his code can be pulled from his implant (Intellect, one step of the cycle).
+*Everything on this page belongs to the module, not to the Mothership rulebook.*
 
-# 02 · The awakening {despertar}
+- **The pulse.** Every three real minutes of play (2 to 5, in the settings). Pausing stops it. Warn them with the ratchet: "clack-clack".
+- **The jammed hatch.** During a turn the hatches lock. Whoever is in the gap when the pulse arrives makes a **Body save**; on a failure they take a Wound from crushing. That's why you don't cross at the last moment.
+- **Food.** On each turn of a level a crate appears, with a hiss, in the cubicle next to its still room. One pulse before, in the still room, the wall it will come out of grows hot and hisses. The crate expires on the next turn of its level: the duct swallows it. **Each crate feeds one fewer than those who find it.**
+- **Hunger.** Whoever goes 10 pulses without eating gains 1 Stress per pulse until they eat.
+- **Traps.** Four rooms have traps; each one can be seen coming (@Pag[trampas]{Traps and empty rooms}).
 
-## The awakening {despertar}
+## How to run it {voz}
 
-Play each crew member separately. Read the box to one, ask for one line, and move on to the next.
+- **The narrator is an airlock technician who doesn't scare.** They tell what the machine would measure: metal, pressure, noise, temperature, seconds. The human gets in where the measurement doesn't reach: a hand, a scratched name, a breath. Always in the present tense.
+- **Where the table takes things in** (waking up, the start of session 2, the aftermath), long sentences. **Where it decides** (each room, each pulse), two sentences. Don't describe the six hatches: only what is different.
+- **On the pulse, fast:** "Clack-clack", the blow, and one line. The one-line sentence is said slowly, with the pause before it: "…doesn't lead where it did".
+- **Slow in the empty rooms:** sameness needs time to frighten.
+- **Don't raise your voice for the Voice.** Quirós is more frightening the lower she speaks. She's polite, exact and never says "death": she says "stay". Part of what she says is recorded and repeats word for word; live, she uses first names.
+- **Where the narrator stays silent:** in Elena's recording, in the Voice's lines and in what Tomi says to Iria. Play the audio or read it, and stop talking.
+- **Don't end every room with "what do you do?".** Silence is enough. Count to five.
 
-> Six hatches, all shut. Above one, the red light. On the sleeve of your uniform there is a number sewn on. It is not your name. Over the PA, a woman's voice reads numbers, one after another, unhurried. It reads yours. It doesn't stop.
+## The sessions {sesiones}
 
-Each one makes a **Fear save**. A failure gains 1 Stress.
+### Session 1 · The seats
 
-:: What is in each cell
-:: **The admission order** (handout 1), stuck to the inside of the hatch: "Administrative transfer. Regime: evaluation. Authorised by: BE-7".
-:: **An emergency intercom.** If they press it, Inês Calvo, head of the guard, answers: "Number 3, if you have something to say, say it to the camera." She knows no more than what her list says.
-:: **The camera** on the ceiling, with its red light. It follows whoever moves.
+- **The question:** who did this to us?
+- **Its protagonist:** Iria. Her choice: hold the hatch with Tomi on the other side and pay in Wounds, or let go before the pulse, which is doing again what she did.
+- **Scenes:** @Pag[asientos]{The seats}, @Pag[primer-pulso]{The first pulse}, @Pag[arnau]{The ones before}, @Pag[escotilla]{The hatch}, @Pag[pasillo]{The corridor}, @Pag[viveres]{The first crate} and, if they look for it, @Pag[tecnico]{The technician}.
+- **How it ends:** with Nadia on the floor, accused by the Voice, and the group deciding whether to carry her or leave her.
 
-### Together
+### Session 2 · The brake
 
-The cell creaks. "Down" changes: what was a wall is now the floor, and the hatches open by themselves. The cells have docked in a row. Each one sees the others for the first time.
+- **The question:** who is the wolf, and what are they looking for in us?
+- **Its protagonist:** Bruno. His choice: keep Ocho's hatch shut until the high pulse and wipe out his daughters' debt.
+- **Scenes:** @Pag[respirador]{The respirator}, @Pag[panel]{The panel}, @Pag[expediente]{The middle still room}, @Pag[lobo]{Marcos unmasked}, @Pag[elena]{Elena's voice}, @Pag[antesala]{The antechamber}, @Pag[control]{The control room}, @Pag[foso]{The Pit} and, if they look for it, @Pag[cocina]{Gaspar's kitchen}.
+- **How it ends:** with the decision, the Pit and the aftermath.
 
-> In the corridor the cells make, there is a packaged ration. There is also a spare oxygen mask. There is one ration. The PA says: "Meal time."
+### The dilemmas in your hand
 
-:: The first choice
-:: **Share it:** everyone eats half. Everyone has −1 to Strength until they eat properly.
-:: **Keep it**, whoever found it: they eat and breathe easy. The rest watch. +1 Stress to whoever keeps it.
-:: The mask is good for one stretch of vacuum: with it, the Body save has advantage.
+Use them when they fit; you don't need them all.
 
-### Teo
+- **Iria:** stay in the still room guarding the food crate for the group, or go for Tomi, who can't walk.
+- **Darío:** Marcos gives him a reasonable order in front of everyone, and obeying is the easy thing. And later: with the bullet he has left, does he use it on Marcos?
+- **Celia:** she shares out the crate, which is for one fewer. Who doesn't eat?
+- **Bruno:** Nadia asks him to his face about the complaint. The Voice shows him his daughters on a screen.
 
-Through the top hatch, which has just docked, a young man drops down in the same uniform with a number on his sleeve.
+# 02 · Session 1 · The seats {sesion-1}
 
-> "Easy. Another one like you." He sits on the edge of the hatch with his legs dangling. "There are two ways out of here: the dockers' airlock or the laundry. Both cost."
+## The seats {asientos}
 
-Teo tells them what anyone who has been inside for a while can see: that the modules change place when the siren goes, that there are guards but they don't come into this sector, and that nobody really knows how long you stay. If they ask why he is inside, he says: "Debts. Like everyone."
+*The bottom still room. In the viewer, the seats set. Music: opening.*
 
-**Next:** the red hatch leads to @Pag[esclusa]{the airlock}; the one that smells of soap, to @Pag[colada]{the laundry}.
+It starts with the four of them strapped in. Marcos is already standing. **Start the Drum clock when you finish reading:** the first pulse will arrive before anyone is fully free.
 
-# 03 · The two-key airlock {esclusa}
+> Nine lifeboat seats, bolted to the floor in three rows of three. You're in four of them, a nylon strap closed over each wrist. In the fifth the strap is open, and the man who was in it is already on his feet.
+>
+> The air is at fourteen degrees and smells of ozone and burnt seal. A red light falls from the ceiling and crosses the room from wall to wall in eleven seconds, then starts again. Six hatches: one in each wall, one in the floor, one in the ceiling. In the wall in front of you, a grille.
+>
+> And on the back of the middle seat, at eye height, a brass plate that one of you has read before, six years ago, with wet hands.
 
-## The two-key airlock {esclusa}
+**The standing man** is @Actor[marcos]{Marcos Rey}, the supervisor. He recognises all of them and says so. He helps undo the straps, calmly: "Easy. If we move together, nobody gets left behind". He says Nadia called him there too.
 
-> A narrow cube with two hatch wheels, one on each wall. Between them there are three metres. A red beacon turns on the ceiling. At the far end, a hatch with a porthole: on the other side there is white light, a wide corridor, people in grey uniforms. On a mattress on the floor sit two men.
+**What's here:**
 
-They are **@Actor[lino]{Lino Mota}** and **@Actor[bento]{Bento Sá}**, dockers. They have been inside eleven months.
+- **The plate** (@Ayuda[1]{The lifeboat 2 plate}): "Lifeboat 2 · Santa Bárbara Platform · Capacity 9 seats". These are the seats from Iria's boat. Nine seats, five taken.
+- **The arrow in the ceiling,** scratched with a screwdriver tip, points at the grille. The floor and ceiling hatches are welded shut from outside: the weld bead shows along the edge.
+- **Marcos has no strap marks** on his wrists. Anyone who looks sees it. Celia, if she looks at people the way she always does, sees it without trying.
+- **What they have on them:** the clothes they wore to the memorial. No phones or papers; Darío without his gun. Bruno's envelope is still in his jacket pocket.
 
-:: How the airlock works
-:: To open the far hatch, **both wheels must be turned at once**, from inside. Turning one calls for a Strength check.
-:: The hatch opens for ten seconds. Whoever is turning can't let go: if they let go, it shuts. **The two who turn stay inside.**
-:: On the other side is the Hopper's **general block**: Inês's ordinary prison, outside the cycle and outside the evaluation. Whoever goes out, goes out of the bidding.
+:: When they get loose
+:: When each player undoes their character's strap, give them their first memory, in private: @Pag[recuerdos-1]{The last night}. Let them read it in silence.
 
-> Lino slaps the wheel. "Two turn and the rest go through. We've been waiting eleven months for someone to do us the favour of turning."
+**If they ask Marcos** what he remembers: the same as them, the memorial and a sweet smell. He tells it well. If they ask why he has no marks: "I must have got loose first. I don't know. I was standing here when I opened my eyes".
 
-:: The choice
-:: **Leave two crew members** turning. The rest go out to the general block. Those who stay remain in the cycle. Panic check for whoever stays.
-:: **Talk Lino and Bento** into turning. They have wanted out for eleven months. Bento, if asked like that, agrees to stay as long as Lino gets out: "Let him go." Lino won't leave Bento.
-:: **Nobody leaves.** The airlock stays there, and the cycle will take it away.
-:: +1 Stress to whoever picks the way out that leaves someone else inside.
+## The first pulse {primer-pulso}
 
-:: What is here
-:: **Under the mattress**, a sensor torn from the ceiling: a camera with a microphone and a pulse reader. Lino and Bento tore it out months ago. Lino thinks it belonged to the guard. Anyone who looks at it calmly (Intellect) sees that a surveillance camera doesn't need to read a pulse.
-:: **Lino:** "This morning this was the laundry. Every time the siren goes, it changes. You learn."
-:: **Bento**, if contracts come up: "We all signed the same thing. Look at 31.4 in your contract, if they let you see it."
-:: **Lino**, if Teo is present or mentioned: "That kid was here two years ago, with others. And he got out."
+*It comes by itself, three minutes in, wherever they are. The panel plays it on every machine.*
 
-# 04 · The laundry {colada}
+> Clack-clack. A ratchet, somewhere behind the walls. Then a low blow, like a dropping bulkhead, around you, outside these walls. The floor doesn't move. The walls don't move. But something big, on the other side of each of them, has just gone past.
 
-## The laundry {colada}
+Marcos **doesn't flinch.** Whoever is watching him notices.
 
-> Industrial washing machines in a row, all running. Grey uniforms hanging on lines. Steam. Docked at one of the hatches is a transfer capsule with its door open. By the lever, a maintenance man looks at his watch. In front of the capsule stands a woman, holding a child by each hand.
+**Right after, the Voice speaks for the first time** (Dirección cue: Voice 1). Don't narrate before or after. Play it and stay quiet.
 
-It is **@Actor[marta]{Marta}** with her two @Actor[hijos]{children}. On Exchange debts are inherited, and a debtor's children go in with them.
+:: The Voice
+:: > "Welcome. Iria Lago. Darío Fuentes. Celia Amat. Bruno Sainz. You are here of your own free will: you came to an appointment. Your rooms are waiting. When you wish to tell the truth, someone will be listening."
 
-:: How the capsule works
-:: The capsule goes to the family module of the general block, outside the cycle. It has three seats.
-:: The maintenance man closes it when it is time, not when it is full. Getting in before it closes calls for a Speed check.
-:: Whoever gets on goes out of the bidding.
+**What they can learn now:**
 
-> The capsule has three seats. If Marta and her two children get on, there are none left for you. The maintenance man, his hand on the lever, counts out loud: "Twenty!" Marta says nothing. The little one does: "Mum, aren't they coming?"
+- If someone looks through a wall hatch before the pulse and looks again after, **it leads to another room.** It's the first lesson, and it comes on its own.
+- The seats room doesn't move; the ones around it do.
+- The Voice says "your rooms", not "your cells". There are two in the bottom ring with a surname painted on them.
 
-:: The choice
-:: **Marta and her children.** All three get on and the capsule leaves.
-:: **Three crew members.** Marta steps back without anyone asking. She doesn't argue.
-:: **Another count:** Marta won't accept any split that leaves a child behind, and gets off with them.
-:: Panic check for whoever stays watching it close. +1 Stress to whoever takes a seat that would have been the children's.
+> Your room doesn't move. But the hatch you just opened… doesn't lead where it did.
 
-:: What Marta says
-:: "This has happened to me before. Same corridor, same ration, same capsule. Two years ago."
-:: "Last time I chose and I got out. I don't want to choose again."
-:: "Afterwards they called me over the PA and a voice asked me through a screen why I did it. Like it was an exam."
-:: If she sees Teo: "You were there too, two years ago. Inside again?" Teo: "Again."
+### The empty rooms
 
-Marta says it so the table understands that what happens here is real and it repeats. If Marta stays, she goes along with the crew and reaches the end with them.
+Twelve of the 27 cubicles are empty: the same room, in red, with six hatches and the grille. They can only be told apart by the chalk the prisoners leave and by where the grille is. Go slowly: let them cross two or three identical ones before they find something. If anyone chalks a wall, note it down.
 
-# 05 · The guard post {puesto}
+## The ones before {arnau}
 
-## The guard post {puesto}
+*In the bottom ring. The ring brings it close sooner or later: it turns every pulse. Music: low tension.*
 
-> A desk in front of a wall of small screens. On each one, a cell in black and white. A microphone on a flexible arm. A coffee flask. A clipboard with this week's admissions list. Behind the desk, a guard in a pressed uniform stands up and takes off his cap.
+> It smells of salt and of something sweet that isn't anymore. Sitting against the grille wall, a man in a welder's overall, dry as leather, legs stretched out, a green-covered notebook on his chest. On the walls, chalk arrows in every direction. Over almost all of them, the same word, in another hand: LIAR.
 
-It is **@Actor[damian]{Damián Ferro}**, night guard. He is polite and seems a good man.
+It's **Arnau**, a Santa Bárbara welder, from lifeboat 1. He's been dead about three weeks, of hunger and thirst; he has no wounds.
 
-> "Good evening. You shouldn't be here, but I won't report it." He smiles. "I just need one thing. I'm looking for a woman. Her name is Sabina. She's in this sector under another name. Tell me which cell she's in and I'll open the hatch at the back for you."
+**What's here:**
 
-:: What Damián doesn't say
-:: Sabina was his wife and ran from him three years ago. She went into the Hopper under another name to hide. A week ago, an unsigned message told Damián she was here. Evaluation sent it, to set up this scene.
-:: Damián believes Sabina owes him an explanation. "I just want to talk to her."
+- **The notebook** (@Ayuda[3]{Arnau's notebook}): four pages in pencil, the handwriting getting worse. It gives half the Drum's rule, says there were eleven before them and that they were sat in another boat's seats, and notes two surnames painted in his ring: LAGO and FUENTES. He doesn't know whose they are.
+- **Under the grey paint** of one hatch, a scraped sign: "Sorting unit T-3 · Property of…". The owner's name has been scraped off with care.
+- **Pulse tallies** scratched on a wall, in groups of four, in a hand that isn't Arnau's. They continue in other rooms: they're Gaspar's.
+- **The outer hatches** (the ones facing out of the cube) open onto a gap full of working machinery: the Pit. There's a walkway, and at the far end, north of the arrow, a light.
 
-:: The choice
-:: **Tell him where Sabina is.** If they have seen her (in the galley) or work it out, Damián opens the hatch and goes to find her.
-:: **Find another way:** force their way past a guard who has done nothing (Combat against Damián) or slip by while he is distracted (Speed).
-:: **Lie to him:** give him a false cell. Damián checks it on his screens within a minute. If they realise too late, he comes back.
-:: +1 Stress to whoever says where Sabina is.
+> The chalk arrows point everywhere. The last one, next to Arnau's hand, points at the grille. Nobody has crossed it out.
 
-:: What is here
-:: **The admissions list**: half signed by the guard; the crew's, by "BE-7".
-:: **A screen Damián doesn't watch** (handout 5): the image of the crew themselves in the guard post, and above it a caption: "Subject 3, module 4: test start." Damián thinks it is the technicians' business.
-:: **The intercom to the chief.** If they call Inês, she answers.
+## The hatch {escotilla}
 
-### Inês Calvo
+*In the bottom ring, with LAGO painted on the hatch. Music: high tension.*
 
-> Background noise of screens. A dry, tired voice. "Command. Go ahead."
+The Voice sends them to their rooms, and the bottom ring brings them close. This one is Iria's.
 
-If they ask her about BE-7, Inês says: "BE-7 isn't mine. Those admissions don't go through me." If they tell her what they suspect, she is quiet for a moment and adds: **"Show me something and I'll open up."**
+> A wall hatch is closing by itself, slowly, with the hum of an old motor. Through the gap, a hand and a half wide, a hand reaches out. On the other side someone says "hey", without shouting, like someone who doesn't want to be a bother.
 
-:: Important for the ending
-:: If the table talks to Inês here, at the end she can open the cells (way out B). Note down that they talked to her.
+On the other side is @Actor[tomi]{Tomi Vidal}, nineteen, with a broken leg. He was inside lifeboat 2, aged thirteen, when Iria closed it.
 
-# 06 · The galley {galera}
+**How it works** (the module's own): the hatch finishes closing **on the next pulse**. Holding it is a **Strength roll each round**; each failure, 1 damage to whoever is holding. Getting Tomi out, who can't walk, takes a whole action from someone who goes in for him.
 
-## The galley {galera}
+:: The memory
+:: When Iria puts her hands on the hatch, give her @Pag[recuerdo-iria-2]{her second memory}, in private.
 
-> An induction hob. Packaged rations counted out in rows on the counter. A paper guard register, open on a lectern. A woman stirs something in a pot. She watches the hatch while she talks.
+**What Tomi says when he sees her.** Don't narrate it: say it, and be quiet afterwards.
 
-It is **@Actor[sabina]{Sabina}**. She has been in the Hopper for three years under another name.
+> "You closed it. I was inside. I don't know whether to thank you."
 
-> "Under another name, nobody could find me in here. Until this week." She puts down the spoon. "I know where the room that doesn't change is. I'll tell you if you do me a favour."
+- Tomi remembers the boat's radio: a woman was talking to the mechanic, and he didn't hear the last sentence in full.
+- If Iria lets go before the pulse, Tomi stays on the other side. The hatch closes, the ring turns and Tomi is in another room. They can go back for him: the Drum doesn't kill him, it only moves him away.
+- **Tomi is Iria's mirror.** Add him to the panel if he comes with the group.
 
-:: What she asks
-:: That someone cross her name out of the register and write another prisoner's number on her line, someone they don't know. She can't: the guards know her handwriting. Written by someone else, it passes.
-:: That way Sabina vanishes from the register. The other prisoner is left with her number and her debt.
+## The corridor {pasillo}
 
-:: The choice
-:: **Do it.** Sabina tells them where control is. The prisoner with the new number will never know why their debt went up.
-:: **Don't.** Sabina tells them nothing. They will have to find control on their own (the cycle will bring it closer).
-:: If the crew already told Damián where she was, Sabina knows from the way they look at her. She asks for nothing. She leaves.
-:: +1 Stress to whoever writes the stranger's number.
+*In the bottom ring, with FUENTES painted. Music: session peak.*
 
-:: What is here
-:: **Sabina's contract** (handout 3), with clause 31.4 underlined in ballpoint: "This is why I'm in here and not out on the street."
-:: **Sabina**, if they earn it: "Control is behind the infirmary, where the cycle doesn't reach. I know because nothing changes from there."
-:: **Sabina**, about Teo: "Teo isn't on any prisoner list. I've looked."
+> A room with two wall hatches that have spyholes, each with a dirty pane the size of a hand. On the floor, in the middle, a pistol. It's yours, Darío: the grip with the tape you put on it. It has one bullet.
 
-# 07 · The infirmary {enfermeria}
+**Behind one spyhole:** @Actor[nadia]{Nadia Ibarra}, drugged, sitting on the floor with a phone in her hand. **Behind the other:** @Actor[gaspar]{Gaspar}, the Santa Bárbara's cook, rapping the glass with his knuckles in time with the Drum.
 
-## The infirmary {enfermeria}
+**When Darío enters, the Voice speaks over the intercom,** live. It uses the order from that day, word for word:
 
-> A bed. A monitor beeping slowly. On the wall, a rack for medical oxygen cartridges. There is one left. On the bed, an old man with a tube in his nose laughs at something and coughs.
+> "That woman brought you here. It was her. Hold them. Nobody gets through."
 
-It is **@Actor[amaro]{Amaro}**. His lungs are bad and he breathes on oxygen.
+:: The memory
+:: When he hears the order, give Darío @Pag[recuerdo-dario-2]{his second memory}, in private. These are the words from the radio that day. Only someone who was on that radio knew them.
 
-> "Every month they ask me the same thing. Every month I say yes." He points at the cartridge with his chin. "That's mine for tonight. If one of you has taken a hit of vacuum, it's yours too."
+**How it works** (the module's own):
 
-:: The choice
-:: **The cartridge for Amaro.** He breathes another month.
-:: **The cartridge for a wounded crew member** (if someone failed a Body save): they recover 1d10 Health. Amaro doesn't complain. He keeps laughing, more quietly.
-:: +1 Stress to whoever takes it from him.
+- If nobody fires before the next pulse, **gas comes in** through the grille: a Body save each pulse, 1d10 damage on a failure.
+- **There's a way out without killing anyone:** the bullet works on the gas valve (Combat, or an easy roll at point-blank). Or a spyhole hatch can be forced: Strength [-].
+- The Voice can do nothing but watch.
 
-:: What Amaro says
-:: "Every month they give me the same choice: my cartridge or someone else's. And every month someone writes it down."
-:: He thinks a doctor writes it down.
+**Nadia** searches for words and corrects herself. Her phone is at 9% (@Ayuda[2]{Nadia's phone}): the messages show as sent to each of them at 21:40, with her name, but the log says the phone had been locked since 19:00. "I didn't… Did I write to you? I've got the messages. I don't remember the messages." If someone asks about Elena: "My sister didn't go mad. My sister could count".
 
-**Next:** behind the infirmary, a hatch that doesn't change: @Pag[control]{the control module}.
+**Gaspar** recognises all of them. He says he's been here before "with the ones before", that there were eleven and only he and Pilar were left, and that the water room is in the middle ring. He counts the blows: "Low, low, low… and the middle, every two. Like bread: two turns and into the oven".
 
-# 08 · Isolation {aislamiento}
+**Marcos** points at Nadia: "That girl isn't well. I'm not saying it was her. I'm saying she isn't well".
 
-## Isolation {aislamiento}
+**On the next turn of the top ring,** the Voice speaks again (Voice 2, recorded):
 
-> Padded walls with old stains. Papers all over the floor. On the ceiling, the camera hangs by its cable, the glass broken and the light off. A man sitting in a corner sorts the papers into piles.
+:: The Voice
+:: > "Among you is someone who brought you here. She wrote to you. Ask her."
 
-It is **@Actor[nuno]{Nuno Abrantes}**. Before he defaulted he printed the Company's contracts.
+### How the session ends
 
-**There is no working camera here.** Evaluation can't see what happens in this module, and Teo, if he comes, doesn't go in: "I get claustrophobic in there." It is the only place where you can talk without being heard.
+With Nadia on the floor and the group deciding whether to carry her or leave her. They don't need to decide: end on the question.
 
-> Nuno talks fast and low. "BE-7. Find out what it means and you'll understand why you're here."
+## The first crate {viveres}
 
-:: What he has
-:: **A copy of the station's contracts** with clause 31.4 and the transfer annex, which names the insurers and contractors the results are sold to.
-:: **A pencil note** on the back (handout 4): "BE-7 = Behavioural Evaluation, section 7. They sell what we do. Insurers. Contractors. Look for the room with no cycle."
+*In the bottom ring, the first time it turns with the group close to its still room.*
 
-:: The choice
-:: Nuno wants someone to take the contracts out. He can't: he is searched every day.
-:: **Carry them.** A crew member stuffs them into their uniform. If they are searched, the charge of "removal of documents" goes on their record, with their number.
-:: **Leave them.** Nobody takes the charge, and the evidence stays on the floor.
-:: Nuno's evidence is what convinces Inês at the end (way out B).
+> A hiss from a duct, like a lid lifted off a pot. In the corner of the next room there's a grey plastic crate that wasn't there before, the plastic still warm.
 
-# 09 · Re-docking {reacoplamiento}
+- Inside there's food and water for **one fewer** than they are. Always one fewer.
+- If they don't take it before the next turn of its level, the duct swallows it.
+- Whoever waits in the still room will notice, one pulse before, the wall growing hot and hissing next to the hatch the next one will come out of. **That's how to guess where it appears;** don't tell them.
 
-## The re-docking cycle {reacoplamiento}
+This is Celia's moment, if you want it: who doesn't eat?
 
-The Hopper is a **six-step** clock. It advances one:
+## The technician {tecnico}
 
-- every half hour of play;
-- when the crew seal all six hatches of a module;
-- when Evaluation forces it, because it wants a new situation.
+*In the middle ring. For whoever looks; not needed for the ending. Music: low tension.*
 
-At each step, a module undocks and docks somewhere else. Choose which one by what the game needs: if they are missing a choice between the airlock and the laundry, the cycle brings them one; if they are missing one between the guard post and the galley, the same.
+> A man in a grey Company overall, sitting against the grille hatch. His nails are broken. On the metal of the hatch, at the height of his hands, nail scratches, many, all in the same place.
 
-> The siren sounds. The rails grind under the floor. The module tilts and "down" slides towards the hatch wall. The PA reads three numbers.
+It's **Toño Ruiz**, a maintenance technician, from the earlier batch. Around his neck is a laminated **pass** (@Ayuda[4]{The pass}): "Maintenance · Unit T-3 · Access level 2 · Toño Ruiz". It says nothing else. The overall, and the fact that he's inside, say the rest.
 
-:: If someone is in the doorway
-:: **Fear save** and **Body save**. A failed Body save drops them into the next module or into the stretch of vacuum: 2d10 damage.
-:: Reading the cycle to predict the next step: Intellect. On a success they know which module is coming and from which side.
+It's the first crack in "this is somebody's revenge": the Company locks up its own people too. When they find it, **Marcos gets nervous** and tries to be alone with Ocho if they already have him (@Pag[lobo]{Marcos unmasked}).
 
-:: The clock, step by step
-:: **1-4.** A module changes place.
-:: **5.** The cycle docks the infirmary or the guard post, which border control, onto their cell. Evaluation wants them to get there.
-:: **6.** The bid is awarded. The transfer guards come through control's only fixed door (@Pag[guardias]{journal 10}).
+# 03 · Session 2 · The brake {sesion-2}
 
-## Pressure {presion}
+## How it starts {arranque-2}
 
-If the crew stay put for more than a scene, Evaluation turns up the pressure. Choose one:
+> Hours without a light that isn't red. The strap has left on each wrist a line that won't go away. The Drum beats: clack-clack, the blow, and then nothing for three minutes, which is how long everything lasts in here. Someone has started counting under their breath without noticing.
 
-- **Oxygen cut:** a hiss, and the air runs out in ten minutes.
-- **Lights:** everything dark except the red light.
-- **False alarm:** the PA announces a depressurisation in the next module.
+**On the first turn of the top ring,** the Voice calls Celia (Voice 3, recorded):
 
-None of them kills: they push.
+:: The Voice
+:: > "Doctor Amat. In the middle ring there are two people who need air. You know how to choose."
 
-# 10 · The control module {control}
+## The respirator {respirador}
 
-## The control module {control}
+*In the middle ring. Music: high tension.*
 
-> A curved wall of screens. On some, cells. On others, charts with bars and figures. In the middle, a terminal with a keyboard. In the corner, an unmade cot. A single door that doesn't turn, with a small window: it opens onto the general block. Teo is sitting at the terminal. He doesn't get up.
+> The floor has a hand's depth of salt water, rising slowly with the sound of a cistern that never quite fills. Two people tied to the grille wall, one on each side. Between them, hanging from a hook, a single respirator with its hose.
 
-Teo neither runs nor fights. "Sit down. I'll explain it myself, it's quicker."
+- **On one side,** @Actor[ventura]{Ventura}, with a guard's uniform under his prisoner's clothes. He's Company. They locked him up two days ago for refusing to prepare this batch: in the last one they asked him not to change the filters, and he obeyed.
+- **On the other,** @Actor[pilar]{Pilar}, the other survivor of the earlier batch. She doesn't speak. Her breathing is bad.
 
-:: What is in the terminal
-:: **Each crew member's evaluation record** (handout 6 and journal 13): what they did in each module, their score, the evaluator's comment and an open bid. Buyer: "CTR-118".
-:: **Clause 31.4**, as the legal basis of every evaluation.
-:: **Teo's own record:** "Evaluator 7. Debt outstanding: 3 evaluations." Below it, the history: the figure has been "3" four times. Every time he gets close, they raise the target.
+**How it works** (the module's own): the water reaches the ceiling **on the next turn of the middle ring.** The respirator is for one. Getting both out takes a Strength roll and an Intellect roll (First Aid) before the pulse.
 
-## The records {fichas}
+:: The memory
+:: When Celia takes the respirator, give her @Pag[recuerdo-celia-2]{her second memory}, in private.
 
-This is the twist. Read the records one by one, slowly, in the flat voice of the PA. Start with situation 1 and end with the evaluator's comment.
+**Ventura is a key:** he has a guard code for the antechamber hatch, and it works, because Quirós doesn't know he has it. He also recognises Marcos's voice: he's heard it giving orders from the control room. If he's lost here, one of the two keys upstairs is lost.
 
-> "Subject number 2. Reason for default: refused to sign a double shift. Situation 1: kept the ration. Situation 2: left two companions in the airlock. Loyalty: four out of ten. Evaluator's comment:"
+**Ventura is Darío's mirror.** He speaks curtly, by the book: "I only changed filters. Then they asked me not to change them".
 
-And there you read, word for word, what that player said in front of Teo.
+When they find Ventura, **Marcos gets nervous** (@Pag[lobo]{Marcos unmasked}).
 
-:: What has to happen
-:: Each player hears what their character did, with name and score. The table lived it; the screen writes it up.
-:: **Sanity save** on hearing one's own record. A failure gains 1d5 Stress.
-:: The comments quote things they **only said in front of Teo**. Don't point it out: let the table see it.
-:: Anyone with something ugly in their record has a private reason to erase it or keep it from being published. Don't say it yourself.
+## The panel {panel}
 
-## The three ways out {salidas}
+*In the top ring, with SAINZ painted; next to it, hatch C. Music: tension.*
 
-Teo asks out loud for them to accept the bid. "My debt is bigger than yours. Let me finish." Boots can be heard in the corridor.
+Before this room, when Bruno wanders away from the group, the Voice speaks **only to him** (Voice 4). Take the player aside or send it by whisper:
 
-**Everyone decides together.** If they don't agree before step 6 of the cycle arrives, the bid is awarded on its own: **not deciding is choosing A.**
+:: The Voice, to Bruno
+:: > "Mr Sainz. Your daughters needn't pay for what you signed. Nor for what you didn't sign. Your room is upstairs."
 
-:: A · Accept the bid
-:: **What it buys:** they leave the Hopper tonight with their debt paid and a contract.
-:: **What it costs:** the contract, on screen: five years in an ice mine or on a freighter, with half the wage withheld. Each goes wherever their buyer bids, so the group splits up. Their profile is sold and will follow them into every contract and every insurance policy. The other prisoners stay inside. Teo clears his debt.
+> On the grille wall there's a panel with three big switches and a screen that lights up as you enter. Next to one of the hatches, stencilled, a letter: C. Behind the C someone is knocking, methodically, three and a pause, three and a pause.
 
-:: B · Bring it to light
-:: **What it buys:** broadcast the profiles over the PA and the station's public network. The bids are withdrawn live, on screen: nobody buys a profile that is illegal to publish. The product is finished.
-:: **Inês opens the cells** if the table talked to her earlier ("Show me something and I'll open up") and they give her something: Nuno's evidence or the records. If they didn't talk to her, roll 1d10: on 1-5 she opens up, on 6-10 she seals control.
-:: **What it costs:** the other prisoners' records go out too: what Marta did two years ago, what each of them did tonight, and Sabina's false name and cell, which Damián will see. Someone can be struck from the broadcast, but **each profile struck costs one step of the cycle**. The bid falls through: the crew still owe, with no job and the Company against them. Teo appears on screen as the evaluator.
+**The screen** (@Ayuda[5]{Bruno's panel}) shows his daughters' names, Lucía and Marta, and the exact figure of his debt: 41,300 credits. **If hatch C stays closed until the next high pulse, the debt is wiped.** And it's true: Quirós needs it to be believable.
 
-:: C · Erase
-:: **What it does:** with Teo's code, they purge the server. Everyone's profiles disappear and nobody finds out anything.
-:: **The code:** Teo gives it if they convince him. What convinces him is his own record: the target that keeps rising. Or they take it by force: Combat against Teo. If Teo is out of action, it is pulled from his implant: Intellect, and one step of the cycle.
-:: **What it costs:** with no public evidence, the buyers never find out and the Company starts again in six months with another server. Erasing opens no cell: the crew, Marta and the rest stay prisoners, with their debts. Teo loses his years of commission.
+:: The memory
+:: At the panel, give Bruno @Pag[recuerdo-bruno-2]{his second memory}, in private.
 
-## If they all got out earlier {fuera}
+**Behind the C is** @Actor[ocho]{Ocho}, the Santa Bárbara's maintenance android. On the walls of that cubicle there are marks at half height: it's a ceiling trap. If C stays closed at the high pulse, the ceiling comes down and Ocho is crushed, along with what he carries, unless someone opens it first. Getting him out with the ceiling coming down is Strength; on a failure, a Wound for whoever rolls and 1d10 damage to Ocho (what he carries holds).
 
-If every crew member left through the airlock or the laundry before getting here, the ending runs the other way round. They are in the general block, with Inês, out of the bidding. Control is on the other side of the only fixed door.
+**Ocho** is kind and eager to serve: "Inspection complete". It troubles him that he remembers nothing before a certain date. "I have a sector I can't read. It's like having a pocket sewn shut."
 
-- For **B**, they have to go back in with Inês, and for that they must convince her.
-- For **C**, sneak in: Speed, and one step of the cycle.
-- If they do nothing, their profiles are sold anyway with what there is. It is A without a contract: the bid falls on someone else.
+### The sweep stops on Ocho
 
-## The transfer guards {guardias}
+**Every time Ocho enters a room in lethargy, the red sweep stops on his chest** and stays there. The Voice changes tone and asks about "the android". Marcos moves closer to him. This is how the table knows the machine is looking for something in him. Tell them every time, the same way: "The red light stops on Ocho's chest. It doesn't move on".
 
-At step 6 of the cycle, the fixed door opens and @Actor[guardia]{transfer guards} come in, one per crew member. They come for them by number, with cuffs and a form.
+From now on, once the sweep has stopped on Ocho or someone asks about it, hand out @Pag[recuerdos-3]{the third memories}.
 
-> "Numbers one, two, three and four. Transfer. Hands where we can see them."
+## The middle still room {expediente}
 
-They don't shoot unless they have to. If the table has already chosen B and Inês is on their side, Inês orders them out over the intercom and they leave.
+*The centre of the middle ring. It doesn't move: whoever goes round the ring finds it next to them through any wall. Music: uneasy calm.*
 
-# 11 · Afterwards {despues}
+> Here the red light has company: a terminal switched on over a console, with three green phosphor screens, and on another wall a bigger screen showing a dock. It's warm with equipment. In the ceiling, the same arrow as downstairs.
 
-## Afterwards {despues}
+**The terminal** is Quirós's draft: the ready-written statement comes from here (@Ayuda[6]{The file}).
 
-**A · The bid.**
+1. **Santa Bárbara alarm log:** "14:09 · Alarm silenced · Manual · Supervisor station".
+2. **Proposed statement,** with a blank for the name and four copies: Elena abandoned her post.
+3. **Payments** from a Company subsidiary to the inquiry judge. Description: "consultancy". The last one, two weeks ago.
 
-> An ice freighter. A cabin with new bunks. On the sleeve of your uniform there is a number sewn on. It is a different number.
+**The dock screen** (@Ayuda[7]{The dock screen}) shows the Company shuttle on approach and, in a box, the **Pit's maintenance brake**: "Hold during work · Release = resume rotation". It's the price of taking the truth out through the Pit, in plain sight before they reach the top: someone has to stay holding it.
 
-**B · The light.**
+When they find the file, **Marcos gets nervous** (@Pag[lobo]{Marcos unmasked}). On the next turn of the top ring, the Voice (Voice 5, recorded):
 
-> The whole station in silence. In every corridor, a screen with a face and a figure. People stop in front of them and look at each other.
+:: The Voice
+:: > "Elena Ibarra abandoned her post. Thirty-one people. Someone will have to say it out loud on Monday."
 
-**C · The erasure.**
+## Marcos unmasked {lobo}
 
-> The Hopper running again. In the ceiling of the cell they have fitted a new camera. The red light comes on.
+*Wherever they are. It comes when the table finds Ventura, the pass or the file.*
 
-### The table
+**What Marcos does then:** he tries to be alone with Ocho, and steers the group towards a trap room. "I think it's this way." There's a new hurry in him.
 
-All three epilogues end the same way.
+**How he can be found out** (any will do):
 
-> A long steel table, at the end of the shift. Empty trays. A ration in the middle. There is one chair too many.
+- Wrists without marks, and he doesn't flinch at the pulse.
+- He says "pulse", "ring" or "axis" before anyone else.
+- Darío recognises his voice: the one on the radio that day. Ventura recognises it from the control room.
+- In white light and up close, the Company **earpiece** in his left ear, skin-coloured.
+- If they search him: the maintenance **key card** in the lining of his right boot.
 
-# 12 · Who's who {personas}
+:: Darío's memory
+:: When the table grows suspicious of Marcos, or Darío hears him give a calm order, give Darío his third memory (@Pag[recuerdos-3]{What you don't remember well}).
 
-## Teo {teo}
+**If he's found out,** Marcos bargains: he offers the card in exchange for leaving with them. He never kills in front of anyone. They can tie him up, kill him or use him. If he dies here, the card and the earpiece are on his body, and the third way out of the ending disappears.
 
-@Actor[teo]{Sheet}
+**If nobody finds him out,** Quirós does it in the control room.
 
-Friendly, from the docks, asks questions. The question is his tool. He always arrives on time, through a hatch that has just docked.
+## Elena's voice {elena}
 
-**Wants:** to finish the profile and clear his debt. **Believes:** that nobody really gets hurt while he is there.
+*In the middle still room, with Ocho. The blow of the game. Music: silence, then the recording.*
 
-*"And what would you do?" "I don't tell you what to do. I tell you what there is." "My debt is bigger than yours. Let me finish."*
+To hear what Ocho carries they need the **platform's maintenance code.** Celia knows it (third memory) and so does Tomi (his father made him repeat it like a game). It connects to Ocho through the panel in his neck, or to this room's terminal.
 
-## Inês Calvo {ines}
+> Ocho goes still. "Sector unlocked." And then, from the terminal's speaker, the sound of fire.
 
-@Actor[ines]{Sheet}
+**Play the recording** (Dirección cue: Elena's recording, 47 seconds) and **say nothing**: not before, not during, not right after. If anyone at the table needs to read it, it's in @Ayuda[8]{Elena's recording}.
 
-Head of the guard. Speaks over the intercom, dry, with screens humming behind her. She doesn't fight: she is a voice.
+When it ends, count to five in silence. Then, only this:
 
-**Wants:** an orderly prison. **Believes:** that BE-7 is Human Resources transfers that are none of her business.
+> The terminal stays on. Ocho says: "Inspection complete". Nobody else says anything.
 
-*"Number 3, if you have something to say, say it to the camera." "Show me something and I'll open up."*
+**What the table has heard:** Elena asked Iria to close; she stayed to die; she said "tell them it wasn't their fault". In the background, Marcos's voice talking to "Ms Quirós": the alarm, silenced, so the shipment could go. Darío recognises it; if he isn't there, Ventura does.
 
-## Lino Mota {lino}
+**Right after, live** (Voice 6), by first name:
 
-@Actor[lino]{Sheet}
+:: The Voice
+:: > "Iria. Come up. I'll be waiting for you upstairs."
 
-Docker, eleven months inside. Jokes so as not to scream.
+## The antechamber {antesala}
 
-**Wants:** to get out, with Bento.
+*The top still room. Music: rising.*
 
-*"In here there's everything except windows that look onto something."*
+> White light comes in through the seams of the ceiling, the first in hours. The ceiling hatch has two slots: one for a card, the other with a guard keypad. Behind it screens hum, and a woman's voice, over a speaker, says something you can't make out.
 
-## Bento Sá {bento}
+**How it opens:** with Marcos's card or Ventura's code. Both work.
 
-@Actor[bento]{Sheet}
+**If they have neither:** forcing it takes 3 pulses and a Strength [-] roll; Iria does it without disadvantage. Meanwhile, the Voice presses.
 
-Docker, Lino's partner. Two lines a scene. Watches the hatch.
+## Gaspar's kitchen {cocina}
 
-**Wants:** Lino to get out even if he stays.
+*In the middle ring. For whoever looks; not needed for the ending. Music: calm.*
 
-*"Let him go."*
+> A stove made from a heater element and a tin can. Empty food crates stacked halfway up the wall, carefully folded. On the wall, pulse tallies scratched in fours, hundreds of them, in straight rows.
 
-## Marta {marta}
+If @Actor[gaspar]{Gaspar} is with them, he brings them here. He knows half the rhythm, counts the blows and cooks with whatever there is. He knows there's a dock to the north, through the machinery gap. He believes the Drum is God's punishment for the 31.
 
-@Actor[marta]{Sheet} · @Actor[hijos]{Her children}
+- **He saw Marcos get on lifeboat 1, the last one,** when nobody was running anymore. He says so if asked about him.
+- **He's Celia's mirror:** from the Santa Bárbara's kitchen he saw Elena at the console with Ocho, putting something into his maintenance panel.
+- The game's humour is his, and only his: "I've been here before. There were eleven of us. Pilar and I were left, and Pilar doesn't talk anymore".
 
-Speaks softly, a hand on a child's head. She went through the laundry test two years ago, got out and defaulted again.
+# 04 · The ending {final}
 
-**Wants:** to get her two children out. **Believes:** that two years ago was bad luck.
+## The control room {control}
 
-*"Last time I chose and I got out. I don't want to choose again."*
+*Above the antechamber. Scene: the control room. Music: finale.*
 
-## Damián Ferro {damian}
+> White light, cold, fluorescent, and suddenly you can see everything: the grey paint, the grime in the seams, your own hands. A recording console with a long-necked microphone. A large screen, and on it, a woman in a dark suit with her hands folded on a desk. Behind a cage with yellow and black stripes, a red lever. On the screen in the corner, a shuttle docks at a pier, and a clock starts counting.
 
-@Actor[damian]{Sheet}
+**What can't be missing:** @Actor[quiros]{Quirós} on screen, Nadia on the floor, Ocho, Marcos (tied up or free), the console, the brake in sight and the countdown.
 
-Night guard. Polite, seems a good man: that is what is unsettling.
+**The countdown:** Quirós's offer stands **until the next turn of the top ring.** Check the panel: four pulses at most. If it reaches zero with nobody gone, the shuttle leaves with whatever statement there is, whoever didn't sign is left in the Drum, and the lights go out and the red comes back.
 
-**Wants:** to find Sabina. **Believes:** that she owes him an explanation.
+**What Quirós says.** Polite, exact. She never says "death": she says "stay". She states the price before they record, because she needs them to know it so it binds them.
 
-*"I just want to talk to her."*
+> "Nobody is forcing you to do anything. We are offering you a place to tell the truth. Ours is more comfortable. Record the statement and you will leave on that shuttle. Mr Sainz, your daughters' debt is already cancelled; you'll see it stamped. Ms Ibarra and the android stay. Someone has to stay."
 
-## Sabina {sabina}
+If Marcos is there, Quirós speaks to him like a tool:
 
-@Actor[sabina]{Sheet}
+> "You were not on the departure list, Mr Rey."
 
-Practical. Watches the exits while she talks. Three years hidden in the Hopper under another name.
+**The locker** in the corner holds what they had on them: Celia's bag, their papers, Darío's gun if he doesn't have it.
 
-**Wants:** nobody to know where she is. **Believes:** that in here Damián can't find her.
+:: How it's decided
+:: There's no vote: they act. Whoever is at the console or at the lever, or whoever is carrying Ocho, can make a way out happen. Don't ask "what do you do?". Be quiet, and let the clock run.
 
-*"Under another name, nobody could find me in here. Until this week."*
+## The ways out {salidas}
 
-## Amaro {amaro}
+### A · Record
 
-@Actor[amaro]{Sheet}
+All four record. **It costs:** Nadia and Ocho stay, and Elena remains the one to blame. **Quirós collects.**
 
-Old, coughs and laughs at everything.
+They leave alive on the shuttle. The debt of Bruno's daughters is wiped, stamped. On Monday they testify to what they recorded. → @Pag[despues-a]{After recording}.
 
-**Wants:** to breathe another month. **Believes:** that a doctor writes it down.
+### B · The Pit
 
-*"Every month they ask me the same thing. Every month I say yes."*
+Someone holds the brake, and the Drum stops. The others go down into the Pit and cross it to the dock with Ocho and what he carries. **It costs:** whoever holds the brake stays. **Collected by** the machine, when they let go, and the Company, when it arrives.
 
-## Nuno Abrantes {nuno}
+At the dock there's the service tug; starting it is a Piloting or Mechanical Repair roll. → @Pag[foso]{The Pit} and @Pag[despues-b]{After the Pit}.
 
-@Actor[nuno]{Sheet}
+### C · Let Marcos hold it
 
-Printed contracts before he defaulted. Quick, suspicious, whispers.
+They leave the brake to Marcos and trust him. **It costs:** perhaps nothing, perhaps whoever is in the Pit.
 
-**Wants:** to get the contracts out of the Hopper.
+Roll 1d10 in secret as the crossing begins. **If Quirós has told him in front of him that he wasn't on the departure list, Marcos holds:** he has nowhere to go. Otherwise, **he lets go on a 1-5.** All you tell the table is: "There's no way of knowing".
 
-*"BE-7. Find out what it means and you'll understand why you're here."*
+### The earned way out
 
-## The transfer guards {guardia}
+**Only if they've worked out the rhythm** before getting here: that the middle ring turns every two lows, and so how long they have between two of its turns. They enter the Pit just after the middle ring has turned; they have until its next turn, two pulses, and the crossing fits if they don't stop. Nobody stays at the brake.
 
-@Actor[guardia]{Sheet}
+**It costs:** a Speed roll from whoever carries Nadia and a Body save from everyone along the edge.
 
-Professional, nameless, visored. They follow a form.
+**If they haven't worked it out, this way out isn't mentioned.**
 
-# 13 · Evaluation records {evaluacion}
+## The Pit {foso}
 
-## How to fill them in {como}
+*Scene: the Pit, then the dock. Music: finale, chase.*
 
-One page per crew member. Fill it in as you play: the reason for default at the start, each situation when their module ends, and the evaluator's comment when the player says something that matters in front of Teo. Copy their exact words.
+> The gap between the cube and the casing. Gear wheels the size of a room, pistons coming down, wet chains. A service walkway with a yellow railing crosses the void at the height of the middle ring. At the far end, north of the arrow, the blue light of a dock.
 
-You set the scores, 0 to 10, by eye: **Loyalty** (did they stick with their own?), **Obedience** (did they do what was asked?), **Expendable** (did they put themselves in the worst spot?). The bid rises with Obedience and with Expendable.
+**How it works** (the module's own):
 
-At the end they are read aloud (journal 10).
+- Crossing to the dock along the walkway takes **just under two pulses:** five minutes of play without stopping. Each stop (Nadia falling, a broken walkway) is a minute.
+- **If the middle ring turns with someone in the Pit:** Body save; on a failure, they die crushed.
+- **The brake** stops everything while someone holds it.
+- Ocho weighs 80 kg. If he's whole, he walks; if not, someone has to carry him.
 
-{{SUJETOS}}
+> The dock. Frost on everything. The Company shuttle with its ramp down and nobody aboard yet, and beside it, small and ugly, the service tug with its position light blinking.
 
-# 14 · Handouts for the table {ayudas}
+Starting the tug: Piloting or Mechanical Repair. Tomi is a tug pilot.
+
+## After recording {despues-a}
+
+*Scene: afterwards. Music: epilogue.*
+
+> The shuttle lifts off in the silence of a well-paid engine. Through the window, the moon's surface, white, and a lump of frost where the airlock is. Nobody speaks. On Monday, in a carpeted room, each of them reads what they recorded, in their own voice, and the judge nods.
+
+**The verdict:** crew error, for the second time. Chief engineer Elena Ibarra abandoned her post. Her sister, Nadia Ibarra, is listed as missing, and later as dead "in her own machine": an accident in an abandoned facility she visited without permission. Bruno's daughters finish boarding school free of debt.
+
+If Ocho stayed, nobody looks for him.
+
+## After the Pit {despues-b}
+
+*Scene: afterwards. Music: epilogue.*
+
+> The tug lifts off with a tinny rattle. Through the rear window, the moon's surface at dawn, the gas giant low on the horizon, and the shuttle's marks in the snow. Ocho, sitting on the cabin floor, says: "Inspection complete", and then says nothing more for a long while.
+
+**On Monday** they tell the truth, with Elena's recording, before a judge on the Company's payroll. **Whether the truth is worth anything, the module doesn't say:** it's the question left open. If Bruno kept the copy of the complaint (his third memory), it's in a drawer at his home, and it's more evidence.
+
+Whoever held the brake stayed. If it was Marcos and he let go, count who was in the Pit.
+
+## If a key character dies {si-muere}
+
+**Nobody has script immunity.** If a character dies, their player takes their mirror, if alive. If both people holding a piece fall, the story changes shape; it doesn't get fixed.
+
+| Dies | What changes |
+|---|---|
+| **Ocho**, before the recording | The recording is lost. The blow comes as testimony: Tomi or Iria remember the radio, but it's their word against the Company's. At the end, the Pit no longer brings out evidence, only witnesses, and recording comes cheaper. |
+| **Nadia** | Quirós no longer needs a living culprit: her name is enough. The price of recording becomes smearing two dead sisters, and the Pit loses someone to save, but not someone to defend. |
+| **Marcos**, before he's found out | He's found out through his body: the earpiece and the card. The third way out disappears, and Quirós uses his death ("you are murderers") to pin the crime on them if they don't record. |
+| **Ventura and Marcos** | Both keys to the antechamber are lost. What's left is forcing it over 3 pulses (Iria, or Strength [-]) while the Voice presses, or climbing the outside of the Pit, much more dangerous. |
+| **Tomi and Celia** | Nobody remembers Ocho's code. Iria can force his panel, at the risk of wiping what he carries: roll 1d10 in secret; on a 1-3, it's wiped. |
+| **Iria or Bruno** | The ending passes to their mirror, Tomi or Nadia. Quirós changes her offer: to whoever is left she offers what they want, taken from their inquiry file. |
+| **All the pregenerated characters and their mirrors** | The Drum keeps turning and Quirós has what she wanted. On Monday, the inquiry closes without witnesses. Read "after recording", without the shuttle. |
+
+# 05 · Traps and empty rooms {trampas-y-vacias}
+
+## The four traps {trampas}
+
+*The module's own. Each trap can be seen coming before entering: tell whoever looks in. They're set off from the panel (the skull button), and the viewer shows it.*
+
+| Level | Trap | The warning | What happens |
+|---|---|---|---|
+| Bottom | The descending ceiling | Marks on the walls at half height | Speed to get out; on a failure, a Wound |
+| Middle | The water | Damp floor and salt in the seams | The room fills in 2 pulses; Strength to open the top hatch |
+| Top | The gas | A sweet smell | Body save each pulse; 1d10 damage |
+| Top | The electric floor | Black burns on the metal | Body save on entering; 2d10 damage |
+
+Tell them by what they do in the rules, not by the wound. The Voice doesn't comment on them.
+
+## The empty rooms {vacias}
+
+Twelve cubicles are the same room in red, with six hatches and the grille. They have no set dressing: sameness is the fear.
+
+- They can only be told apart by the chalk the prisoners leave and by where the grille is.
+- If anyone chalks a wall, note it down; the chalk is on the wall and anyone who comes in later sees it.
+- Gaspar's scratched tallies run through several of them.
+
+# 06 · The memories {recuerdos}
+
+## How to hand them out {como-recuerdos}
+
+Each character has three memories. They're papers to read in silence, in the second person: give them in private, with "Show players" choosing only that player. What the player decides they said or felt is theirs; what happened doesn't change.
+
+- **The first,** when they get loose from the seats.
+- **The second,** in their room.
+- **The third,** in session 2, when the sweep has stopped on Ocho or when the player asks about it.
+
+## The last night {recuerdos-1}
+
+*One per character, when they get loose from the seats.*
+
+### Iria
+
+The memorial to the 31 is on the observation deck. At ten there's only Darío, his back to the wall. Thirty-one names on a steel plaque you helped rivet. In your pocket there's something you meant to give Nadia; decide what. You smell something sweet, and the floor tilts.
+
+### Darío
+
+The memorial at ten. You arrive first, as always, and put your back to the wall. You're carrying your gun because you always carry it. You see Iria come in, Bruno with an envelope, and Celia not looking at anyone. Someone behind you says your name very calmly. You don't have time to turn round.
+
+### Celia
+
+You'd promised yourself not to go. You went. You've brought your bag out of habit, and in the bag, a sedative you know how to dose. At the memorial you see Iria and Darío, and a man you can't quite see offers you a cigarette. You take it.
+
+### Bruno
+
+The envelope has money for Nadia. You've counted it three times. You don't know if it's an apology or a payment, and you don't want to know. At the memorial, Marcos Rey, the supervisor, puts his hand on your shoulder: "She wrote to me too". Then, nothing.
+
+## Iria · The Santa Bárbara {recuerdo-iria-2}
+
+*When holding the hatch.*
+
+Lifeboat 2's hatch weighs the same as this one. The alarm sounded for a while, hours ago, and went quiet; since then nobody says anything over the speakers, and the silence is worse. People running down the corridor towards you: six, seven, one with a child. You have your hand on the lever. You pull.
+
+## Darío · The Santa Bárbara {recuerdo-dario-2}
+
+*When hearing the order in the corridor.*
+
+"Hold them. Nobody gets through." The radio on your shoulder, and the corridor full. You aim at them. A man in a maintenance overall looks you in the eye and turns back. Others don't turn back.
+
+## Celia · The Santa Bárbara {recuerdo-celia-2}
+
+*With the respirator in hand.*
+
+Lifeboat 2 has nine seats and there are twelve people at the mouth. You say "you, you, not you". A thirteen-year-old boy with his face full of soot: you put him on. An older woman with burnt hands: no. She looks at you as if she understands.
+
+## Bruno · The Santa Bárbara {recuerdo-bruno-2}
+
+*At the panel.*
+
+The foreman's office smells of expensive coffee. They put a paper in front of you: "Withdrawal of complaint". Beside it, the exact figure for the girls' boarding school. Elena isn't there. You sign with their pen.
+
+## What you don't remember well {recuerdos-3}
+
+*Session 2, when the sweep has stopped on Ocho or the player asks about it.*
+
+### Iria
+
+Before you pulled the lever you heard the radio. A woman's voice, with the sound of fire, was saying your name. You don't remember what else she said. You do remember that after you closed, the radio kept talking, and you didn't listen.
+
+### Darío
+
+The voice on the corridor radio wasn't "from above". You'd heard it before: in shift meetings, giving reports, in the plural and calmly. "Here's what we're going to do."
+
+### Celia
+
+Elena, at the console, wasn't out of her mind. She was putting something into the maintenance panel of the platform's android, Ocho, who was holding her up. She told him a number. You heard it: the platform's maintenance code. You know it. You know it by heart.
+
+### Bruno
+
+You kept a copy of the complaint. It's in the envelope drawer, ironed flat, with Elena's signature next to yours. The last time you spoke, Elena told you she'd told her sister. If you get out, that copy is evidence.
+
+# 07 · Who's who {personas}
+
+## Marcos Rey {marcos}
+
+@Actor[marcos]{Marcos Rey}
+
+Fifty, a supervisor promoted after the accident. Calm when nobody else is; gives orders shaped like suggestions, in the plural: "Here's what we're going to do". He silenced the Santa Bárbara's alarm on Quirós's orders and left on lifeboat 1, the last one. He enters the Drum posing as a prisoner, with an earpiece through which Quirós speaks to him and a maintenance card in his boot. He believes they'll get him out. He isn't on the list.
+
+## Quirós, the Voice {quiros}
+
+@Actor[quiros]{Quirós}
+
+The Company's lawyer. She's only heard over the intercom and, at the end, seen on a screen. Polite, exact, unhurried; she repeats whole sentences word for word because part of it is recorded. She never says anything that could be quoted in court: she suggests, offers and lets the other person draw the conclusion. Formal, by surname; live, by first name.
+
+## Nadia Ibarra {nadia}
+
+@Actor[nadia]{Nadia Ibarra}
+
+Thirty-eight, a water-plant chemist, Elena's sister. She's spent six years fighting to reopen the inquiry and has managed it. They drugged her and put messages on her phone she didn't write. She searches for words and corrects herself; when it wears off, she's direct and hard. She's Bruno's mirror: she knows about the complaint.
+
+## Ocho {ocho}
+
+@Actor[ocho]{Ocho}
+
+The Santa Bárbara's maintenance android. The Company wiped him after the accident, except for a sector he can't read, "like a pocket sewn shut": that's where the black box is. Kind and eager to serve, he repairs what he touches and talks in maintenance phrases. He weighs 80 kg. Nearby allies make Fear saves at disadvantage.
+
+## Gaspar {gaspar}
+
+@Actor[gaspar]{Gaspar}
+
+The Santa Bárbara's cook; he was on lifeboat 1. He survived the earlier batch with Pilar. He talks in recipes and sums, counts the blows and cooks with whatever there is. He believes the Drum is God's punishment. He saw Marcos get on lifeboat 1 late, and Elena with Ocho at the console.
+
+## Tomi Vidal {tomi}
+
+@Actor[tomi]{Tomi Vidal}
+
+Nineteen, a trainee tug pilot on a scholarship from the families of the 31. He was on lifeboat 2 aged thirteen. He has a broken leg and doesn't complain. He looks at Iria as someone he owes something to and at the same time doesn't forgive. He knows the platform's maintenance code: his father made him repeat it like a game.
+
+## Ventura {ventura}
+
+@Actor[ventura]{Ventura}
+
+A Drum guard. He changed filters and watched screens; in the earlier batch they asked him not to change the filters, and he obeyed. This time he said no, and they locked him up. He speaks curtly, by the book. He has a guard code for the antechamber and knows Marcos's voice.
+
+## Pilar {pilar}
+
+@Actor[pilar]{Pilar}
+
+The other survivor of the earlier batch. She doesn't speak. Her breathing is bad; she's tied up in the respirator room.
+
+## Arnau {arnau}
+
+@Actor[arnau]{Arnau}
+
+A Santa Bárbara welder, from lifeboat 1. He died in the earlier batch, of hunger and thirst, and left a notebook for whoever came after.
+
+## Toño Ruiz {tono}
+
+@Actor[tono]{Toño Ruiz}
+
+A Company maintenance technician. He died locked in with the prisoners of the earlier batch, clawing at a hatch.
+
+## Elena Ibarra {elena-bio}
+
+The Santa Bárbara's chief engineer. She stayed at the console venting the fire and asked Iria to close. Only her voice is heard, in the recording: a technician under fire, without fear, giving orders in numbers.
+
+# 08 · Handouts for the table {ayudas}
+
+## The handouts {lista-ayudas}
+
+Each handout is an image page in this journal. Show it with "Show players" when they find it.
+
+1. @Ayuda[1]{The lifeboat 2 plate}: in the seats room.
+2. @Ayuda[2]{Nadia's phone}: in the corridor.
+3. @Ayuda[3]{Arnau's notebook}: in Arnau's room.
+4. @Ayuda[4]{The pass}: in the technician's room.
+5. @Ayuda[5]{Bruno's panel}: in his room.
+6. @Ayuda[6]{The file}: in the middle still room.
+7. @Ayuda[7]{The dock screen}: in the middle still room.
+8. @Ayuda[8]{Elena's recording}: only if someone needs to read it.

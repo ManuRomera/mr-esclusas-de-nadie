@@ -80,27 +80,6 @@
  ],
  "biblioteca": [
   {
-   "clave": "ventilacion",
-   "titulo": "Estación espacial (soporte vital y ventilación)",
-   "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
-   "licencia": "CC0 1.0",
-   "origen": "Local (ffmpeg)"
-  },
-  {
-   "clave": "maquinas",
-   "titulo": "Nave espacial (zumbido de motor)",
-   "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
-   "licencia": "CC0 1.0",
-   "origen": "Local (ffmpeg)"
-  },
-  {
-   "clave": "casco",
-   "titulo": "Casco profundo / submarino",
-   "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
-   "licencia": "CC0 1.0",
-   "origen": "Local (ffmpeg)"
-  },
-  {
    "clave": "sirena",
    "titulo": "Alarma / sirena",
    "autor": "stephan",

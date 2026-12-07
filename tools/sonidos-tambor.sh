@@ -19,3 +19,11 @@ for par in grave:0.55 medio:0.8 agudo:1.15; do tono=${par%%:*}; k=${par##*:}
     "$BASE[g];[2]asetrate=44100*0.6,aresample=48000,atempo=0.7,adelay=350,volume=0.7[a];[g][a]amix=inputs=2:normalize=0:duration=longest,$NORM" golpe-$tono-alrededor.ogg
 done
 ogg -ss 10 -t 4 -i "$F/vapor.mp3" -af "highpass=f=1500,afade=t=in:d=0.8,afade=t=out:st=2.8:d=1.2,$NORM,volume=-6dB" siseo.ogg
+
+# Ambientes en bucle sin hueco, de la misma grabación de vapor (los de la Biblioteca eran síntesis):
+# ventilación, y máquinas (la misma, más de una octava abajo). El final se funde con el principio.
+A=../../audio/ambientes; mkdir -p $A
+for par in ventilacion:"highpass=f=120,lowpass=f=2500" maquinas:"asetrate=44100*0.45,aresample=48000,lowpass=f=600"; do n=${par%%:*}; fx=${par#*:}
+  ogg -i "$F/vapor.mp3" -i "$F/vapor.mp3" -filter_complex \
+    "[0]$fx,atrim=start=4,asetpts=PTS-STARTPTS[a];[1]$fx,atrim=0:4,asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d=4:c1=tri:c2=tri,loudnorm=I=-26" $A/$n.ogg
+done
