@@ -2,6 +2,7 @@
 // piel de las fichas y tiradas de mosh y portada del mundo.
 import { registrarPrimerPlano, elevacionPies } from "./primer-plano.mjs";
 import { registrarTambor, abrirPanel, latir, estado } from "./panel-tambor.mjs";
+import { registrarVisor, abrirVisor } from "./visor-tambor.mjs";
 
 const ID = "mr-esclusas-de-nadie";
 const PACK = `${ID}.aventura`;
@@ -10,7 +11,7 @@ const lang = () => (game.i18n.lang?.startsWith("es") ? "es" : "en");
 
 Hooks.once("init", () => {
   registrarPrimerPlano();
-  registrarTambor();
+  registrarTambor(); registrarVisor();
   game.settings.register(ID, "piel", {
     name: "MRE.Ajustes.piel.Name", hint: "MRE.Ajustes.piel.Hint", scope: "client", config: true, type: Boolean, default: true,
     onChange: (v) => document.body.classList.toggle("mre-piel-on", v)
@@ -106,7 +107,7 @@ Hooks.once("ready", async () => {
   document.body.classList.toggle("mre-piel-on", game.settings.get(ID, "piel"));
   const dir = game.modules.get("mr-direccion");
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
-  game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }), tambor: { abrir: abrirPanel, latir, estado } };
+  game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }), tambor: { abrir: abrirPanel, latir, estado, visor: abrirVisor } };
   if (!game.user.isGM) return;
   if (importada()) { await primerosPlanos(); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });

@@ -2,80 +2,66 @@
  "musica": [
   {
    "clave": "portada",
-   "titulo": "Black Vortex",
-   "autor": "Kevin MacLeod (incompetech.com)",
+   "titulo": "Penumbra",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Black%20Vortex.mp3"
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/07/Penumbra.mp3"
   },
   {
-   "clave": "celdas",
+   "clave": "arranque",
    "titulo": "Lightless Dawn",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
    "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3"
   },
   {
-   "clave": "esclusa",
-   "titulo": "Nerves",
-   "autor": "Kevin MacLeod (incompetech.com)",
+   "clave": "tension-baja",
+   "titulo": "Unraveling",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nerves.mp3"
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3"
   },
   {
-   "clave": "colada",
-   "titulo": "Wounded",
-   "autor": "Kevin MacLeod (incompetech.com)",
+   "clave": "tension-alta",
+   "titulo": "Eyes in the Void",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wounded.mp3"
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/06/EyesInTheVoid.mp3"
   },
   {
-   "clave": "puesto",
+   "clave": "pico",
+   "titulo": "Katabasis II",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3"
+  },
+  {
+   "clave": "calma-tensa",
    "titulo": "Long Note Two",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
    "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Two.mp3"
   },
   {
-   "clave": "galera",
-   "titulo": "Aftermath",
-   "autor": "Kevin MacLeod (incompetech.com)",
+   "clave": "final",
+   "titulo": "Katabasis I",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aftermath.mp3"
-  },
-  {
-   "clave": "enfermeria",
-   "titulo": "At Rest",
-   "autor": "Kevin MacLeod (incompetech.com)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/At%20Rest.mp3"
-  },
-  {
-   "clave": "aislamiento",
-   "titulo": "Shadowlands 5 - Antechamber",
-   "autor": "Kevin MacLeod (incompetech.com)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shadowlands%205%20-%20Antechamber.mp3"
-  },
-  {
-   "clave": "control",
-   "titulo": "Long Note Three",
-   "autor": "Kevin MacLeod (incompetech.com)",
-   "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Three.mp3"
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_I.mp3"
   },
   {
    "clave": "epilogo",
-   "titulo": "Lost Time",
-   "autor": "Kevin MacLeod (incompetech.com)",
+   "titulo": "Home Was You",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3"
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/07/HomeWasYou.mp3"
   },
   {
    "clave": "motivo-tension",
-   "titulo": "Anxiety",
+   "titulo": "Unseen Horrors",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anxiety.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unseen%20Horrors.mp3"
   },
   {
    "clave": "motivo-combate",
@@ -86,10 +72,10 @@
   },
   {
    "clave": "motivo-melancolia",
-   "titulo": "Heart of Nowhere",
+   "titulo": "Blue Feather",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
-   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20Nowhere.mp3"
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Blue%20Feather.mp3"
   }
  ],
  "biblioteca": [
@@ -129,13 +115,6 @@
    "origen": "https://opengameart.org/content/100-cc0-sfx-2"
   },
   {
-   "clave": "rieles",
-   "titulo": "metal 12",
-   "autor": "rubberduck (OpenGameArt)",
-   "licencia": "CC0 1.0",
-   "origen": "https://opengameart.org/content/100-cc0-sfx"
-  },
-  {
    "clave": "volante",
    "titulo": "sfx100v2 metal 03",
    "autor": "rubberduck (OpenGameArt)",
@@ -148,13 +127,6 @@
    "autor": "rubberduck (OpenGameArt)",
    "licencia": "CC0 1.0",
    "origen": "https://opengameart.org/content/100-cc0-sfx"
-  },
-  {
-   "clave": "pitido",
-   "titulo": "Menu Select 00",
-   "autor": "Little Robot Sound Factory (littlerobotsoundfactory.com)",
-   "licencia": "CC-BY 3.0",
-   "origen": "https://opengameart.org/content/sci-fi-sound-effects-library"
   },
   {
    "clave": "latido",
@@ -185,5 +157,36 @@
    "origen": "https://opengameart.org/content/100-cc0-sfx-2"
   }
  ],
- "freesound": []
+ "freesound": [
+  {
+   "titulo": "Ratchet",
+   "autor": "sgossner",
+   "licencia": "CC0",
+   "origen": "https://freesound.org/s/375709/"
+  },
+  {
+   "titulo": "single big impact, industrial press",
+   "autor": "vestibule-door",
+   "licencia": "CC0",
+   "origen": "https://freesound.org/s/668993/"
+  },
+  {
+   "titulo": "Metal Impact",
+   "autor": "Qvantor",
+   "licencia": "CC0",
+   "origen": "https://freesound.org/s/879267/"
+  },
+  {
+   "titulo": "Metal Scrape",
+   "autor": "magnuswaker",
+   "licencia": "CC0",
+   "origen": "https://freesound.org/s/530075/"
+  },
+  {
+   "titulo": "industrial steam pipes hiss hum",
+   "autor": "kyles",
+   "licencia": "CC0",
+   "origen": "https://freesound.org/s/453462/"
+  }
+ ]
 }

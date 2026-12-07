@@ -1,20 +1,21 @@
 #!/bin/bash
-# Sonidos del Tambor, sintetizados con ffmpeg (propios, sin licencia ajena). Uso: tools/sonidos-tambor.sh
-# trinquete: el aviso antes del pulso. golpe-{tono}-{altura}: el giro de una planta oído desde debajo, encima o dentro
-# (alrededor lleva además el arrastre de la sala que se desliza). siseo: la pared caliente de la sala quieta.
+# Sonidos del Tambor a partir de grabaciones CC0 de Freesound (fuentes en Trabajo ESCLUSAS/audio-fuentes/freesound):
+#   trinquete.mp3 = 375709 «Ratchet» (sgossner) · prensa.mp3 = 668993 «single big impact, industrial press» (vestibule-door)
+#   impacto.mp3 = 879267 «Metal Impact» (Qvantor) · arrastre.mp3 = 530075 «Metal Scrape» (magnuswaker)
+#   vapor.mp3 = 453462 «industrial steam pipes hiss hum» (kyles)
+# golpe-{tono}-{altura}: el giro de una planta (impacto + prensa, afinado por tono) oído desde debajo, encima o dentro
+# (alrededor lleva además el arrastre de la sala que se desliza). Uso: tools/sonidos-tambor.sh
 set -euo pipefail
+F="/Volumes/Datos_Dock/FoundryVTT/Trabajo ESCLUSAS/audio-fuentes/freesound"
 cd "$(dirname "$0")/../assets/sonido/tambor"
-ogg() { ffmpeg -loglevel error -y "$@" -ar 48000 -ac 1 -c:a libopus -b:a 96k; }
-# Trinquete: ocho dientes que se aceleran, y dos «clac» graves que traban las escotillas.
-ogg -filter_complex "\
-aevalsrc='0.8*sin(2*PI*1900*t)*exp(-90*mod(t,0.24-0.02*floor(t/0.24)))*lt(t,1.9)+0.6*sin(2*PI*1300*t)*exp(-120*mod(t,0.24))*lt(t,1.9)':s=48000:d=1.9[d];\
-aevalsrc='0.9*sin(2*PI*95*t)*exp(-14*t)+0.5*sin(2*PI*640*t)*exp(-30*t)':s=48000:d=0.7,asplit[c1][c2];[c2]adelay=450[c2b];[c1][c2b]amix=normalize=0[clac];\
-[d][clac]concat=n=2:v=0:a=1,highpass=f=80,alimiter=limit=0.9:level=disabled" trinquete.ogg
-for par in grave:65 medio:120 agudo:220; do tono=${par%%:*}; f=${par##*:}
-  base="0.9*sin(2*PI*$f*t)*exp(-2.2*t)+0.45*sin(2*PI*$f*2.76*t)*exp(-4*t)+0.25*sin(2*PI*$f*5.4*t)*exp(-7*t)"
-  ogg -f lavfi -i "aevalsrc='$base':s=48000:d=3.5" -af "lowpass=f=500,volume=0.8,alimiter=limit=0.9:level=disabled" golpe-$tono-debajo.ogg
-  ogg -f lavfi -i "aevalsrc='$base':s=48000:d=3.5" -af "lowpass=f=700,aecho=0.8:0.7:70|160:0.4|0.25,volume=0.7,alimiter=limit=0.9:level=disabled" golpe-$tono-encima.ogg
-  ogg -f lavfi -i "aevalsrc='$base':s=48000:d=3.5" -f lavfi -i "anoisesrc=color=brown:amplitude=0.5:s=48000:d=3.5" -filter_complex \
-    "[1]bandpass=f=220:w=300,afade=t=in:st=0.3:d=0.4,afade=t=out:st=1.6:d=1.4,volume=0.7[arrastre];[0][arrastre]amix=normalize=0,alimiter=limit=0.9:level=disabled" golpe-$tono-alrededor.ogg
+ogg() { local out="${@: -1}"; ffmpeg -loglevel error -y "${@:1:$#-1}" -ar 48000 -ac 1 -c:a libopus -b:a 112k "$out"; }
+NORM="loudnorm=I=-16:TP=-1.5:LRA=11"
+ogg -ss 1.8 -t 2.6 -i "$F/trinquete.mp3" -af "afade=t=in:d=0.05,afade=t=out:st=2.3:d=0.3,$NORM" trinquete.ogg
+for par in grave:0.55 medio:0.8 agudo:1.15; do tono=${par%%:*}; k=${par##*:}
+  BASE="[0]asetrate=44100*$k,aresample=48000[i];[1]asetrate=44100*$k,aresample=48000,volume=0.8[p];[i][p]amix=inputs=2:normalize=0:duration=longest,atrim=0:5,afade=t=out:st=3.5:d=1.5"
+  ogg -i "$F/impacto.mp3" -i "$F/prensa.mp3" -filter_complex "$BASE,lowpass=f=450,volume=0.8,$NORM,volume=-6dB" golpe-$tono-debajo.ogg
+  ogg -i "$F/impacto.mp3" -i "$F/prensa.mp3" -filter_complex "$BASE,lowpass=f=900,aecho=0.8:0.7:70|160:0.4|0.25,$NORM,volume=-4dB" golpe-$tono-encima.ogg
+  ogg -i "$F/impacto.mp3" -i "$F/prensa.mp3" -i "$F/arrastre.mp3" -filter_complex \
+    "$BASE[g];[2]asetrate=44100*0.6,aresample=48000,atempo=0.7,adelay=350,volume=0.7[a];[g][a]amix=inputs=2:normalize=0:duration=longest,$NORM" golpe-$tono-alrededor.ogg
 done
-ogg -f lavfi -i "anoisesrc=color=white:amplitude=0.25:s=48000:d=4" -af "highpass=f=3000,afade=t=in:d=1,afade=t=out:st=2.8:d=1.2,tremolo=f=3:d=0.3" siseo.ogg
+ogg -ss 10 -t 4 -i "$F/vapor.mp3" -af "highpass=f=1500,afade=t=in:d=0.8,afade=t=out:st=2.8:d=1.2,$NORM,volume=-6dB" siseo.ogg

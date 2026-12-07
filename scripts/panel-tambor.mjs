@@ -3,6 +3,7 @@
 // El modelo es scripts/tambor.mjs. Lleva el reloj el Guardián activo; la pausa de Foundry lo para.
 import { Tambor, PUERTAS, SALAS, PLANTAS, giranEn, DESPERTAR } from "./tambor.mjs";
 import { ConMemoria } from "./memoria.mjs";
+import { abrirVisor, refrescarVisor, tipoDe, estadoDe } from "./visor-tambor.mjs";
 
 const ID = "mr-esclusas-de-nadie";
 const SND = `modules/${ID}/assets/sonido/tambor`;
@@ -15,7 +16,8 @@ const PINTADO = { "03": "LAGO", "05": "FUENTES", "21": "SAINZ" };   // apellido 
 const LETRA = { "21>22": "C", "22>21": "C" };                       // la escotilla C del panel de Bruno (BIBLIA §11)
 
 // ---------- estado (ajuste del mundo) ----------
-const VACIO = { pulso: 0, enMarcha: false, pos: {}, visto: {}, cogidos: [], comio: {} };
+const VACIO = { pulso: 0, enMarcha: false, pos: {}, visto: {}, cogidos: [], comio: {}, entrada: {}, estados: {}, asomo: {} };
+const ESTADOS = { letargo: "fa-wave-square", luz: "fa-lightbulb", trampa: "fa-skull-crossbones" };
 export const estado = () => ({ ...foundry.utils.deepClone(VACIO), ...foundry.utils.deepClone(game.settings.get(ID, "tambor") ?? {}) });
 const guardar = (e) => game.settings.set(ID, "tambor", e);
 const grupos = (e) => Object.entries(e.pos).reduce((g, [a, s]) => ((g[s] ??= []).push(a), g), {});
@@ -60,6 +62,7 @@ export async function latir() {
   reloj.acumulado = 0; reloj.avisado = false; localStorage.setItem(claveReloj(), "0");
   const e = estado();
   e.pulso += 1;
+  e.asomo = {};                                           // lo asomado vale hasta el pulso: la sala de al lado ya es otra
   const tb = new Tambor(e.pulso), giran = giranEn(e.pulso), proximas = giranEn(e.pulso + 1), g = grupos(e);
   const partes = [];
   for (const [sala, gente] of Object.entries(g)) {
@@ -101,15 +104,11 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     position: { width: 600, height: 720 },
     actions: {
       reloj: PanelTambor.#reloj, latir: () => latir(), reiniciar: PanelTambor.#reiniciar, asomarse: PanelTambor.#asomarse,
-      cruzar: PanelTambor.#cruzar, coger: PanelTambor.#coger, comio: PanelTambor.#comio, quitar: PanelTambor.#quitar, anadir: PanelTambor.#anadir
+      cruzar: PanelTambor.#cruzar, estadoSala: PanelTambor.#estadoSala, ver: (_ev, el) => abrirVisor(el.closest("[data-sala]").dataset.sala), coger: PanelTambor.#coger, comio: PanelTambor.#comio, quitar: PanelTambor.#quitar, anadir: PanelTambor.#anadir
     }
   };
-  vistas = {};                     // sala -> lo visto al asomarse (vale hasta el siguiente pulso)
-  pulsoVistas = 0;
-
   async _renderHTML() {
     const e = estado(), tb = new Tambor(e.pulso), g = grupos(e);
-    if (e.pulso !== this.pulsoVistas) { this.vistas = {}; this.pulsoVistas = e.pulso; }
     const proximo = giranEn(e.pulso + 1).map((z) => t(`Tono.${PLANTAS[z].tono}`)).join(" + ");
     const ahora = giranEn(e.pulso + 1).map(planta).join(", ");
     const libres = game.actors.filter((a) => !(a.id in e.pos)).sort((a, b) => (b.hasPlayerOwner - a.hasPlayerOwner) || a.name.localeCompare(b.name));
@@ -150,10 +149,13 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
   marcarReloj() { const el = this.element.querySelector("[data-cuenta]"); if (el) el.textContent = this.cuenta(); }
 
   grupo(e, tb, sala, gente) {
-    const [[, , z]] = tb.donde(sala), caja = viveresAqui(e, tb, sala), vista = this.vistas[sala];
+    const [[, , z]] = tb.donde(sala), caja = viveresAqui(e, tb, sala), vista = e.asomo[sala], est = estadoDe(e, sala);
     const opciones = Object.keys(SALAS).map((s) => `<option value="${s}" ${s === sala ? "selected" : ""}>${esc(nombreSala(s))}</option>`).join("");
     return `<section class="mre-tambor-grupo" data-sala="${sala}">
       <header><h3>${esc(nombreSala(sala))}</h3><span class="planta">${planta(z)}</span>
+        <span class="estados">${Object.entries(ESTADOS).filter(([k]) => k !== "trampa" || tipoDe(sala).startsWith("trampa")).map(([k, ic]) =>
+          `<button type="button" data-action="estadoSala" data-estado="${k}" class="${est === k ? "activo" : ""}" data-tooltip="${t(`Estado.${k}`)}"><i class="fa-solid ${ic}"></i></button>`).join("")}
+          <button type="button" data-action="ver" data-tooltip="${t("VerTip")}"><i class="fa-solid fa-eye"></i></button></span>
         ${caja ? `<button type="button" data-action="coger" data-clave="${caja[0]}:${tb.giros[caja[0]]}"><i class="fa-solid fa-box-open"></i> ${t("Caja", { n: Math.max(0, gente.length - 1) })}</button>` : ""}</header>
       <ul class="gente">${gente.map((a) => `<li>
         <label><input type="checkbox" name="sel" value="${a}"> ${esc(nombre(a))}</label>
@@ -199,7 +201,7 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
 
   async colocar(actor, sala) {
     const e = estado();
-    e.pos[actor] = sala; e.visto[actor] = [...new Set([...(e.visto[actor] ?? []), sala])];
+    e.pos[actor] = sala; delete e.entrada[actor]; e.visto[actor] = [...new Set([...(e.visto[actor] ?? []), sala])];
     await guardar(e);
   }
 
@@ -213,14 +215,21 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     if (!ok) return;
     const e = estado();
     reloj.acumulado = 0; reloj.avisado = false; localStorage.setItem(claveReloj(), "0");
-    await guardar({ ...VACIO, pos: Object.fromEntries(Object.keys(e.pos).map((a) => [a, DESPERTAR])), visto: Object.fromEntries(Object.keys(e.pos).map((a) => [a, [DESPERTAR]])) });
+    await guardar({ ...VACIO, estados: e.estados, pos: Object.fromEntries(Object.keys(e.pos).map((a) => [a, DESPERTAR])), visto: Object.fromEntries(Object.keys(e.pos).map((a) => [a, [DESPERTAR]])) });
   }
 
-  static #asomarse(_ev, el) {
-    const sala = el.closest("[data-sala]").dataset.sala, puerta = el.dataset.puerta;
-    const [dest, entrada] = new Tambor(estado().pulso).cruzar(sala, puerta);
-    this.vistas[sala] = { puerta, dest, entrada };
-    this.render();
+  /** Se asoman: el Guardián lee qué hay y el grupo lo ve en su visor, hasta el siguiente pulso. */
+  static async #asomarse(_ev, el) {
+    const sala = el.closest("[data-sala]").dataset.sala, puerta = el.dataset.puerta, e = estado();
+    const [dest, entrada] = new Tambor(e.pulso).cruzar(sala, puerta);
+    e.asomo[sala] = e.asomo[sala]?.puerta === puerta ? undefined : { puerta, dest, entrada };   // otro clic la cierra
+    if (!e.asomo[sala]) delete e.asomo[sala];
+    await guardar(e);
+  }
+  static async #estadoSala(_ev, el) {
+    const sala = el.closest("[data-sala]").dataset.sala, e = estado();
+    e.estados[sala] = el.dataset.estado;
+    await guardar(e);
   }
 
   /** Cruzan los marcados del grupo; si no hay ninguno marcado, todo el grupo. */
@@ -230,8 +239,8 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     if (!entrada) return ui.notifications.info(`${t(`Puerta.${puerta}`)}: ${t(`Destino.${dest}`)}`);
     const marcados = [...caja.querySelectorAll("input[name=sel]:checked")].map((i) => i.value);
     const van = marcados.length ? marcados : grupos(e)[sala];
-    for (const a of van) { e.pos[a] = dest; e.visto[a] = [...new Set([...(e.visto[a] ?? []), dest])]; }
-    this.vistas[dest] = { puerta: entrada, dest: sala, entrada: puerta };   // la escotilla por la que entran, abierta a su espalda
+    for (const a of van) { e.pos[a] = dest; e.entrada[a] = entrada; e.visto[a] = [...new Set([...(e.visto[a] ?? []), dest])]; }
+    if (!grupos(e)[sala]) delete e.asomo[sala];
     await guardar(e);
     ui.notifications.info(t("Cruzan", { quien: van.map(nombre).join(", "), sala: nombreSala(dest), entrada: t(`Puerta.${entrada}`).toLowerCase() }));
   }
@@ -240,7 +249,7 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
   static async #comio(_ev, el) { const e = estado(); e.comio[el.dataset.actor] = e.pulso; await guardar(e); }
   static async #quitar(_ev, el) {
     const e = estado(), a = el.dataset.actor;
-    delete e.pos[a]; delete e.visto[a]; delete e.comio[a];
+    delete e.pos[a]; delete e.visto[a]; delete e.comio[a]; delete e.entrada[a];
     await guardar(e);
   }
   static async #anadir() {
@@ -253,7 +262,7 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
 
 // ---------- registro ----------
 export function registrarTambor() {
-  game.settings.register(ID, "tambor", { scope: "world", config: false, type: Object, default: VACIO, onChange: () => panel?.rendered && panel.render() });
+  game.settings.register(ID, "tambor", { scope: "world", config: false, type: Object, default: VACIO, onChange: () => { panel?.rendered && panel.render(); refrescarVisor(); } });
   game.settings.register(ID, "minutosPulso", {
     name: "MRE.Tambor.Ajuste.Name", hint: "MRE.Tambor.Ajuste.Hint", scope: "world", config: true, type: Number,
     range: { min: 2, max: 5, step: 0.5 }, default: 3

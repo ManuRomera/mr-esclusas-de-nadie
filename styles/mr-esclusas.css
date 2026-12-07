@@ -109,3 +109,41 @@ body.mre-piel-on .chat-message.mre-piel .dice-total { border-color: var(--mre-so
 .mre-tambor-mapa .quien { position: absolute; bottom: 2px; left: 3px; font-weight: bold; }
 .mre-tambor-parte h3 { font-family: "MRE Mono", monospace; border-bottom: 2px solid var(--mre-sodio); }
 .mre-tambor-parte .mre-tambor-regla { font-style: italic; opacity: .8; }
+
+/* ---------- Visor del Tambor (lo que ve cada jugador) ---------- */
+.mre-tambor-grupo .estados { display: flex; gap: 2px; }
+.mre-tambor-grupo .estados button { flex: 0 0 auto; width: 1.9rem; padding: 0; }
+.mre-tambor-grupo .estados button.activo { background: var(--mre-piloto); color: #fff; }
+.mre-visor .window-content { padding: 0; overflow: hidden; background: #050506; }
+.mre-visor-nada { padding: 1rem; color: #ccc; }
+.mre-visor-sala { position: relative; margin: 0; width: 100%; height: 100%; overflow: hidden; }
+.mre-visor-sala > img { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
+.mre-visor-sala.sacude { animation: mre-sacude .9s cubic-bezier(.36,.07,.19,.97); }
+@keyframes mre-sacude { 10%, 90% { transform: translate(-2px, 1px); } 20%, 80% { transform: translate(4px, -2px); }
+  30%, 50%, 70% { transform: translate(-6px, 2px); } 40%, 60% { transform: translate(6px, -1px); } }
+/* El barrido: una cortina roja que cruza de pared a pared en once segundos y vuelve a empezar. */
+.mre-visor-sala .barrido { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
+.mre-visor-sala .barrido::before { content: ""; position: absolute; top: 0; bottom: 0; width: 18%; left: -18%;
+  background: linear-gradient(90deg, transparent, rgba(255,20,10,.10) 40%, rgba(255,60,40,.85) 50%, rgba(255,20,10,.10) 60%, transparent);
+  animation: mre-barrido 11s linear infinite; }
+@keyframes mre-barrido { to { left: 100%; } }
+/* Las trampas: lo que hace cada sala cuando se dispara. */
+.mre-visor-sala .trampa { position: absolute; inset: 0; pointer-events: none; }
+.mre-visor-sala.trampa-techo .trampa { background: linear-gradient(#000 0 60%, rgba(0,0,0,.6) 66%, transparent 72%); transform-origin: top; animation: mre-techo 14s ease-in forwards; }
+@keyframes mre-techo { from { transform: scaleY(0); } to { transform: scaleY(1.05); } }
+.mre-visor-sala.trampa-techo > img { animation: mre-sacude 1.2s infinite; }
+.mre-visor-sala.trampa-agua .trampa { background: linear-gradient(transparent, rgba(40,70,80,.55) 3%, rgba(15,35,40,.92)); transform-origin: bottom; animation: mre-sube 40s linear forwards; }
+@keyframes mre-sube { from { transform: scaleY(.05); } to { transform: scaleY(.95); } }
+.mre-visor-sala.trampa-gas .trampa { background: radial-gradient(ellipse at 50% 80%, rgba(120,170,60,.75), rgba(70,110,40,.35) 60%, transparent);
+  animation: mre-gas 6s ease-in-out infinite alternate; }
+@keyframes mre-gas { from { opacity: .35; transform: scale(1); } to { opacity: .9; transform: scale(1.15) translateY(-4%); } }
+.mre-visor-sala.trampa-suelo .trampa { background: linear-gradient(transparent 45%, rgba(255,110,20,.25) 75%, rgba(255,160,40,.7));
+  mix-blend-mode: screen; animation: mre-calor .35s steps(2) infinite alternate; }
+@keyframes mre-calor { to { opacity: .6; } }
+/* Lo que se ve al asomarse por una escotilla. */
+.mre-visor-sala .asomo { position: absolute; right: 1rem; bottom: 1rem; width: 32%; margin: 0; border: 3px solid #d8b02a;
+  background: #000; box-shadow: 0 0 1.5rem #000; }
+.mre-visor-sala .asomo span { position: absolute; left: 0; top: 0; padding: .1rem .4rem; background: #d8b02a; color: #000; font: .8em "MRE Mono", monospace; }
+.mre-visor-sala .asomo img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border: 0; }
+.mre-visor-sala .asomo p { margin: 0; padding: 1.6rem .6rem .6rem; color: #ddd; }
+@media (prefers-reduced-motion: reduce) { .mre-visor-sala *, .mre-visor-sala { animation-duration: 0s !important; } }

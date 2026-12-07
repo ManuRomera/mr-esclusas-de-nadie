@@ -119,7 +119,15 @@
         "25": "Trap: gas (25)",
         "27": "Trap: live floor (27)"
       },
-      "EnPausa": "paused"
+      "EnPausa": "paused",
+      "Visor": "What you see",
+      "VisorNada": "Your character isn't in the Drum. If they should be, tell the Warden.",
+      "VerTip": "See what this group sees",
+      "Estado": {
+        "letargo": "Lethargy: red light and sweep",
+        "luz": "White light",
+        "trampa": "The trap goes off"
+      }
     }
   }
 }

@@ -119,7 +119,15 @@
         "25": "Trampa: gas (25)",
         "27": "Trampa: suelo eléctrico (27)"
       },
-      "EnPausa": "en pausa"
+      "EnPausa": "en pausa",
+      "Visor": "Lo que veis",
+      "VisorNada": "Tu personaje no está en el Tambor. Si debería estar, avisa al Guardián.",
+      "VerTip": "Ver lo que ve este grupo",
+      "Estado": {
+        "letargo": "Letargo: luz roja y barrido",
+        "luz": "Luz blanca",
+        "trampa": "La trampa se dispara"
+      }
     }
   }
 }
