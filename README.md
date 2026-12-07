@@ -36,7 +36,7 @@ Aventura original de **dos sesiones** para **Mothership 1.ª edición**, con **c
 
 - **El Tambor**, con dos piezas:
   - un **panel del Guardián** que calcula la máquina por ti: el reloj de pulsos, quién está en cada sala, asomarse y cruzar escotillas, los víveres y el hambre, el estado de cada sala y un aviso cuando una pieza de la verdad se queda con una sola persona viva;
-  - un **visor para cada jugador**, que ve su sala en 3D desde la escotilla por la que entró, con el barrido rojo, la luz, las trampas y la sacudida de cada pulso. Cada preso oye solo los golpes de su altura.
+  - un **visor para cada jugador**, que ve su sala ilustrada (una ilustración por cubículo, con lo que dejó en él quien estuvo antes), con el barrido rojo, la luz, las trampas y la sacudida de cada pulso. Cada preso oye solo los golpes de su altura.
 - **La aventura entera en diarios**: texto para leer en voz alta, cada sesión con su decisión que cuesta, el final con sus salidas y sus precios, los recuerdos para entregar a solas y las trampas y salas vacías.
 - **Cuatro pregenerados y cinco de recambio** en fichas de Mothership completas, con sus habilidades y su hoja de personaje, y los personajes no jugadores con retrato y figura de cuerpo entero.
 - **Nueve escenas** ilustradas, vacías para poner encima las figuras.
@@ -80,7 +80,7 @@ An original **two-session adventure** for **Mothership 1st edition**, with **fou
 
 - **The Drum**, in two parts:
   - a **Warden's panel** that runs the machine for you: the pulse clock, who is in each room, peeking and crossing through hatches, supplies and hunger, each room's state and a warning when a piece of the truth is left with only one living person;
-  - a **viewer for each player**, who sees their room in 3D from the hatch they came in through, with the red sweep, the light, the traps and the shake of every pulse. Each prisoner hears only the knocks from their own height.
+  - a **viewer for each player**, who sees their room illustrated (one illustration per cell, with whatever its last occupant left behind), with the red sweep, the light, the traps and the shake of every pulse. Each prisoner hears only the knocks from their own height.
 - **The whole adventure as journals**: read-aloud text, each session with its costly decision, the ending with its ways out and their prices, the memories to hand out privately, and the traps and empty rooms.
 - **Four pregens and five spares** on full Mothership sheets, with their skills and character sheet, and the non-player characters with portrait and full-body figure.
 - **Nine illustrated scenes**, left empty for your figures.

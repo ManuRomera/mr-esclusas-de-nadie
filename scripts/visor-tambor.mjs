@@ -13,9 +13,9 @@ export const TIPO = {
   "14": "celia", "16": "gaspar", "10": "trampa-agua", "2E": "antesala", "21": "bruno", "22": "ocho", "25": "trampa-gas", "27": "trampa-suelo"
 };
 export const tipoDe = (sid) => TIPO[sid] ?? "vacia";
-export const ENTRADA = "espalda";             // al despertar miran a la rejilla: la cámara está a su espalda
 export const estadoDe = (e, sid) => e.estados?.[sid] ?? "letargo";
-const imagen = (sid, est, entrada) => `modules/${ID}/assets/tambor/${tipoDe(sid)}-${est === "luz" ? "luz" : "letargo"}-${entrada}.webp`;
+// Una ilustración por sala: la misma entres por donde entres.
+const imagen = (sid, est) => `modules/${ID}/assets/tambor/${tipoDe(sid)}-${est === "luz" ? "luz" : "letargo"}.webp`;
 // El ajuste directamente: en «ready» la api del módulo aún no está puesta.
 const api = () => ({ estado: () => ({ pos: {}, entrada: {}, estados: {}, asomo: {}, pulso: 0, ...game.settings.get(ID, "tambor") }) });
 
@@ -46,14 +46,14 @@ class VisorTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     const actor = this.sala ? Object.keys(e.pos).find((a) => e.pos[a] === this.sala) : mio(e);
     const sala = this.sala ?? e.pos[actor];
     if (!sala) return `<p class="mre-visor-nada">${t("VisorNada")}</p>`;
-    const entrada = e.entrada?.[actor] ?? ENTRADA, est = estadoDe(e, sala), asomo = e.asomo?.[sala];
+    const est = estadoDe(e, sala), asomo = e.asomo?.[sala];
     const sacude = this.pulsoVisto !== null && this.pulsoVisto !== e.pulso;
     this.pulsoVisto = e.pulso;
     return `<figure class="mre-visor-sala est-${est} ${est === "trampa" ? tipoDe(sala) : ""} ${sacude ? "sacude" : ""}">
-        <img src="${imagen(sala, est, entrada)}" alt="">
+        <img src="${imagen(sala, est)}" alt="">
         ${est === "letargo" ? `<div class="barrido"></div>` : ""}${est === "trampa" ? `<div class="trampa"></div>` : ""}
         ${asomo ? `<figcaption class="asomo"><span>${t(`Puerta.${asomo.puerta}`)}</span>${asomo.entrada
-          ? `<img src="${imagen(asomo.dest, estadoDe(e, asomo.dest), asomo.entrada)}" alt="">` : `<p>${esc(t(`Destino.${asomo.dest}`))}</p>`}</figcaption>` : ""}
+          ? `<img src="${imagen(asomo.dest, estadoDe(e, asomo.dest))}" alt="">` : `<p>${esc(t(`Destino.${asomo.dest}`))}</p>`}</figcaption>` : ""}
       </figure>`;
   }
 

@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-esclusas-de-nadie",
  "title": "MR- Esclusas de nadie",
- "version": "2.0.0",
+ "version": "2.0.1",
  "author": "Manuel Romera Chinchilla",
  "license": "MR-",
  "settings": {
@@ -425,24 +425,24 @@
     "method": "manual",
     "mode": "horizon",
     "eye": 0.5,
-    "k": 1.4,
+    "k": 1.15,
     "fine": 1,
     "anchors": [
      [
-      0.4,
+      0.42,
+      0.8
+     ],
+     [
+      0.58,
+      0.8
+     ],
+     [
+      0.36,
       0.88
      ],
      [
-      0.6,
+      0.64,
       0.88
-     ],
-     [
-      0.5,
-      0.96
-     ],
-     [
-      0.3,
-      0.96
      ]
     ]
    }
@@ -674,24 +674,24 @@
     "method": "manual",
     "mode": "horizon",
     "eye": 0.5,
-    "k": 1.4,
+    "k": 1.15,
     "fine": 1,
     "anchors": [
      [
-      0.4,
-      0.88
+      0.42,
+      0.8
      ],
      [
-      0.6,
-      0.88
-     ],
-     [
-      0.5,
-      0.96
+      0.58,
+      0.8
      ],
      [
       0.3,
-      0.96
+      0.9
+     ],
+     [
+      0.7,
+      0.9
      ]
     ]
    }

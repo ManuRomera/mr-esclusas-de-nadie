@@ -1,5 +1,10 @@
 # Cambios · Changelog
 
+## 2.0.1
+
+- **ES ·** Las salas del Tambor, nuevas: una ilustración por cubículo en lugar de los renders de Blender (16 salas, con su versión en letargo). El visor enseña la misma imagen entres por donde entres. Las escenas «El Tambor» llevan las nuevas de fondo.
+- **EN ·** New Drum rooms: one illustration per cell instead of the Blender renders (16 rooms, each with its lethargy version). The viewer shows the same picture whichever hatch you came in through. The «Drum» scenes use the new ones as backgrounds.
+
 ## 2.0.0
 
 **ES ·** Aventura nueva, que sustituye a la 1.0.0. Dos sesiones para Mothership 1.ª edición. Despertáis atados a los asientos del bote salvavidas 2 del Santa Bárbara, dentro del Tambor, un cilindro de salas que gira cada pocos minutos. Hace seis años salisteis vivos de aquel bote y treinta y una personas no; el lunes declaráis.

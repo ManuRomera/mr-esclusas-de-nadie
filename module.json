@@ -1,7 +1,7 @@
 {
   "id": "mr-esclusas-de-nadie",
   "title": "MR- Esclusas de nadie",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "<p><strong>ES ·</strong> Aventura de dos sesiones para Mothership 1.ª edición. Despertáis atados a los asientos del bote salvavidas 2 del Santa Bárbara, dentro del Tambor, un cilindro de salas que gira cada pocos minutos. Hace seis años salisteis vivos de aquel bote; el lunes declaráis. Cuatro pregenerados y cinco de recambio, el Tambor en 3D con panel del Guardián y visor para cada jugador, diarios, nueve escenas, ocho ayudas, voces, banda sonora, libro PDF y MR- Dirección.</p><p><strong>EN ·</strong> Two-session adventure for Mothership 1st edition. You wake up strapped into the seats of the Santa Bárbara's lifeboat 2, inside the Drum, a cylinder of rooms that turns every few minutes. Six years ago you got out of that boat alive; on Monday you testify. Four pregens and five spares, the 3D Drum with a Warden's panel and a viewer for each player, journals, nine scenes, eight handouts, voices, a soundtrack, a PDF book and MR- Dirección.</p>",
   "authors": [
     {
@@ -75,7 +75,7 @@
   ],
   "url": "https://github.com/ManuRomera/mr-esclusas-de-nadie",
   "manifest": "https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/latest/download/module.json",
-  "download": "https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/download/v2.0.0/mr-esclusas-de-nadie.zip",
+  "download": "https://github.com/ManuRomera/mr-esclusas-de-nadie/releases/download/v2.0.1/mr-esclusas-de-nadie.zip",
   "readme": "https://github.com/ManuRomera/mr-esclusas-de-nadie#readme",
   "changelog": "https://github.com/ManuRomera/mr-esclusas-de-nadie/blob/main/CHANGELOG.md",
   "license": "https://github.com/ManuRomera/mr-esclusas-de-nadie/blob/main/NOTICE.md",

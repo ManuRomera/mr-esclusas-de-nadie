@@ -283,7 +283,7 @@ def listas(lang):
 
 # ---------------------------------------------------------------- escenas
 # Las del Tambor llevan de fondo el render de una sala (assets/tambor): imagen de escena -> render de origen.
-TAMBOR = {"20-tambor-1": "asientos-luz-espalda", "21-tambor-2": "expediente-luz-espalda"}
+TAMBOR = {"20-tambor-1": "asientos-luz", "21-tambor-2": "expediente-luz"}
 # (slug, imagen, nombre es, nombre en, música, ambiente/efectos/voces, figuras, ayudas, página de lectura)
 ESC = [
     ("e00", "00-portada", "Esclusas de nadie", "Nobody's Airlocks", "portada", ["amb-ventilacion"], [], [], "guia"),
