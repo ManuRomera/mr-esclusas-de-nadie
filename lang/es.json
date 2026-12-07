@@ -10,8 +10,116 @@
       "SinPack": "No se encuentra el compendio de la aventura."
     },
     "Ajustes": {
-      "piel": { "Name": "Piel «Esclusas de nadie» en fichas y tiradas", "Hint": "Da a las fichas, tarjetas de tirada y diálogos de Mothership el aspecto del módulo (acero, luz de sodio y el piloto rojo de la cámara). Sigue el tema claro u oscuro de Foundry." }
+      "piel": {
+        "Name": "Piel «Esclusas de nadie» en fichas y tiradas",
+        "Hint": "Da a las fichas, tarjetas de tirada y diálogos de Mothership el aspecto del módulo (acero, luz de sodio y el piloto rojo de la cámara). Sigue el tema claro u oscuro de Foundry."
+      }
     },
-    "DescripcionMundo": "Despiertas en una celda de seis escotillas, con un número cosido en la manga. Los módulos de la Tolva cambian de sitio y cada uno trae una elección que cuesta. ¿Quién tiene derecho a saber quién eres? Una aventura de Mothership para una sesión."
+    "DescripcionMundo": "Despiertas en una celda de seis escotillas, con un número cosido en la manga. Los módulos de la Tolva cambian de sitio y cada uno trae una elección que cuesta. ¿Quién tiene derecho a saber quién eres? Una aventura de Mothership para una sesión.",
+    "Tambor": {
+      "Titulo": "El Tambor",
+      "Ajuste": {
+        "Name": "Minutos por pulso del Tambor",
+        "Hint": "Cada cuántos minutos reales late el Tambor mientras la partida no está en pausa. La aventura está pensada para 3."
+      },
+      "Pulso": "Pulso {n}",
+      "Proximo": "Próximo: {golpes}",
+      "Arrancar": "Arrancar",
+      "Parar": "Parar",
+      "Latir": "Latir ya",
+      "LatirTip": "Da el siguiente pulso ahora y reinicia la cuenta.",
+      "ReiniciarTip": "Vuelve al pulso 0 con todos en la sala de los asientos.",
+      "ReiniciarAviso": "¿Volver al pulso 0? Todos los que sigue el panel vuelven a la sala de los asientos y se olvida dónde han estado.",
+      "Aviso": "Clac-clac: el trinquete. En 15 segundos las escotillas se traban; quien esté en un hueco cuando llegue el pulso, salvación de Cuerpo.",
+      "Caliente": "Pared caliente y siseo ahora en la sala quieta de: {lista} (gira en el próximo pulso; allí saldrá su caja).",
+      "Nadie": "El panel no sigue a nadie. Añade a los personajes abajo.",
+      "Anadir": "Seguir",
+      "Mapa": "Mapa del Tambor (solo para ti)",
+      "Leyenda": "La flecha es hacia dónde mira la rejilla de cada sala; el norte, arriba. En el centro, las salas quietas.",
+      "Caja": "Caja de víveres (alcanza para {n})",
+      "HayCaja": "Hay una caja de víveres.",
+      "SinComer": "{n} sin comer",
+      "HambreTip": "Pulsos desde que comió. A partir de 10, Estrés +1 en cada pulso.",
+      "ComioTip": "Ha comido ahora.",
+      "ColocarTip": "Ponerle en otra sala (recambios, correcciones).",
+      "QuitarTip": "Dejar de seguirle (muerto o fuera del Tambor).",
+      "AsomarseTip": "Asomarse sin cruzar.",
+      "CruzarTip": "Cruzar: los marcados, o todo el grupo si no hay ninguno marcado.",
+      "DaA": "Da a {sala}; se entra por su {entrada}.",
+      "Pintado": "En la escotilla, pintado con plantilla: {nombre}.",
+      "Estuvieron": "Ya estuvieron aquí: {lista}.",
+      "Nueva": "Nadie del grupo ha estado aquí.",
+      "Alli": "Allí están: {lista}.",
+      "Cruzan": "{quien} → {sala} (entran por su {entrada}).",
+      "Golpe": "un golpe {tono} {donde}",
+      "Quieta": "Oyen {golpes}. Su sala no se mueve.",
+      "Movida": "Oyen {golpes}. La sala se desliza hacia su {hacia}",
+      "Gira": {
+        "derecha": " y, con otro clac, gira sobre sí misma hacia la derecha",
+        "izquierda": " y, con otro clac, gira sobre sí misma hacia la izquierda"
+      },
+      "Hacia": {
+        "frente": "rejilla",
+        "derecha": "derecha",
+        "espalda": "espalda",
+        "izquierda": "izquierda"
+      },
+      "Tono": {
+        "grave": "grave",
+        "medio": "medio",
+        "agudo": "agudo"
+      },
+      "Donde": {
+        "debajo": "debajo",
+        "encima": "encima",
+        "alrededor": "a su alrededor"
+      },
+      "Planta": {
+        "0": "Abajo",
+        "1": "Medio",
+        "2": "Arriba"
+      },
+      "Puerta": {
+        "frente": "Rejilla",
+        "derecha": "Derecha",
+        "espalda": "Espalda",
+        "izquierda": "Izquierda",
+        "arriba": "Techo",
+        "abajo": "Suelo"
+      },
+      "Destino": {
+        "FOSO": "un hueco oscuro con maquinaria: el Foso.",
+        "CARCASA": "metal macizo; no se abre.",
+        "SUMIDERO": "un pozo de desagüe hediondo.",
+        "SELLADA": "soldada por este lado.",
+        "CONTROL": "la escotilla de la sala de control: dos ranuras, tarjeta o código."
+      },
+      "Parte": {
+        "Pulso": "Pulso {n} · {golpes}",
+        "Viveres": "Víveres nuevos (los de esas plantas caducan): {lista}.",
+        "Caliente": "Ahora sisea la pared de la sala quieta de: {lista}.",
+        "Hambre": "Diez pulsos o más sin comer, Estrés +1: {lista}.",
+        "Hueco": "Quien estuviera en el hueco de una escotilla: salvación de Cuerpo o una Herida."
+      },
+      "Sala": {
+        "vacia": "Sala vacía ({sid})",
+        "0E": "Los asientos (0E)",
+        "01": "Arnau (01)",
+        "03": "LAGO · Iria (03)",
+        "05": "FUENTES · Darío (05)",
+        "07": "Trampa: techo (07)",
+        "1E": "El expediente (1E)",
+        "12": "El técnico (12)",
+        "14": "El respirador · Celia (14)",
+        "16": "La cocina de Gaspar (16)",
+        "10": "Trampa: agua (10)",
+        "2E": "La antesala (2E)",
+        "21": "SAINZ · Bruno (21)",
+        "22": "Escotilla C · Ocho (22)",
+        "25": "Trampa: gas (25)",
+        "27": "Trampa: suelo eléctrico (27)"
+      },
+      "EnPausa": "en pausa"
+    }
   }
 }

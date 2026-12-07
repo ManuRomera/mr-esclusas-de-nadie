@@ -10,8 +10,116 @@
       "SinPack": "The adventure compendium cannot be found."
     },
     "Ajustes": {
-      "piel": { "Name": "«Nobody's Airlocks» skin for sheets and rolls", "Hint": "Gives Mothership sheets, roll cards and dialogs the module's look (steel, sodium light and the camera's red light). Follows Foundry's light or dark theme." }
+      "piel": {
+        "Name": "«Nobody's Airlocks» skin for sheets and rolls",
+        "Hint": "Gives Mothership sheets, roll cards and dialogs the module's look (steel, sodium light and the camera's red light). Follows Foundry's light or dark theme."
+      }
     },
-    "DescripcionMundo": "You wake up in a cell with six hatches and a number sewn on your sleeve. The Hopper's modules move, and each one brings a choice that costs. Who has the right to know who you are? A one-session Mothership adventure."
+    "DescripcionMundo": "You wake up in a cell with six hatches and a number sewn on your sleeve. The Hopper's modules move, and each one brings a choice that costs. Who has the right to know who you are? A one-session Mothership adventure.",
+    "Tambor": {
+      "Titulo": "The Drum",
+      "Ajuste": {
+        "Name": "Minutes per Drum pulse",
+        "Hint": "How many real minutes between Drum pulses while the game is not paused. The adventure is built for 3."
+      },
+      "Pulso": "Pulse {n}",
+      "Proximo": "Next: {golpes}",
+      "Arrancar": "Start",
+      "Parar": "Stop",
+      "Latir": "Pulse now",
+      "LatirTip": "Fire the next pulse now and restart the count.",
+      "ReiniciarTip": "Back to pulse 0 with everyone in the seat room.",
+      "ReiniciarAviso": "Go back to pulse 0? Everyone the panel follows returns to the seat room and where they have been is forgotten.",
+      "Aviso": "Clack-clack: the ratchet. In 15 seconds the hatches lock; anyone in a hatchway when the pulse comes makes a Body save.",
+      "Caliente": "Warm wall and hissing now in the still room of: {lista} (it turns next pulse; its box will appear there).",
+      "Nadie": "The panel is following nobody. Add the characters below.",
+      "Anadir": "Follow",
+      "Mapa": "Map of the Drum (for you only)",
+      "Leyenda": "The arrow shows where each room's grille faces; north is up. In the centre, the still rooms.",
+      "Caja": "Ration box (feeds {n})",
+      "HayCaja": "There is a ration box.",
+      "SinComer": "{n} unfed",
+      "HambreTip": "Pulses since eating. From 10 on, +1 Stress every pulse.",
+      "ComioTip": "Has just eaten.",
+      "ColocarTip": "Put them in another room (spares, corrections).",
+      "QuitarTip": "Stop following them (dead or out of the Drum).",
+      "AsomarseTip": "Look through without crossing.",
+      "CruzarTip": "Cross: the ticked ones, or the whole group if none is ticked.",
+      "DaA": "Leads to {sala}; you enter through its {entrada}.",
+      "Pintado": "Stencilled on the hatch: {nombre}.",
+      "Estuvieron": "Already been here: {lista}.",
+      "Nueva": "Nobody in the group has been here.",
+      "Alli": "In there: {lista}.",
+      "Cruzan": "{quien} → {sala} (entering through its {entrada}).",
+      "Golpe": "a {tono} thud {donde}",
+      "Quieta": "They hear {golpes}. Their room does not move.",
+      "Movida": "They hear {golpes}. The room slides towards their {hacia}",
+      "Gira": {
+        "derecha": " and, with another clack, turns on itself to the right",
+        "izquierda": " and, with another clack, turns on itself to the left"
+      },
+      "Hacia": {
+        "frente": "grille",
+        "derecha": "right",
+        "espalda": "back",
+        "izquierda": "left"
+      },
+      "Tono": {
+        "grave": "low",
+        "medio": "middle",
+        "agudo": "high"
+      },
+      "Donde": {
+        "debajo": "below",
+        "encima": "above",
+        "alrededor": "all around them"
+      },
+      "Planta": {
+        "0": "Bottom",
+        "1": "Middle",
+        "2": "Top"
+      },
+      "Puerta": {
+        "frente": "Grille",
+        "derecha": "Right",
+        "espalda": "Back",
+        "izquierda": "Left",
+        "arriba": "Ceiling",
+        "abajo": "Floor"
+      },
+      "Destino": {
+        "FOSO": "a dark gap full of machinery: the Pit.",
+        "CARCASA": "solid metal; it does not open.",
+        "SUMIDERO": "a reeking drain shaft.",
+        "SELLADA": "welded shut from this side.",
+        "CONTROL": "the control room hatch: two slots, card or code."
+      },
+      "Parte": {
+        "Pulso": "Pulse {n} · {golpes}",
+        "Viveres": "New rations (those levels' old boxes expire): {lista}.",
+        "Caliente": "The still-room wall now hisses on: {lista}.",
+        "Hambre": "Ten pulses or more unfed, +1 Stress: {lista}.",
+        "Hueco": "Anyone who was in a hatchway: Body save or take a Wound."
+      },
+      "Sala": {
+        "vacia": "Empty room ({sid})",
+        "0E": "The seats (0E)",
+        "01": "Arnau (01)",
+        "03": "LAGO · Iria (03)",
+        "05": "FUENTES · Darío (05)",
+        "07": "Trap: ceiling (07)",
+        "1E": "The file (1E)",
+        "12": "The technician (12)",
+        "14": "The respirator · Celia (14)",
+        "16": "Gaspar's kitchen (16)",
+        "10": "Trap: water (10)",
+        "2E": "The antechamber (2E)",
+        "21": "SAINZ · Bruno (21)",
+        "22": "Hatch C · Ocho (22)",
+        "25": "Trap: gas (25)",
+        "27": "Trap: live floor (27)"
+      },
+      "EnPausa": "paused"
+    }
   }
 }
