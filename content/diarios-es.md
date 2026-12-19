@@ -70,7 +70,7 @@ Entre los presos va **Marcos Rey**, el supervisor que silenció la alarma aquel 
 - **Darío** contuvo un pasillo a punta de arma; la orden le llegó por radio, y la voz era la de Marcos. **Celia** eligió quién subía al bote cuando ya no cabían.
 - Antes de morir, Elena guardó la caja negra de la consola en la partición de mantenimiento de **Ocho**, el androide de la plataforma. Celia y Gaspar, el cocinero, la vieron meterle algo, sin saber qué.
 - **Después,** la Compañía borró a Ocho (o eso cree) y ascendió a Marcos. Marcos salió en el bote 1, el último, cuando ya no corría nadie.
-- **Hace tres semanas** hubo una primera tanda en el Tambor, con supervivientes del bote 1. De once, sobrevivieron dos: Gaspar y Pilar.
+- **Hace tres semanas** hubo una primera tanda en el Tambor, con **once presos** supervivientes del bote 1 (y aparte, encerrado con ellos, el técnico de la Compañía Toño Ruiz). Sobrevivieron dos: Gaspar y Pilar.
 - **La noche del secuestro,** a las 21:40, a cada uno le llegó un mensaje firmado por Nadia: «Te espero en el memorial de los 31, a las diez. Necesito oírlo de ti». Nadia no lo escribió: salió de un terminal de la Compañía mientras ella estaba sedada. Fueron. Marcos estaba allí, y se sentó con ellos en los asientos con la correa sin cerrar.
 
 ## Las fuerzas {fuerzas}
@@ -85,7 +85,7 @@ Es una máquina. No persigue, no elige y no hace trampas: late cada tres minutos
 - **Qué hace si nadie la para:** habla por el interfono en cada giro del anillo de arriba que sigue a algo importante, ofrece a cada uno lo suyo a solas y, al final, deja en el Tambor a quien no firme.
 - **Qué puede:** hablar por cualquier interfono, ver por las cámaras rojas y disparar las trampas de las salas personales.
 - **Qué no puede:** entrar mientras la máquina gira (su propia gente moriría en el Foso), fingir la declaración (el lunes declaran en persona y tienen que haberlo grabado antes) ni matar a quien graba (lo necesita vivo y atado a la mentira). No les droga para que firmen: una declaración bajo sedantes no vale ante una investigación reabierta.
-- **Por qué metió a Ocho:** era el último testigo de la consola. Cree que el borrado se lo llevó todo, y por eso busca la caja en los humanos hasta que el barrido se para en él.
+- **Por qué metió a Ocho:** era el último testigo de la consola. Aunque cree que el borrado se lo llevó todo, lo metió para **destruirlo del todo en la prensa de la sala C antes del lunes** usando a Bruno; hasta que el barrido rojo se para en él, busca la caja en los humanos por si acaso.
 
 ### Marcos Rey
 
@@ -193,6 +193,8 @@ Con el oído (el tono, la altura y el trinquete), con el cuerpo (la sala que se 
 - **Escenas:** @Pag[respirador]{El respirador}, @Pag[panel]{El panel}, @Pag[expediente]{La sala quieta del medio}, @Pag[lobo]{Marcos al descubierto}, @Pag[elena]{La voz de Elena}, @Pag[antesala]{La antesala}, @Pag[control]{La sala de control}, @Pag[foso]{El Foso} y, si la buscan, @Pag[cocina]{La cocina de Gaspar}.
 - **Cómo corta:** con la decisión, el Foso y el después.
 
+**Si solo tenéis una sesión (3–4 h):** jugad *los asientos → primer pulso → Arnau → pasillo (Nadia/Gaspar) → panel (Ocho) → sala quieta del medio (expediente y Elena) → control/Foso*, dejando *la cocina de Gaspar* y *el técnico* como opcionales y recortando las salas vacías a una sola antes del primer hallazgo. Conservad siempre el compás y la grabación de Elena.
+
 ### Los dilemas que tienes en la mano
 
 Lánzalos cuando encajen; no hace falta usarlos todos.
@@ -222,8 +224,8 @@ Empieza con los cuatro atados. Marcos ya está de pie. **Arranca el reloj del Ta
 
 - **La placa** (@Ayuda[1]{La placa del bote 2}): «Bote salvavidas 2 · Plataforma Santa Bárbara · Capacidad 9 plazas». Son los asientos del bote de Iria. Nueve plazas, cinco ocupadas.
 - **La flecha del techo,** grabada a punta de destornillador, apunta a la rejilla. Las escotillas de suelo y techo están soldadas desde fuera: se ve el cordón de soldadura en el borde.
-- **Marcos no tiene marcas de correas** en las muñecas. Quien mire, lo ve. Celia, si mira a la gente como mira siempre, lo ve sin buscarlo.
-- **Lo que llevan encima:** la ropa con la que fueron al memorial. Ni móviles ni documentación; Darío, sin su arma. El sobre de Bruno sigue en el bolsillo de su chaqueta.
+- **Marcos parece algo más sereno que el resto.** Si alguien se fija de cerca en sus muñecas, las marcas de la correa son apenas un roce: dice que la hebilla estaba floja y que se soltó antes. (La prueba inequívoca —el auricular, la tarjeta o su voz— déjala para la Sesión 2.)
+- **Lo que llevan encima:** la ropa con la que fueron al memorial. Ni móviles ni documentación; Darío, sin su arma. El sobre de Bruno sigue en el bolsillo de su chaqueta: **Quirós se lo dejó a propósito** para que lo sintiera encima desde el primer minuto.
 
 :: Al soltarse
 :: Cuando cada jugador suelte la correa de su personaje, dale su primer recuerdo, a solas: @Pag[recuerdos-1]{La última noche}. Que lo lea en silencio.
@@ -236,7 +238,7 @@ Empieza con los cuatro atados. Marcos ya está de pie. **Arranca el reloj del Ta
 
 > Clac-clac. Un trinquete, en algún sitio detrás de las paredes. Luego un golpe grave, de compuerta que cae, alrededor, fuera de estas paredes. El suelo no se mueve. Las paredes no se mueven. Pero algo grande, al otro lado de cada una, acaba de pasar de largo.
 
-Marcos **no se sobresalta.** Quien le esté mirando, lo nota.
+Marcos se queda quieto un segundo más que los demás antes de reaccionar. Si alguien le vigila, quizá lo note.
 
 **Justo después habla la Voz por primera vez** (aviso de Dirección: Voz 1). No narres antes ni después. Ponla y calla.
 
@@ -265,7 +267,7 @@ Es **Arnau**, soldador del Santa Bárbara, del bote 1. Lleva unas tres semanas m
 
 **Lo que hay:**
 
-- **El cuaderno** (@Ayuda[3]{El cuaderno de Arnau}): cuatro páginas a lápiz, la letra cada vez peor. Da media regla del Tambor, dice que hubo once antes que ellos y que les sentaron en los asientos de otro bote, y anota dos apellidos pintados en su anillo: LAGO y FUENTES. No sabe de quiénes son.
+- **El cuaderno** (@Ayuda[3]{El cuaderno de Arnau}): cuatro páginas a lápiz, la letra cada vez peor. Da media regla del Tambor, dice que hubo once presos antes que ellos (aparte del técnico de la Compañía) y que les sentaron en los asientos de otro bote, y anota dos apellidos pintados en su anillo: LAGO y FUENTES. No sabe de quiénes son.
 - **Bajo la pintura gris** de una escotilla, un rótulo raspado: «Unidad de selección T-3 · Propiedad de…». El nombre del dueño está rascado a conciencia.
 - **Cuentas de pulsos** rayadas en una pared, en grupos de cuatro, con una letra que no es la de Arnau. Siguen en otras salas: son de Gaspar.
 - **Las escotillas exteriores** (las que dan fuera del cubo) se abren a un hueco con maquinaria en marcha: el Foso. Hay una pasarela, y al fondo, al norte de la flecha, una luz.
@@ -316,7 +318,7 @@ Al otro lado está @Actor[tomi]{Tomi Vidal}, diecinueve años, con la pierna rot
 - **Hay salida sin matar a nadie:** la bala sirve contra la válvula del gas (Combate, o tirada fácil a quemarropa). O se puede forzar una escotilla con mirilla: Fuerza [-].
 - La Voz no puede hacer más que mirar.
 
-**Nadia** busca las palabras y se corrige. Tiene el móvil al 9 % (@Ayuda[2]{El móvil de Nadia}): los mensajes salen enviados a cada uno a las 21:40, con su firma, pero el registro dice que el móvil estaba bloqueado desde las 19:00. «Yo no… ¿Os escribí? Tengo los mensajes. No me acuerdo de los mensajes.» Si alguien le pregunta por Elena: «Mi hermana no se volvió loca. Mi hermana sabía contar».
+**Nadia** busca las palabras y se corrige. Tiene el móvil al 9 % (@Ayuda[2]{El móvil de Nadia}): **Quirós se lo dejó con la pantalla abierta** en los mensajes para incriminarla delante de Darío, sin molestarse en borrar el registro interno. Los mensajes salen enviados a cada uno a las 21:40, con su firma, pero el registro dice que el móvil estaba bloqueado desde las 19:00. «Yo no… ¿Os escribí? Tengo los mensajes. No me acuerdo de los mensajes.» Si alguien le pregunta por Elena: «Mi hermana no se volvió loca. Mi hermana sabía contar».
 
 **Gaspar** les reconoce a todos. Dice que ya estuvo aquí «con los de antes», que eran once y quedaron él y Pilar, y que la sala del agua está en el anillo del medio. Cuenta los golpes: «Grave, grave, grave… y el medio, cada dos. Como el pan: dos vueltas y al horno».
 
@@ -359,7 +361,7 @@ Es la primera grieta en «esto es la venganza de alguien»: la Compañía encier
 
 Reabre con el último estado anotado. Si la escena quedó resuelta, no repitas su decisión; si quedó en suspenso, devuelve la palabra a quien iba a actuar. Usa la lectura siguiente solo si encaja con su posición. Si los pulsos no duran tres minutos, habla del ritmo sin dar una cifra.
 
-> Llevan horas sin ver una luz que no sea roja. La correa ha dejado en cada muñeca una raya que ya no se va. El Tambor late: clac-clac, el golpe, y luego nada durante tres minutos, que es lo que dura todo aquí. Alguien ha empezado a contar en voz baja sin darse cuenta.
+> Llevan horas sin ver una luz que no sea roja. La correa ha dejado en cada muñeca una raya que ya no se va. El Tambor late: clac-clac, el golpe, y luego nada hasta el siguiente giro, que es lo que dura todo aquí. Alguien ha empezado a contar en voz baja sin darse cuenta.
 
 **En el primer giro del anillo de arriba,** la Voz llama a Celia (Voz 3, grabada):
 
@@ -373,9 +375,9 @@ Reabre con el último estado anotado. Si la escena quedó resuelta, no repitas s
 > El suelo tiene un palmo de agua salada que sube, despacio, con un ruido de cisterna que no termina de llenarse. Dos personas atadas a la pared de la rejilla, una a cada lado. Entre las dos, colgado de un gancho, un solo respirador con su tubo.
 
 - **A un lado,** @Actor[ventura]{Ventura}, con el mono de guardia bajo la ropa de preso. Es de la Compañía. Le encerraron hace dos días por negarse a preparar esta tanda: en la anterior le pidieron que no cambiara los filtros, y obedeció.
-- **Al otro,** @Actor[pilar]{Pilar}, la otra superviviente de la tanda anterior. No habla. Respira mal.
+- **Al otro,** @Actor[pilar]{Pilar}, la otra superviviente de la tanda anterior. No habla; respira mal, pero **lleva en el puño un papel doblado** con la fecha en que dejaron de cambiar los filtros y una firma abreviada de supervisión («V.»). Es la prueba humana de la tanda anterior y ablanda a Ventura si la salvan.
 
-**Cómo funciona** (propio): el agua llega al techo **en el siguiente giro del anillo del medio.** El respirador es para uno. Sacar a los dos cuesta una tirada de Fuerza y otra de Intelecto (Primeros auxilios) antes del pulso.
+**Cómo funciona** (propio): **Quirós abre la válvula al oír entrar a Celia**; el agua llega al techo **en el siguiente giro del anillo del medio.** El respirador es para uno. Sacar a los dos cuesta una tirada de Fuerza y otra de Intelecto (Primeros auxilios) antes del pulso.
 
 :: El recuerdo
 :: Cuando Celia coja el respirador, dale @Pag[recuerdo-celia-2]{su segundo recuerdo}, a solas.
@@ -448,7 +450,7 @@ Al encontrar el expediente, **Marcos se pone nervioso** (@Pag[lobo]{Marcos al de
 :: El recuerdo de Darío
 :: Cuando la mesa sospeche de Marcos, o Darío le oiga dar una orden en calma, dale su tercer recuerdo (@Pag[recuerdos-3]{Lo que no recuerdas bien}).
 
-**Si le descubren,** Marcos negocia: ofrece la tarjeta a cambio de salir con ellos. No mata a la vista de nadie. Pueden atarle, matarle o usarle. Si muere aquí, la tarjeta y el auricular están en su cuerpo, y la tercera salida del final desaparece.
+**Si le descubren,** Marcos negocia: ofrece la tarjeta a cambio de salir con ellos. No mata a la vista de nadie. Pueden atarle, matarle o usarle. **Si le atan pronto (en la Sesión 1),** no confiesa ni fuerza la huida: sigue hablando con calma, apoya las dudas contra Nadia y espera a que el pulso o una escotilla trabada les separe. Si muere aquí, la tarjeta y el auricular están en su cuerpo, y la tercera salida del final desaparece.
 
 **Si nadie le descubre,** Quirós lo hace en la sala de control.
 
@@ -466,7 +468,7 @@ Cuando termine, cuenta hasta cinco en silencio. Luego, solo esto:
 
 > El terminal se queda encendido. Ocho dice: «Revisión completada». Nadie más dice nada.
 
-**Lo que ha oído la mesa:** Elena pidió a Iria que cerrara; se quedó a morir; dijo «diles que no fue culpa suya». Al fondo, la voz de Marcos hablando con «la señora Quirós»: la alarma, silenciada, para que saliera el envío. Darío la reconoce; si no está, Ventura.
+**Lo que ha oído la mesa:** Elena pidió a Iria que cerrara; se quedó a morir; dijo «diles que no fue culpa suya». Al fondo, la voz de Marcos hablando con «la señora Quirós»: la alarma, silenciada, para que saliera el envío. Darío la reconoce; si no está, Ventura. Si no está ninguno de los dos, el registro deja igualmente audible el cargo de **supervisor** hablando con Quirós, aunque nadie pueda ponerle cara aún.
 
 **Justo después, en directo** (Voz 6), por el nombre de pila:
 
@@ -575,7 +577,7 @@ Arrancar el remolcador: Pilotar o Mecánica. Tomi es piloto de remolcador.
 
 **El veredicto:** error de la tripulación, por segunda vez. La ingeniera jefe Elena Ibarra abandonó su puesto. Su hermana, Nadia Ibarra, consta como desaparecida, y luego como muerta «en su propia máquina»: un accidente en una instalación abandonada que visitó sin permiso. Las hijas de Bruno terminan el internado sin deuda.
 
-Si Ocho se quedó, nadie le busca.
+Si Ocho se quedó, nadie le busca. **Si hubo quien se negó a grabar** mientras otros aceptaron, la lanzadera se lleva a los firmantes en silencio; quien se quedó atrás oye cerrarse la escotilla de la sala de control mientras vuelve la luz roja.
 
 ## Después del Foso {despues-b}
 
@@ -694,7 +696,7 @@ La voz de la radio del pasillo no era «de arriba». La habías oído antes: en 
 
 ### Celia
 
-Elena, en la consola, no estaba fuera de sí. Estaba metiendo algo en el panel de mantenimiento del androide de la plataforma, Ocho, que la sujetaba. Ella le dijo un número. Tú lo oíste: el código de mantenimiento de la plataforma. Te lo sabes. Lo sabes de memoria.
+Elena, en la consola, no estaba fuera de sí. El humo y la culpa te lo habían tapado seis años hasta que el barrido rojo te lo devuelve: estaba metiendo algo en el panel de mantenimiento del androide de la plataforma, Ocho, que la sujetaba. Ella le dijo un número. Tú lo oíste: el código de mantenimiento de la plataforma. Te lo sabes. Lo sabes de memoria.
 
 ### Bruno
 

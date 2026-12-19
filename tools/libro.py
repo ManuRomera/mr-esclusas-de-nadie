@@ -203,5 +203,16 @@ if __name__ == "__main__":
     for lang in ("es", "en"):
         titulos = [c["titulo"] for c in capitulos(lang)] + [ancla(lang, k) for k in ("perfiles", "ayudas")]
         pdf = imprime(documento(lang), NOMBRE[lang])
-        pdf = imprime(documento(lang, paginas(pdf, titulos)), NOMBRE[lang])
-        print(pdf.name, fitz.open(pdf).page_count, "páginas", f"{pdf.stat().st_size / 1e6:.1f} MB")
+        pag = paginas(pdf, titulos)
+        pdf = imprime(documento(lang, pag), NOMBRE[lang])
+        d = fitz.open(pdf)
+        toc = [[1, t, pag[t]] for t in titulos if t in pag]
+        if toc:
+            d.set_toc(toc)
+            tmp = pdf.with_suffix(".toc.pdf")
+            d.save(tmp, garbage=3, deflate=True)
+            d.close()
+            tmp.replace(pdf)
+        else:
+            d.close()
+        print(pdf.name, fitz.open(pdf).page_count, "páginas", f"{len(toc)} marcadores", f"{pdf.stat().st_size / 1e6:.1f} MB")

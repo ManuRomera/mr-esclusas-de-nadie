@@ -70,7 +70,7 @@ Among the prisoners is **Marcos Rey**, the supervisor who silenced the alarm tha
 - **Darío** held a corridor at gunpoint; the order came over the radio, and the voice was Marcos's. **Celia** chose who got on the boat when there was no more room.
 - Before she died, Elena saved the console's black box into the maintenance partition of **Ocho**, the platform's android. Celia and Gaspar, the cook, saw her put something into him without knowing what.
 - **Afterwards,** the Company wiped Ocho (or believes it did) and promoted Marcos. Marcos left on lifeboat 1, the last one, when nobody was running anymore.
-- **Three weeks ago** there was a first batch in the Drum, with survivors from lifeboat 1. Of eleven, two survived: Gaspar and Pilar.
+- **Three weeks ago** there was a first batch in the Drum, with **eleven prisoners** from lifeboat 1 (and, locked in separately with them, the Company technician Toño Ruiz). Two survived: Gaspar and Pilar.
 - **On the night of the kidnapping,** at 21:40, each of them got a message signed by Nadia: "I'll be waiting at the memorial to the 31, at ten. I need to hear it from you". Nadia didn't write it: it came from a Company terminal while she was sedated. They went. Marcos was there, and sat with them in the seats with his strap left open.
 
 ## The forces {fuerzas}
@@ -85,7 +85,7 @@ It's a machine. It doesn't chase, choose or cheat: it beats every three minutes 
 - **What she does if nobody stops her:** speaks over the intercom on each turn of the top ring that follows something important, offers each of them what they want in private, and at the end leaves in the Drum whoever doesn't sign.
 - **What she can do:** speak through any intercom, watch through the red cameras and set off the traps in the personal rooms.
 - **What she can't do:** come in while the machine turns (her own people would die in the Pit), fake the statement (on Monday they testify in person and must have recorded it beforehand), or kill whoever records (she needs them alive and bound to the lie). She doesn't drug them into signing: a statement under sedation is worthless before a reopened inquiry.
-- **Why she put Ocho in:** he was the last witness at the console. She believes the wipe took everything, so she looks for the box in the humans until the sweep stops on him.
+- **Why she put Ocho in:** he was the last witness at the console. Even though she believes the wipe took everything, she put him in to **destroy him for good in room C's press before Monday** using Bruno; until the red sweep stops on him, she looks for the box in the humans just in case.
 
 ### Marcos Rey
 
@@ -193,6 +193,8 @@ By ear (pitch, height and the ratchet), by body (the room that slides or rounds 
 - **Scenes:** @Pag[respirador]{The respirator}, @Pag[panel]{The panel}, @Pag[expediente]{The middle still room}, @Pag[lobo]{Marcos unmasked}, @Pag[elena]{Elena's voice}, @Pag[antesala]{The antechamber}, @Pag[control]{The control room}, @Pag[foso]{The Pit} and, if they look for it, @Pag[cocina]{Gaspar's kitchen}.
 - **How it ends:** with the decision, the Pit and the aftermath.
 
+**If you only have one session (3–4 h):** run *the seats → first pulse → Arnau → corridor (Nadia/Gaspar) → panel (Ocho) → middle still room (file and Elena) → control/Pit*, keeping *Gaspar's kitchen* and *the technician* optional and trimming empty rooms to one before the first find. Always keep the rhythm and Elena's recording.
+
 ### The dilemmas in your hand
 
 Use them when they fit; you don't need them all.
@@ -222,8 +224,8 @@ It starts with the four of them strapped in. Marcos is already standing. **Start
 
 - **The plate** (@Ayuda[1]{The lifeboat 2 plate}): "Lifeboat 2 · Santa Bárbara Platform · Capacity 9 seats". These are the seats from Iria's boat. Nine seats, five taken.
 - **The arrow in the ceiling,** scratched with a screwdriver tip, points at the grille. The floor and ceiling hatches are welded shut from outside: the weld bead shows along the edge.
-- **Marcos has no strap marks** on his wrists. Anyone who looks sees it. Celia, if she looks at people the way she always does, sees it without trying.
-- **What they have on them:** the clothes they wore to the memorial. No phones or papers; Darío without his gun. Bruno's envelope is still in his jacket pocket.
+- **Marcos looks slightly calmer than the others.** If someone checks his wrists up close, the strap marks are barely a graze: he says the buckle was loose and he got free early. (Save the hard proof — earpiece, card or voice — for Session 2.)
+- **What they have on them:** the clothes they wore to the memorial. No phones or papers; Darío without his gun. Bruno's envelope is still in his jacket pocket: **Quirós left it there on purpose** so he would feel it on him from minute one.
 
 :: When they get loose
 :: When each player undoes their character's strap, give them their first memory, in private: @Pag[recuerdos-1]{The last night}. Let them read it in silence.
@@ -236,7 +238,7 @@ It starts with the four of them strapped in. Marcos is already standing. **Start
 
 > Clack-clack. A ratchet, somewhere behind the walls. Then a low blow, like a dropping bulkhead, around you, outside these walls. The floor doesn't move. The walls don't move. But something big, on the other side of each of them, has just gone past.
 
-Marcos **doesn't flinch.** Whoever is watching him notices.
+Marcos holds still a beat longer than the others before reacting. Anyone watching him might catch it.
 
 **Right after, the Voice speaks for the first time** (Dirección cue: Voice 1). Don't narrate before or after. Play it and stay quiet.
 
@@ -265,7 +267,7 @@ It's **Arnau**, a Santa Bárbara welder, from lifeboat 1. He's been dead about t
 
 **What's here:**
 
-- **The notebook** (@Ayuda[3]{Arnau's notebook}): four pages in pencil, the handwriting getting worse. It gives half the Drum's rule, says there were eleven before them and that they were sat in another boat's seats, and notes two surnames painted in his ring: LAGO and FUENTES. He doesn't know whose they are.
+- **The notebook** (@Ayuda[3]{Arnau's notebook}): four pages in pencil, the handwriting getting worse. It gives half the Drum's rule, says there were eleven prisoners before them (plus the Company technician) and that they were sat in another boat's seats, and notes two surnames painted in his ring: LAGO and FUENTES. He doesn't know whose they are.
 - **Under the grey paint** of one hatch, a scraped sign: "Sorting unit T-3 · Property of…". The owner's name has been scraped off with care.
 - **Pulse tallies** scratched on a wall, in groups of four, in a hand that isn't Arnau's. They continue in other rooms: they're Gaspar's.
 - **The outer hatches** (the ones facing out of the cube) open onto a gap full of working machinery: the Pit. There's a walkway, and at the far end, north of the arrow, a light.
@@ -316,7 +318,7 @@ On the other side is @Actor[tomi]{Tomi Vidal}, nineteen, with a broken leg. He w
 - **There's a way out without killing anyone:** the bullet works on the gas valve (Combat, or an easy roll at point-blank). Or a spyhole hatch can be forced: Strength [-].
 - The Voice can do nothing but watch.
 
-**Nadia** searches for words and corrects herself. Her phone is at 9% (@Ayuda[2]{Nadia's phone}): the messages show as sent to each of them at 21:40, with her name, but the log says the phone had been locked since 19:00. "I didn't… Did I write to you? I've got the messages. I don't remember the messages." If someone asks about Elena: "My sister didn't go mad. My sister could count".
+**Nadia** searches for words and corrects herself. Her phone is at 9% (@Ayuda[2]{Nadia's phone}): **Quirós left it open** on the messages screen to frame her in front of Darío, without bothering to wipe the internal log. The messages show as sent to each of them at 21:40, with her name, but the log says the phone had been locked since 19:00. "I didn't… Did I write to you? I've got the messages. I don't remember the messages." If someone asks about Elena: "My sister didn't go mad. My sister could count".
 
 **Gaspar** recognises all of them. He says he's been here before "with the ones before", that there were eleven and only he and Pilar were left, and that the water room is in the middle ring. He counts the blows: "Low, low, low… and the middle, every two. Like bread: two turns and into the oven".
 
@@ -359,7 +361,7 @@ It's the first crack in "this is somebody's revenge": the Company locks up its o
 
 Reopen on the last recorded state. If they made the choice, do not repeat it; if it is still open, return the turn to whoever was about to act. Use the read-aloud below only if it fits their position. If the pulses are not three minutes long, describe the rhythm without giving a figure.
 
-> Hours without a light that isn't red. The strap has left on each wrist a line that won't go away. The Drum beats: clack-clack, the blow, and then nothing for three minutes, which is how long everything lasts in here. Someone has started counting under their breath without noticing.
+> Hours without a light that isn't red. The strap has left on each wrist a line that won't go away. The Drum beats: clack-clack, the blow, and then nothing until the next turn, which is how long everything lasts in here. Someone has started counting under their breath without noticing.
 
 **On the first turn of the top ring,** the Voice calls Celia (Voice 3, recorded):
 
@@ -373,9 +375,9 @@ Reopen on the last recorded state. If they made the choice, do not repeat it; if
 > The floor has a hand's depth of salt water, rising slowly with the sound of a cistern that never quite fills. Two people tied to the grille wall, one on each side. Between them, hanging from a hook, a single respirator with its hose.
 
 - **On one side,** @Actor[ventura]{Ventura}, with a guard's uniform under his prisoner's clothes. He's Company. They locked him up two days ago for refusing to prepare this batch: in the last one they asked him not to change the filters, and he obeyed.
-- **On the other,** @Actor[pilar]{Pilar}, the other survivor of the earlier batch. She doesn't speak. Her breathing is bad.
+- **On the other,** @Actor[pilar]{Pilar}, the other survivor of the earlier batch. She doesn't speak and her breathing is bad, **but her fist holds a folded slip** with the date they stopped changing the filters and a supervisor's initial ("V."). It is human proof of the earlier batch and softens Ventura if they save her.
 
-**How it works** (the module's own): the water reaches the ceiling **on the next turn of the middle ring.** The respirator is for one. Getting both out takes a Strength roll and an Intellect roll (First Aid) before the pulse.
+**How it works** (the module's own): **Quirós opens the valve as soon as she hears Celia enter**; the water reaches the ceiling **on the next turn of the middle ring.** The respirator is for one. Getting both out takes a Strength roll and an Intellect roll (First Aid) before the pulse.
 
 :: The memory
 :: When Celia takes the respirator, give her @Pag[recuerdo-celia-2]{her second memory}, in private.
@@ -448,7 +450,7 @@ When they find the file, **Marcos gets nervous** (@Pag[lobo]{Marcos unmasked}). 
 :: Darío's memory
 :: When the table grows suspicious of Marcos, or Darío hears him give a calm order, give Darío his third memory (@Pag[recuerdos-3]{What you don't remember well}).
 
-**If he's found out,** Marcos bargains: he offers the card in exchange for leaving with them. He never kills in front of anyone. They can tie him up, kill him or use him. If he dies here, the card and the earpiece are on his body, and the third way out of the ending disappears.
+**If he's found out,** Marcos bargains: he offers the card in exchange for leaving with them. He never kills in front of anyone. They can tie him up, kill him or use him. **If they tie him up early (in Session 1),** he neither confesses nor forces an escape: he keeps talking calmly, feeds doubts about Nadia and waits for a pulse or jammed hatch to separate them. If he dies here, the card and the earpiece are on his body, and the third way out of the ending disappears.
 
 **If nobody finds him out,** Quirós does it in the control room.
 
@@ -466,7 +468,7 @@ When it ends, count to five in silence. Then, only this:
 
 > The terminal stays on. Ocho says: "Inspection complete". Nobody else says anything.
 
-**What the table has heard:** Elena asked Iria to close; she stayed to die; she said "tell them it wasn't their fault". In the background, Marcos's voice talking to "Ms Quirós": the alarm, silenced, so the shipment could go. Darío recognises it; if he isn't there, Ventura does.
+**What the table has heard:** Elena asked Iria to close; she stayed to die; she said "tell them it wasn't their fault". In the background, Marcos's voice talking to "Ms Quirós": the alarm, silenced, so the shipment could go. Darío recognises it; if he isn't there, Ventura does. If neither is present, the log still leaves the **supervisor** speaking to Quirós, even if nobody can put a face to it yet.
 
 **Right after, live** (Voice 6), by first name:
 
@@ -575,7 +577,7 @@ Starting the tug: Piloting or Mechanical Repair. Tomi is a tug pilot.
 
 **The verdict:** crew error, for the second time. Chief engineer Elena Ibarra abandoned her post. Her sister, Nadia Ibarra, is listed as missing, and later as dead "in her own machine": an accident in an abandoned facility she visited without permission. Bruno's daughters finish boarding school free of debt.
 
-If Ocho stayed, nobody looks for him.
+If Ocho stayed, nobody looks for him. **If anyone refused to record** while others signed, the shuttle carries the signatories away in silence; whoever stayed behind hears the control-room hatch lock as the red light returns.
 
 ## After the Pit {despues-b}
 
@@ -694,7 +696,7 @@ The voice on the corridor radio wasn't "from above". You'd heard it before: in s
 
 ### Celia
 
-Elena, at the console, wasn't out of her mind. She was putting something into the maintenance panel of the platform's android, Ocho, who was holding her up. She told him a number. You heard it: the platform's maintenance code. You know it. You know it by heart.
+Elena, at the console, wasn't out of her mind. Smoke and guilt buried it for six years until the red sweep brings it back: she was putting something into the maintenance panel of the platform's android, Ocho, who was holding her up. She told him a number. You heard it: the platform's maintenance code. You know it. You know it by heart.
 
 ### Bruno
 

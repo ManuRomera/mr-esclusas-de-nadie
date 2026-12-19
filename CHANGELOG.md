@@ -1,5 +1,10 @@
 # Cambios · Changelog
 
+## 2.0.4
+
+- **ES ·** **Revisión narrativa y de causalidad:** aclarado por qué Bruno conserva el sobre y Nadia su móvil al 9 % tras la requisa; por qué Quirós metió a Ocho (destruirlo en la sala C) y por qué el humo y la culpa taparon el código de Celia; dosificadas las señales de Marcos en la apertura y qué hace si lo atan en la Sesión 1; papel real de Pilar (papel doblado con la fecha y «V.») y causa de la inundación en el respirador; alternativa en la grabación de Elena si no están Darío ni Ventura; escena partida en `A · Grabar` si alguien se niega; cuenta exacta de «once presos» aparte de Toño Ruiz; guía de recorte para una sesión (3–4 h); apertura de Sesión 2 sin cifra fija de minutos; marcadores (TOC) en ambos PDF y `content/direccion-*.json` sincronizados a `2.0.4`.
+- **EN ·** **Narrative and causality revision:** clarifies why Bruno keeps his envelope and Nadia keeps her phone at 9% after the confiscation; why Quirós put Ocho in (to destroy him in room C) and why smoke and guilt buried Celia's code; paces Marcos's tells in the opening and how he plays if tied up in Session 1; gives Pilar real weight (folded slip with the date and "V.") and causes the respirator flooding; handles Elena's recording when neither Darío nor Ventura is present; adds the split scene in `A · Record` when someone refuses; clarifies "eleven prisoners" apart from Toño Ruiz; adds a one-session (3–4 h) cut guide; removes the fixed three-minute figure from Session 2's opening read-aloud; adds PDF bookmarks (TOC) to both books and syncs `content/direccion-*.json` to `2.0.4`.
+
 ## 2.0.3
 
 - **ES ·** **Primer plano sin cortes:** al mover una ficha o cambiar de ánimo, la elevación de los pies se ajusta cuando acaba la animación, en vez de cortarla. El fundido de *MR- Dirección* (0.18.3) entre ánimos y el desplazamiento de las fichas se ven ahora enteros. Probado en v13 y v14.
