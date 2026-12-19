@@ -1,5 +1,10 @@
 # Cambios · Changelog
 
+## 2.0.2
+
+- **ES ·** Cierre y reanudación que conservan las decisiones de la primera sesión, un desenlace que respeta la supervivencia de los PNJ y las pruebas obtenidas, y un cruce del Foso que se ajusta a la duración del pulso. Diarios y libros ES/EN sincronizados; sin cambios en el panel o el visor.
+- **EN ·** Closing and resuming session one now respect the group's choices; the finale uses the NPCs and evidence that actually made it there; the Pit crossing scales with pulse length. ES/EN journals and books are in sync; the panel and viewer are unchanged.
+
 ## 2.0.1
 
 - **ES ·** Las salas del Tambor, nuevas: una ilustración por cubículo en lugar de los renders de Blender (16 salas, con su versión en letargo). El visor enseña la misma imagen entres por donde entres. Las escenas «El Tambor» llevan las nuevas de fondo.

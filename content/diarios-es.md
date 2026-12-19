@@ -184,7 +184,7 @@ Con el oído (el tono, la altura y el trinquete), con el cuerpo (la sala que se 
 - **La pregunta:** ¿quién nos ha hecho esto?
 - **Su protagonista:** Iria. Su decisión: sujetar la escotilla con Tomi al otro lado, y pagarlo en Heridas, o soltar antes del pulso, que es repetir lo que hizo.
 - **Escenas:** @Pag[asientos]{Los asientos}, @Pag[primer-pulso]{El primer pulso}, @Pag[arnau]{Los de antes}, @Pag[escotilla]{La escotilla}, @Pag[pasillo]{El pasillo}, @Pag[viveres]{La primera caja} y, si la buscan, @Pag[tecnico]{El técnico}.
-- **Cómo corta:** con Nadia en el suelo, acusada por la Voz, y el grupo decidiendo si la carga o la deja.
+- **Cómo corta:** con la elección sobre Nadia si sigue abierta; si ya actuaron, en la consecuencia de su decisión. Si no llegaron al pasillo, corta en el siguiente cruce.
 
 ### Sesión 2 · El freno
 
@@ -329,7 +329,7 @@ Al otro lado está @Actor[tomi]{Tomi Vidal}, diecinueve años, con la pierna rot
 
 ### Cómo corta la sesión
 
-Con Nadia en el suelo y el grupo decidiendo si la carga o la deja. No hace falta que lo decidan: corta en la pregunta.
+Si Nadia está ahí y la decisión sigue abierta, corta antes de que decidan si cargarla o dejarla. Si ya actuaron, no deshagas su elección: corta con su consecuencia visible. Si nunca llegaron al pasillo, termina en el siguiente cruce que estén a punto de intentar, no teletransportes a Nadia. Antes de cerrar, apunta pulso, salas, heridos, quién lleva a quién, y una frase sobre lo que el grupo piensa hacer. Pausa el panel; al volver, repón el estado y dales ocasión de declarar antes del siguiente pulso.
 
 ## La primera caja {viveres}
 
@@ -356,6 +356,8 @@ Es la primera grieta en «esto es la venganza de alguien»: la Compañía encier
 # 03 · Sesión 2 · El freno {sesion-2}
 
 ## Cómo empieza {arranque-2}
+
+Reabre con el último estado anotado. Si la escena quedó resuelta, no repitas su decisión; si quedó en suspenso, devuelve la palabra a quien iba a actuar. Usa la lectura siguiente solo si encaja con su posición. Si los pulsos no duran tres minutos, habla del ritmo sin dar una cifra.
 
 > Llevan horas sin ver una luz que no sea roja. La correa ha dejado en cada muñeca una raya que ya no se va. El Tambor late: clac-clac, el golpe, y luego nada durante tres minutos, que es lo que dura todo aquí. Alguien ha empezado a contar en voz baja sin darse cuenta.
 
@@ -501,13 +503,15 @@ Si @Actor[gaspar]{Gaspar} va con ellos, les trae aquí. Sabe la mitad del ritmo,
 
 > Luz blanca, fría, de fluorescente, y de pronto se ve todo: la pintura gris, la mugre de las juntas, vuestras manos. Una consola de grabación con un micrófono de cuello largo. Una pantalla grande, y en ella, una mujer con traje oscuro y las manos juntas sobre una mesa. Detrás de una reja con franjas amarillas y negras, una palanca roja. En la pantalla del rincón, una lanzadera atraca en un muelle, y un reloj empieza a contar.
 
-**Lo que no puede faltar:** @Actor[quiros]{Quirós} en pantalla, Nadia en el suelo, Ocho, Marcos (atado o suelto), la consola, el freno a la vista y la cuenta atrás.
+**Lo que no puede faltar:** @Actor[quiros]{Quirós} en pantalla, la consola, el freno a la vista y la cuenta atrás. Presenta solo a quienes hayan llegado en el estado en que estén. Si Nadia no está, Quirós exige que la declaración use su nombre, no que aparezca para abandonarla. Sin Ocho ni copia de la grabación, las pruebas se reducen a lo recuperado y al testimonio disponible. Sin Marcos, no ofrezcas que él sujete el freno. Antes de la oferta, señala quién sostiene el freno, qué sale por cada vía y qué perderían según el estado real de la mesa.
 
 **La cuenta atrás:** la oferta de Quirós vale **hasta el próximo giro del anillo de arriba.** Mira el panel: como mucho, cuatro pulsos. Si llega a cero sin que nadie haya salido, la lanzadera se va con la declaración que haya, a quien no firmó lo dejan en el Tambor, y las luces se apagan y vuelve el rojo.
 
 **Lo que dice Quirós.** Educada, exacta. Nunca dice «muerte»: dice «quedarse». Dice el precio antes de que graben, porque necesita que lo sepan para que les ate.
 
-> «Nadie les obliga a nada. Les ofrecemos un sitio donde decir la verdad. La nuestra es más cómoda. Graben la declaración y saldrán en esa lanzadera. Señor Sainz, la deuda de sus hijas ya está cancelada; lo verá con sello. La señora Ibarra y el androide se quedan. Alguien tiene que quedarse.»
+> «Nadie les obliga a nada. Les ofrecemos un sitio donde decir la verdad. La nuestra es más cómoda. Graben la declaración y saldrán en esa lanzadera. Señor Sainz, la deuda de sus hijas ya está cancelada; lo verá con sello. Alguien tiene que quedarse.»
+
+Si Nadia u Ocho están presentes, Quirós los excluye expresamente. Si falta Nadia, exige que la declaración use su nombre. Si falta Bruno, omite la frase del señor Sainz y aplica la oferta para su espejo si llegó.
 
 Si Marcos está delante, Quirós le habla como a una herramienta:
 
@@ -522,13 +526,13 @@ Si Marcos está delante, Quirós le habla como a una herramienta:
 
 ### A · Grabar
 
-Graban los cuatro. **Cuesta:** Nadia y Ocho se quedan, y Elena queda como culpable. **Lo cobra** Quirós.
+Quienes acepten graban; no pongas una voz ausente o disidente en la declaración. **Cuesta:** Nadia y Ocho se quedan si están presentes y la versión de Quirós acusa a Elena. **Lo cobra** Quirós.
 
 Salen vivos en la lanzadera. La deuda de las hijas de Bruno se borra, con sello. El lunes declaran lo que grabaron. → @Pag[despues-a]{Después de grabar}.
 
 ### B · El Foso
 
-Alguien sujeta el freno, y el Tambor se para. Los demás bajan al Foso y lo cruzan hasta el muelle con Ocho y lo que guarda. **Cuesta:** quien sujeta el freno se queda. **Lo cobran** la máquina, cuando suelte, y la Compañía, cuando llegue.
+Alguien sujeta el freno, y el Tambor se para. Los demás bajan al Foso y lo cruzan hasta el muelle con Ocho si está con ellos y lo que hayan conservado. **Cuesta:** quien sujeta el freno se queda. **Lo cobran** la máquina, cuando suelte, y la Compañía, cuando llegue.
 
 En el muelle está el remolcador de servicio; arrancarlo es una tirada de Pilotar o de Mecánica. → @Pag[foso]{El Foso} y @Pag[despues-b]{Después del Foso}.
 
@@ -542,7 +546,7 @@ Tira en secreto 1d10 al empezar el cruce. **Si Quirós le ha dicho delante de é
 
 **Solo si han descifrado el compás** antes de llegar aquí: que el anillo del medio gira cada dos graves, y por tanto cuánto tienen entre dos de sus giros. Entran en el Foso justo cuando acaba de girar el anillo del medio; tienen hasta su siguiente giro, dos pulsos, y el cruce cabe ahí si no se paran. Nadie se queda en el freno.
 
-**Cuesta:** una tirada de Velocidad de quien lleve a Nadia y una salvación de Cuerpo de todos por el borde.
+**Cuesta:** una tirada de Velocidad de quien lleve a Nadia si está presente y necesita ayuda, y una salvación de Cuerpo de todos por el borde. Si no está, elimina solo su tirada, no el peligro de la pasarela.
 
 **Si no lo han descifrado, esta salida no se nombra.**
 
@@ -554,7 +558,7 @@ Tira en secreto 1d10 al empezar el cruce. **Si Quirós le ha dicho delante de é
 
 **Cómo funciona** (propio):
 
-- Cruzar hasta el muelle por la pasarela cuesta **algo menos de dos pulsos:** cinco minutos de juego sin pararse. Cada parada (Nadia que cae, una pasarela rota) es un minuto.
+- Cruzar hasta el muelle por la pasarela cuesta **cinco sextos de la ventana de dos pulsos**, sin pararse. Una parada importante consume el sexto restante. Con pulsos de tres minutos son cinco minutos de cruce y uno de margen; con otra configuración, aplica la misma proporción. Si la parada usa todo el margen, quienes sigan en la pasarela afrontan el giro.
 - **Si el anillo del medio gira con alguien en el Foso:** salvación de Cuerpo; si falla, muere aplastado.
 - **El freno** lo para todo mientras alguien lo sujeta.
 - Ocho pesa 80 kg. Si está entero, anda; si no, hay que cargar con él.
@@ -577,9 +581,11 @@ Si Ocho se quedó, nadie le busca.
 
 *Escena: después. Música: epílogo.*
 
-> El remolcador despega con un ruido de lata. Por la ventanilla de atrás, la superficie de la luna al amanecer, el gigante de gas bajo en el horizonte, y las marcas de la lanzadera en la nieve. Ocho, sentado en el suelo de la cabina, dice: «Revisión completada», y luego no dice nada más en mucho rato.
+> El remolcador despega con un ruido de lata. Por la ventanilla de atrás, la superficie de la luna al amanecer, el gigante de gas bajo en el horizonte, y las marcas de la lanzadera en la nieve.
 
-**El lunes** declaran la verdad, con la grabación de Elena, ante un juez que cobra de la Compañía. **Si la verdad sirve de algo, no lo dice el módulo:** es la pregunta que queda abierta. Si Bruno guardó la copia de la denuncia (su tercer recuerdo), está en un cajón de su casa, y es otra prueba.
+Si Ocho salió y puede hablar, añade su «Revisión completada». Si no, deja que el silencio sea suyo.
+
+**El lunes**, los supervivientes declaran ante un juez que cobra de la Compañía. Si sacaron la grabación de Elena, la presentan; si no, muestran únicamente la prueba o el testimonio que hayan conservado. **Si la verdad sirve de algo, no lo dice el módulo:** es la pregunta que queda abierta. Si Bruno guardó la copia de la denuncia (su tercer recuerdo), está en un cajón de su casa, y es otra prueba.
 
 Quien sujetó el freno se quedó. Si fue Marcos y soltó, cuenta quién estaba en el Foso.
 

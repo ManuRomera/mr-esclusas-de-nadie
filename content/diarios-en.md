@@ -184,7 +184,7 @@ By ear (pitch, height and the ratchet), by body (the room that slides or rounds 
 - **The question:** who did this to us?
 - **Its protagonist:** Iria. Her choice: hold the hatch with Tomi on the other side and pay in Wounds, or let go before the pulse, which is doing again what she did.
 - **Scenes:** @Pag[asientos]{The seats}, @Pag[primer-pulso]{The first pulse}, @Pag[arnau]{The ones before}, @Pag[escotilla]{The hatch}, @Pag[pasillo]{The corridor}, @Pag[viveres]{The first crate} and, if they look for it, @Pag[tecnico]{The technician}.
-- **How it ends:** with Nadia on the floor, accused by the Voice, and the group deciding whether to carry her or leave her.
+- **How it ends:** on the choice about Nadia if it is still open, or the consequence if they have already acted. If they never reached the corridor, end at their next crossing.
 
 ### Session 2 · The brake
 
@@ -329,7 +329,7 @@ On the other side is @Actor[tomi]{Tomi Vidal}, nineteen, with a broken leg. He w
 
 ### How the session ends
 
-With Nadia on the floor and the group deciding whether to carry her or leave her. They don't need to decide: end on the question.
+If Nadia is there and the question is open, end just before they decide whether to carry her or leave her. If they have already acted, don't undo the choice: end on its visible consequence. If they never reached the corridor, end at the next crossing they're about to attempt; don't teleport Nadia in. Before closing, note pulse, rooms, injuries, who carries whom and what the group intends to do next. Pause the panel. On return, restore that situation and let them declare before the next pulse.
 
 ## The first crate {viveres}
 
@@ -356,6 +356,8 @@ It's the first crack in "this is somebody's revenge": the Company locks up its o
 # 03 · Session 2 · The brake {sesion-2}
 
 ## How it starts {arranque-2}
+
+Reopen on the last recorded state. If they made the choice, do not repeat it; if it is still open, return the turn to whoever was about to act. Use the read-aloud below only if it fits their position. If the pulses are not three minutes long, describe the rhythm without giving a figure.
 
 > Hours without a light that isn't red. The strap has left on each wrist a line that won't go away. The Drum beats: clack-clack, the blow, and then nothing for three minutes, which is how long everything lasts in here. Someone has started counting under their breath without noticing.
 
@@ -501,13 +503,15 @@ If @Actor[gaspar]{Gaspar} is with them, he brings them here. He knows half the r
 
 > White light, cold, fluorescent, and suddenly you can see everything: the grey paint, the grime in the seams, your own hands. A recording console with a long-necked microphone. A large screen, and on it, a woman in a dark suit with her hands folded on a desk. Behind a cage with yellow and black stripes, a red lever. On the screen in the corner, a shuttle docks at a pier, and a clock starts counting.
 
-**What can't be missing:** @Actor[quiros]{Quirós} on screen, Nadia on the floor, Ocho, Marcos (tied up or free), the console, the brake in sight and the countdown.
+**What can't be missing:** @Actor[quiros]{Quirós} on screen, the console, the brake in sight and the countdown. Show only those who made it here, in whatever state they're in. If Nadia is absent, Quirós demands her name in the statement, not her presence so she can be abandoned. Without Ocho or a copy of the recording, evidence is limited to whatever the group recovered and the witnesses available. Without Marcos, don't offer him as the brake holder. Before the offer, state who holds the brake, what each route gets out and what it costs given the actual situation.
 
 **The countdown:** Quirós's offer stands **until the next turn of the top ring.** Check the panel: four pulses at most. If it reaches zero with nobody gone, the shuttle leaves with whatever statement there is, whoever didn't sign is left in the Drum, and the lights go out and the red comes back.
 
 **What Quirós says.** Polite, exact. She never says "death": she says "stay". She states the price before they record, because she needs them to know it so it binds them.
 
-> "Nobody is forcing you to do anything. We are offering you a place to tell the truth. Ours is more comfortable. Record the statement and you will leave on that shuttle. Mr Sainz, your daughters' debt is already cancelled; you'll see it stamped. Ms Ibarra and the android stay. Someone has to stay."
+> "Nobody is forcing you to do anything. We are offering you a place to tell the truth. Ours is more comfortable. Record the statement and you will leave on that shuttle. Mr Sainz, your daughters' debt is already cancelled; you'll see it stamped. Someone has to stay."
+
+If Nadia or Ocho are present, Quirós explicitly leaves them out. If Nadia is missing, Quirós demands her name in the statement. If Bruno is absent, skip the line addressed to Mr Sainz and offer his mirror the deal only if they made it here.
 
 If Marcos is there, Quirós speaks to him like a tool:
 
@@ -522,13 +526,13 @@ If Marcos is there, Quirós speaks to him like a tool:
 
 ### A · Record
 
-All four record. **It costs:** Nadia and Ocho stay, and Elena remains the one to blame. **Quirós collects.**
+Those who agree record; do not put an absent or dissenting voice on the statement. **Cost:** Nadia and Ocho stay if present, and Quirós’s version blames Elena. **Collected by** Quirós.
 
 They leave alive on the shuttle. The debt of Bruno's daughters is wiped, stamped. On Monday they testify to what they recorded. → @Pag[despues-a]{After recording}.
 
 ### B · The Pit
 
-Someone holds the brake, and the Drum stops. The others go down into the Pit and cross it to the dock with Ocho and what he carries. **It costs:** whoever holds the brake stays. **Collected by** the machine, when they let go, and the Company, when it arrives.
+Someone holds the brake, and the Drum stops. The others go down into the Pit and cross it to the dock with Ocho if he is with them and whatever they have kept. **It costs:** whoever holds the brake stays. **Collected by** the machine, when they let go, and the Company, when it arrives.
 
 At the dock there's the service tug; starting it is a Piloting or Mechanical Repair roll. → @Pag[foso]{The Pit} and @Pag[despues-b]{After the Pit}.
 
@@ -542,7 +546,7 @@ Roll 1d10 in secret as the crossing begins. **If Quirós has told him in front o
 
 **Only if they've worked out the rhythm** before getting here: that the middle ring turns every two lows, and so how long they have between two of its turns. They enter the Pit just after the middle ring has turned; they have until its next turn, two pulses, and the crossing fits if they don't stop. Nobody stays at the brake.
 
-**It costs:** a Speed roll from whoever carries Nadia and a Body save from everyone along the edge.
+**It costs:** a Speed roll from whoever carries Nadia, if she is present and needs help, and a Body save from everyone along the edge. If she is absent, skip only her roll, not the danger of the walkway.
 
 **If they haven't worked it out, this way out isn't mentioned.**
 
@@ -554,7 +558,7 @@ Roll 1d10 in secret as the crossing begins. **If Quirós has told him in front o
 
 **How it works** (the module's own):
 
-- Crossing to the dock along the walkway takes **just under two pulses:** five minutes of play without stopping. Each stop (Nadia falling, a broken walkway) is a minute.
+- Crossing to the dock along the walkway takes **five sixths of the two-pulse window**, without stopping. A significant stop uses the remaining sixth. At three minutes per pulse, that's five minutes to cross and one spare; scale by the same proportion at other settings. If a stop uses all the spare time, anyone still on the walkway faces the turn.
 - **If the middle ring turns with someone in the Pit:** Body save; on a failure, they die crushed.
 - **The brake** stops everything while someone holds it.
 - Ocho weighs 80 kg. If he's whole, he walks; if not, someone has to carry him.
@@ -577,9 +581,11 @@ If Ocho stayed, nobody looks for him.
 
 *Scene: afterwards. Music: epilogue.*
 
-> The tug lifts off with a tinny rattle. Through the rear window, the moon's surface at dawn, the gas giant low on the horizon, and the shuttle's marks in the snow. Ocho, sitting on the cabin floor, says: "Inspection complete", and then says nothing more for a long while.
+> The tug lifts off with a tinny rattle. Through the rear window, the moon's surface at dawn, the gas giant low on the horizon, and the shuttle's marks in the snow.
 
-**On Monday** they tell the truth, with Elena's recording, before a judge on the Company's payroll. **Whether the truth is worth anything, the module doesn't say:** it's the question left open. If Bruno kept the copy of the complaint (his third memory), it's in a drawer at his home, and it's more evidence.
+If Ocho got out and can speak, add 'Review complete'. Otherwise leave the cabin silent.
+
+**On Monday**, the survivors testify before a judge on the Company's payroll. If they got Elena's recording out, they play it; otherwise they present only the evidence or testimony they kept. **Whether the truth is worth anything, the module doesn't say:** it's the question left open. If Bruno kept the copy of the complaint (his third memory), it's in a drawer at his home, and it's more evidence.
 
 Whoever held the brake stayed. If it was Marcos and he let go, count who was in the Pit.
 
