@@ -78,6 +78,20 @@ async function primerosPlanos() {
   }
 }
 
+/** Sincroniza las variantes de ánimo (content/animos.json) en los actores ya importados de mundos anteriores. */
+async function sincronizarAnimos() {
+  let mapa;
+  try { mapa = await (await fetch(`modules/${ID}/content/animos.json`)).json(); } catch { return; }
+  for (const actor of game.actors) {
+    const slug = actor.flags?.[ID]?.slug, datos = slug && mapa[slug];
+    if (!datos?.moods) continue;
+    const actual = actor.flags?.["mr-direccion"]?.moods ?? {};
+    if (JSON.stringify(actual) !== JSON.stringify(datos.moods)) {
+      await actor.update({ "flags.mr-direccion.moods": datos.moods });
+    }
+  }
+}
+
 /** Portada del mundo: si no tiene fondo ni descripción, pone los del módulo. Nunca pisa lo que haya. */
 async function ponerPortada() {
   const cambios = {};
@@ -109,6 +123,6 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }), tambor: { abrir: abrirPanel, latir, estado, visor: abrirVisor } };
   if (!game.user.isGM) return;
-  if (importada()) { await primerosPlanos(); return ponerPortada(); }
+  if (importada()) { await primerosPlanos(); await sincronizarAnimos(); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });
 });

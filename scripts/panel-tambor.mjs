@@ -1,9 +1,10 @@
-// Panel del Tambor (solo Guardián): el reloj de pulsos, quién está en qué sala, asomarse y cruzar por cada escotilla,
-// los víveres y el hambre. Los presos solo oyen: a cada uno le llegan los golpes de su altura y el siseo de su pared.
-// El modelo es scripts/tambor.mjs. Lleva el reloj el Guardián activo; la pausa de Foundry lo para.
+// Panel del Tambor (solo Guardián): reloj de pulsos, grupos separados con color y etiqueta (Grupo A, B, C…),
+// salas seguras vs. trampas ocultas/reveladas/activas, asomarse y cruzar por las 6 escotillas, proyección cubículo a cubículo
+// en la escena activa del Tambor y diagrama 3×3×3 en tiempo real.
+// El modelo matemático es scripts/tambor.mjs. Lleva el reloj el Guardián activo; la pausa de Foundry lo para.
 import { Tambor, PUERTAS, SALAS, PLANTAS, giranEn, DESPERTAR } from "./tambor.mjs";
 import { ConMemoria } from "./memoria.mjs";
-import { abrirVisor, refrescarVisor, tipoDe, estadoDe } from "./visor-tambor.mjs";
+import { abrirVisor, refrescarVisor, tipoDe, esTrampa, estadoDe, reveladaDe, imagenPublica } from "./visor-tambor.mjs";
 
 const ID = "mr-esclusas-de-nadie";
 const SND = `modules/${ID}/assets/sonido/tambor`;
@@ -12,19 +13,37 @@ const esc = (s) => foundry.utils.escapeHTML(String(s));
 const AVISO_MS = 15000;                                   // el trinquete suena 15 s antes del pulso
 const HAMBRE = 10;                                        // pulsos sin comer antes de que cueste Estrés
 const FLECHA = ["↑", "→", "↓", "←"];
-const PINTADO = { "03": "LAGO", "05": "FUENTES", "21": "SAINZ" };   // apellido pintado en la escotilla de su sala (P25, P26)
-const LETRA = { "21>22": "C", "22>21": "C" };                       // la escotilla C del panel de Bruno (BIBLIA §11)
+const PINTADO = { "03": "LAGO", "05": "FUENTES", "21": "SAINZ" };
+const LETRA = { "21>22": "C", "22>21": "C" };
+const COLORES_GRUPO = ["#e39a3b", "#4aa3df", "#67c26f", "#c077e5", "#ef6f8e", "#4ecdc4"];
+const ETIQ_GRUPO = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 // ---------- estado (ajuste del mundo) ----------
-const VACIO = { pulso: 0, enMarcha: false, pos: {}, visto: {}, cogidos: [], comio: {}, entrada: {}, estados: {}, asomo: {} };
+const VACIO = { pulso: 0, enMarcha: false, pos: {}, visto: {}, cogidos: [], comio: {}, entrada: {}, estados: {}, reveladas: {}, asomo: {} };
 const ESTADOS = { letargo: "fa-wave-square", luz: "fa-lightbulb", trampa: "fa-skull-crossbones" };
 export const estado = () => ({ ...foundry.utils.deepClone(VACIO), ...foundry.utils.deepClone(game.settings.get(ID, "tambor") ?? {}) });
 const guardar = (e) => game.settings.set(ID, "tambor", e);
 const grupos = (e) => Object.entries(e.pos).reduce((g, [a, s]) => ((g[s] ??= []).push(a), g), {});
+const metaGrupos = (g) => Object.fromEntries(Object.keys(g).map((sid, i) => [sid, { letra: ETIQ_GRUPO[i % ETIQ_GRUPO.length], color: COLORES_GRUPO[i % COLORES_GRUPO.length] }]));
 const nombre = (a) => game.actors.get(a)?.name ?? "?";
 const nombreSala = (sid) => (game.i18n.has(`MRE.Tambor.Sala.${sid}`) ? t(`Sala.${sid}`) : t("Sala.vacia", { sid }));
 const planta = (z) => t(`Planta.${z}`);
 const viveresAqui = (e, tb, sid) => Object.entries(tb.viveres()).find(([z, s]) => s === sid && !e.cogidos.includes(`${z}:${tb.giros[z]}`));
+const visitadaPorAlguien = (e, sid) => Object.values(e.visto).some((lista) => lista.includes(sid));
+
+/** Clasificación real (solo GM) de cada cubículo para el diagrama y la cabecera del grupo. */
+function claseSala(e, sid) {
+  if (esTrampa(sid)) {
+    if (estadoDe(e, sid) === "trampa") return "trampa-activa";
+    return reveladaDe(e, sid) ? "trampa-revelada" : "trampa-oculta";
+  }
+  return tipoDe(sid) === "vacia" ? "segura" : "especial";
+}
+
+function etiquetaClaseSala(e, sid) {
+  const c = claseSala(e, sid);
+  return t(`TipoSala.${c}`);
+}
 
 // ---------- sonido: a cada preso, lo suyo ----------
 const duenos = (actores) => game.users.filter((u) => !u.isGM && u.active && actores.some((a) => game.actors.get(a)?.testUserPermission(u, "OWNER"))).map((u) => u.id);
@@ -62,7 +81,7 @@ export async function latir() {
   reloj.acumulado = 0; reloj.avisado = false; localStorage.setItem(claveReloj(), "0");
   const e = estado();
   e.pulso += 1;
-  e.asomo = {};                                           // lo asomado vale hasta el pulso: la sala de al lado ya es otra
+  e.asomo = {};
   const tb = new Tambor(e.pulso), giran = giranEn(e.pulso), proximas = giranEn(e.pulso + 1), g = grupos(e);
   const partes = [];
   for (const [sala, gente] of Object.entries(g)) {
@@ -86,7 +105,6 @@ export async function latir() {
   });
 }
 
-/** Lo que nota un grupo en el pulso, en palabras para el Guardián. */
 function percepcion(p) {
   const golpes = p.golpes.map((x) => t("Golpe", { tono: t(`Tono.${x.tono}`), donde: t(`Donde.${x.donde}`) })).join(", ");
   if (!p.movida) return t("Quieta", { golpes });
@@ -105,6 +123,20 @@ function piezas() {
   });
 }
 
+/** Proyecta el cubículo (respetando trampa oculta -> sala vacía) al fondo de la escena activa del Tambor. */
+async function proyectarEnEscena(sala) {
+  const e = estado();
+  const activa = game.scenes.active;
+  const esTambor = activa && ["e02", "e04"].includes(activa.flags?.[ID]?.slug);
+  const escena = esTambor ? activa : game.scenes.find((s) => s.flags?.[ID]?.slug === "e02") ?? game.scenes.find((s) => s.flags?.[ID]?.slug === "e04");
+  if (!escena) return ui.notifications.warn(t("SinEscenaTambor"));
+  const est = estadoDe(e, sala);
+  const src = imagenPublica(sala, est, e);
+  await escena.update({ "background.src": src, "environment.darknessLevel": est === "letargo" ? 0.15 : 0 });
+  const nombreVis = esTrampa(sala) && !reveladaDe(e, sala) ? t("Sala.vacia", { sid: sala }) : nombreSala(sala);
+  ui.notifications.info(t("Proyectada", { sala: nombreVis, escena: escena.name }));
+}
+
 // ---------- el panel ----------
 let panel = null;
 export function abrirPanel() { (panel ??= new PanelTambor()).render({ force: true }); }
@@ -113,17 +145,32 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
   static MEMORIA = "panel-tambor";
   static DEFAULT_OPTIONS = {
     id: "mre-tambor", classes: ["mre-tambor"], window: { title: "MRE.Tambor.Titulo", icon: "fa-solid fa-dharmachakra", resizable: true },
-    position: { width: 600, height: 720 },
+    position: { width: 660, height: 780 },
     actions: {
-      reloj: PanelTambor.#reloj, latir: () => latir(), reiniciar: PanelTambor.#reiniciar, asomarse: PanelTambor.#asomarse,
-      cruzar: PanelTambor.#cruzar, estadoSala: PanelTambor.#estadoSala, ver: (_ev, el) => abrirVisor(el.closest("[data-sala]").dataset.sala), coger: PanelTambor.#coger, comio: PanelTambor.#comio, quitar: PanelTambor.#quitar, anadir: PanelTambor.#anadir
+      reloj: PanelTambor.#reloj,
+      latir: () => latir(),
+      reiniciar: PanelTambor.#reiniciar,
+      asomarse: PanelTambor.#asomarse,
+      cruzar: PanelTambor.#cruzar,
+      estadoSala: PanelTambor.#estadoSala,
+      revelar: PanelTambor.#revelar,
+      proyectar: (_ev, el) => proyectarEnEscena(el.closest("[data-sala]").dataset.sala),
+      ver: (_ev, el) => abrirVisor(el.closest("[data-sala]").dataset.sala, { real: false }),
+      verReal: (_ev, el) => abrirVisor(el.closest("[data-sala]").dataset.sala, { real: true }),
+      verCelda: (_ev, el) => abrirVisor(el.dataset.sala, { real: true }),
+      coger: PanelTambor.#coger,
+      comio: PanelTambor.#comio,
+      quitar: PanelTambor.#quitar,
+      anadir: PanelTambor.#anadir
     }
   };
+
   async _renderHTML() {
-    const e = estado(), tb = new Tambor(e.pulso), g = grupos(e);
+    const e = estado(), tb = new Tambor(e.pulso), g = grupos(e), meta = metaGrupos(g);
     const proximo = giranEn(e.pulso + 1).map((z) => t(`Tono.${PLANTAS[z].tono}`)).join(" + ");
     const ahora = giranEn(e.pulso + 1).map(planta).join(", ");
     const libres = game.actors.filter((a) => !(a.id in e.pos)).sort((a, b) => (b.hasPlayerOwner - a.hasPlayerOwner) || a.name.localeCompare(b.name));
+    const nGrupos = Object.keys(g).length;
     return `
       <div class="mre-tambor-reloj ${reloj.avisado ? "avisado" : ""}">
         <span class="pulso">${t("Pulso", { n: e.pulso })}</span>
@@ -136,12 +183,15 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
       ${reloj.avisado ? `<p class="mre-tambor-aviso">${t("Aviso")}</p>` : ""}
       ${piezas().map((p) => `<p class="mre-tambor-aviso"><i class="fa-solid fa-puzzle-piece"></i> ${p}</p>`).join("")}
       <p class="mre-tambor-pista"><i class="fa-solid fa-temperature-high"></i> ${t("Caliente", { lista: ahora })}</p>
-      ${Object.entries(g).map(([sala, gente]) => this.grupo(e, tb, sala, gente)).join("") || `<p class="mre-tambor-nadie">${t("Nadie")}</p>`}
+      <details data-memoria="mapa" ${this.abierto("mapa", true) ? "open" : ""}>
+        <summary>${t("Mapa")} ${nGrupos > 1 ? `<span class="mre-badge-grupos">${t("GruposActivos", { n: nGrupos })}</span>` : ""}</summary>
+        ${this.mapa(e, tb, g, meta)}
+      </details>
+      ${Object.entries(g).map(([sala, gente]) => this.grupo(e, tb, sala, gente, meta[sala])).join("") || `<p class="mre-tambor-nadie">${t("Nadie")}</p>`}
       <div class="mre-tambor-anadir">
         <select name="anadir">${libres.map((a) => `<option value="${a.id}">${esc(a.name)}</option>`).join("")}</select>
         <button type="button" data-action="anadir"><i class="fa-solid fa-user-plus"></i> ${t("Anadir")}</button>
-      </div>
-      <details data-memoria="mapa" ${this.abierto("mapa", false) ? "open" : ""}><summary>${t("Mapa")}</summary>${this.mapa(e, tb, g)}</details>`;
+      </div>`;
   }
 
   _replaceHTML(html, content) {
@@ -161,15 +211,26 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
   }
   marcarReloj() { const el = this.element.querySelector("[data-cuenta]"); if (el) el.textContent = this.cuenta(); }
 
-  grupo(e, tb, sala, gente) {
+  grupo(e, tb, sala, gente, m) {
     const [[, , z]] = tb.donde(sala), caja = viveresAqui(e, tb, sala), vista = e.asomo[sala], est = estadoDe(e, sala);
+    const clase = claseSala(e, sala), rev = reveladaDe(e, sala), trampa = esTrampa(sala);
     const opciones = Object.keys(SALAS).map((s) => `<option value="${s}" ${s === sala ? "selected" : ""}>${esc(nombreSala(s))}</option>`).join("");
-    return `<section class="mre-tambor-grupo" data-sala="${sala}">
-      <header><h3>${esc(nombreSala(sala))}</h3><span class="planta">${planta(z)}</span>
-        <span class="estados">${Object.entries(ESTADOS).filter(([k]) => k !== "trampa" || tipoDe(sala).startsWith("trampa")).map(([k, ic]) =>
+    return `<section class="mre-tambor-grupo" data-sala="${sala}" style="border-top-color:${m.color}">
+      <header>
+        <span class="mre-grupo-insignia" style="background:${m.color}">${m.letra}</span>
+        <h3>${esc(nombreSala(sala))}</h3>
+        <span class="mre-sala-tipo ${clase}" data-tooltip="${t("TipoSalaTip")}">${etiquetaClaseSala(e, sala)}</span>
+        <span class="planta">${planta(z)}</span>
+      </header>
+      <div class="mre-grupo-acciones">
+        <span class="estados">${Object.entries(ESTADOS).filter(([k]) => k !== "trampa" || trampa).map(([k, ic]) =>
           `<button type="button" data-action="estadoSala" data-estado="${k}" class="${est === k ? "activo" : ""}" data-tooltip="${t(`Estado.${k}`)}"><i class="fa-solid ${ic}"></i></button>`).join("")}
-          <button type="button" data-action="ver" data-tooltip="${t("VerTip")}"><i class="fa-solid fa-eye"></i></button></span>
-        ${caja ? `<button type="button" data-action="coger" data-clave="${caja[0]}:${tb.giros[caja[0]]}"><i class="fa-solid fa-box-open"></i> ${t("Caja", { n: Math.max(0, gente.length - 1) })}</button>` : ""}</header>
+          ${trampa ? `<button type="button" data-action="revelar" class="${rev ? "activo-rev" : ""}" data-tooltip="${t(rev ? "OcultarTip" : "RevelarTip")}"><i class="fa-solid ${rev ? "fa-eye" : "fa-eye-slash"}"></i> ${t(rev ? "ReveladaBtn" : "OcultaBtn")}</button>` : ""}
+          <button type="button" data-action="ver" data-tooltip="${t("VerTip")}"><i class="fa-solid fa-desktop"></i></button>
+          ${trampa && !rev ? `<button type="button" data-action="verReal" data-tooltip="${t("VerRealTip")}"><i class="fa-solid fa-mask"></i></button>` : ""}
+          <button type="button" data-action="proyectar" data-tooltip="${t("ProyectarTip")}"><i class="fa-solid fa-projector"></i> ${t("Proyectar")}</button></span>
+        ${caja ? `<button type="button" data-action="coger" data-clave="${caja[0]}:${tb.giros[caja[0]]}"><i class="fa-solid fa-box-open"></i> ${t("Caja", { n: Math.max(0, gente.length - 1) })}</button>` : ""}
+      </div>
       <ul class="gente">${gente.map((a) => `<li>
         <label><input type="checkbox" name="sel" value="${a}"> ${esc(nombre(a))}</label>
         <span class="hambre ${e.pulso - (e.comio[a] ?? 0) >= HAMBRE ? "mal" : ""}" data-tooltip="${t("HambreTip")}">${t("SinComer", { n: e.pulso - (e.comio[a] ?? 0) })}</span>
@@ -178,7 +239,8 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
         <button type="button" data-action="quitar" data-actor="${a}" data-tooltip="${t("QuitarTip")}"><i class="fa-solid fa-xmark"></i></button></li>`).join("")}</ul>
       <div class="puertas">${PUERTAS.map((p) => {
         const [dest] = tb.cruzar(sala, p), letra = LETRA[`${sala}>${dest}`];
-        return `<div class="puerta ${vista?.puerta === p ? "vista" : ""}"><span>${t(`Puerta.${p}`)}${letra ? ` <b class="letra">${letra}</b>` : ""}</span>
+        const avisoTrampa = esTrampa(dest) ? ` <i class="fa-solid fa-triangle-exclamation mre-ico-trampa" data-tooltip="${esc(etiquetaClaseSala(e, dest))}"></i>` : "";
+        return `<div class="puerta ${vista?.puerta === p ? "vista" : ""}"><span>${t(`Puerta.${p}`)}${letra ? ` <b class="letra">${letra}</b>` : ""}${avisoTrampa}</span>
           <button type="button" data-action="asomarse" data-puerta="${p}" data-tooltip="${t("AsomarseTip")}"><i class="fa-solid fa-eye"></i></button>
           <button type="button" data-action="cruzar" data-puerta="${p}" data-tooltip="${t("CruzarTip")}"><i class="fa-solid fa-door-open"></i></button></div>`;
       }).join("")}</div>
@@ -194,6 +256,7 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     const alli = grupos(e)[dest]?.map((a) => esc(nombre(a)));
     return cab + [
       t("DaA", { sala: esc(nombreSala(dest)), entrada: t(`Puerta.${entrada}`).toLowerCase() }),
+      esTrampa(dest) ? `<strong>[${esc(etiquetaClaseSala(e, dest))}]</strong>` : "",
       PINTADO[dest] ? t("Pintado", { nombre: PINTADO[dest] }) : "",
       estuvieron.length ? t("Estuvieron", { lista: estuvieron.join(", ") }) : t("Nueva"),
       alli?.length ? t("Alli", { lista: alli.join(", ") }) : "",
@@ -201,15 +264,21 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     ].filter(Boolean).join(" ");
   }
 
-  mapa(e, tb, g) {
+  mapa(e, tb, g, meta) {
     const viv = tb.viveres();
     return `<div class="mre-tambor-mapa">${[2, 1, 0].map((z) => `<div><h4>${planta(z)}</h4><div class="celdas">${[2, 1, 0].flatMap((y) => [0, 1, 2].map((x) => {
-      const sid = tb.en(x, y, z), [, o] = tb.donde(sid), gente = g[sid] ?? [];
+      const sid = tb.en(x, y, z), [, o] = tb.donde(sid), gente = g[sid] ?? [], m = meta[sid];
+      const clase = claseSala(e, sid), vista = visitadaPorAlguien(e, sid);
       const caja = Object.entries(viv).some(([zz, s]) => s === sid && !e.cogidos.includes(`${zz}:${tb.giros[zz]}`));
-      return `<div class="celda ${SALAS[sid].i === null ? "quieta" : ""} ${gente.length ? "ocupada" : ""}" data-tooltip="${esc(nombreSala(sid))}">
-        <span class="id">${sid}</span><span class="flecha">${FLECHA[o]}</span>${caja ? `<i class="fa-solid fa-box"></i>` : ""}
-        <span class="quien">${gente.map((a) => esc(nombre(a).slice(0, 2))).join(" ")}</span></div>`;
-    })).join("")}</div></div>`).join("")}</div><p class="mre-tambor-leyenda">${t("Leyenda")}</p>`;
+      const tip = `${nombreSala(sid)} · ${etiquetaClaseSala(e, sid)}${gente.length ? ` · ${gente.map(nombre).join(", ")}` : ""}`;
+      return `<button type="button" class="celda ${SALAS[sid].i === null ? "quieta" : ""} ${clase} ${vista ? "visitada" : ""} ${gente.length ? "ocupada" : ""}" data-action="verCelda" data-sala="${sid}" data-tooltip="${esc(tip)}" style="${m ? `outline-color:${m.color}` : ""}">
+        <span class="id">${sid}</span><span class="flecha">${FLECHA[o]}</span>
+        ${esTrampa(sid) ? `<i class="fa-solid ${clase === "trampa-oculta" ? "fa-triangle-exclamation" : "fa-skull-crossbones"} trampa-ico"></i>` : ""}
+        ${caja ? `<i class="fa-solid fa-box box-ico"></i>` : ""}
+        ${m ? `<span class="mre-celda-grupo" style="background:${m.color}">${m.letra}</span>` : ""}
+        <span class="quien">${gente.map((a) => esc(nombre(a).slice(0, 2))).join(" ")}</span></button>`;
+    })).join("")}</div></div>`).join("")}</div>
+    <p class="mre-tambor-leyenda">${t("LeyendaMapa")}</p>`;
   }
 
   async colocar(actor, sala) {
@@ -228,24 +297,31 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     if (!ok) return;
     const e = estado();
     reloj.acumulado = 0; reloj.avisado = false; localStorage.setItem(claveReloj(), "0");
-    await guardar({ ...VACIO, estados: e.estados, pos: Object.fromEntries(Object.keys(e.pos).map((a) => [a, DESPERTAR])), visto: Object.fromEntries(Object.keys(e.pos).map((a) => [a, [DESPERTAR]])) });
+    await guardar({ ...VACIO, estados: e.estados, reveladas: {}, pos: Object.fromEntries(Object.keys(e.pos).map((a) => [a, DESPERTAR])), visto: Object.fromEntries(Object.keys(e.pos).map((a) => [a, [DESPERTAR]])) });
   }
 
-  /** Se asoman: el Guardián lee qué hay y el grupo lo ve en su visor, hasta el siguiente pulso. */
   static async #asomarse(_ev, el) {
     const sala = el.closest("[data-sala]").dataset.sala, puerta = el.dataset.puerta, e = estado();
     const [dest, entrada] = new Tambor(e.pulso).cruzar(sala, puerta);
-    e.asomo[sala] = e.asomo[sala]?.puerta === puerta ? undefined : { puerta, dest, entrada };   // otro clic la cierra
+    e.asomo[sala] = e.asomo[sala]?.puerta === puerta ? undefined : { puerta, dest, entrada };
     if (!e.asomo[sala]) delete e.asomo[sala];
     await guardar(e);
   }
+
   static async #estadoSala(_ev, el) {
     const sala = el.closest("[data-sala]").dataset.sala, e = estado();
     e.estados[sala] = el.dataset.estado;
+    if (el.dataset.estado === "trampa") e.reveladas = { ...(e.reveladas ?? {}), [sala]: true };
     await guardar(e);
   }
 
-  /** Cruzan los marcados del grupo; si no hay ninguno marcado, todo el grupo. */
+  static async #revelar(_ev, el) {
+    const sala = el.closest("[data-sala]").dataset.sala, e = estado();
+    e.reveladas ??= {};
+    if (e.reveladas[sala]) delete e.reveladas[sala]; else e.reveladas[sala] = true;
+    await guardar(e);
+  }
+
   static async #cruzar(_ev, el) {
     const caja = el.closest("[data-sala]"), sala = caja.dataset.sala, puerta = el.dataset.puerta, e = estado();
     const [dest, entrada] = new Tambor(e.pulso).cruzar(sala, puerta);
@@ -280,7 +356,7 @@ export function registrarTambor() {
     name: "MRE.Tambor.Ajuste.Name", hint: "MRE.Tambor.Ajuste.Hint", scope: "world", config: true, type: Number,
     range: { min: 2, max: 5, step: 0.5 }, default: 3
   });
-  Hooks.on("updateActor", () => panel?.rendered && panel.render());   // el aviso de piezas sigue a las Heridas
+  Hooks.on("updateActor", () => panel?.rendered && panel.render());
   Hooks.on("getSceneControlButtons", (controls) => {
     if (!game.user.isGM) return;
     const fichas = controls.tokens ?? controls.token;
@@ -292,7 +368,7 @@ export function registrarTambor() {
     reloj.acumulado = Number(localStorage.getItem(claveReloj())) || 0;
     reloj.avisado = reloj.acumulado >= periodo() - AVISO_MS;
     setInterval(tic, 1000);
-    const e = estado();   // primera vez: siguen a los personajes de los jugadores, despiertos en la sala de los asientos
+    const e = estado();
     if (!Object.keys(e.pos).length && !e.pulso) {
       for (const a of game.actors.filter((x) => x.hasPlayerOwner)) { e.pos[a.id] = DESPERTAR; e.visto[a.id] = [DESPERTAR]; e.comio[a.id] = 0; }
       if (Object.keys(e.pos).length) guardar(e);

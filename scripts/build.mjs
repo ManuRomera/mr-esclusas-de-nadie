@@ -23,7 +23,7 @@ const out = createWriteStream(`dist/${ID}.zip`);
 const zip = archiver("zip", { zlib: { level: 9 } });
 zip.pipe(out);
 const done = new Promise((res, rej) => { out.on("close", res); out.on("error", rej); zip.on("error", rej); });
-for (const p of ["module.json", "scripts", "styles", "lang", "packs", "assets", "content/direccion-es.json", "content/direccion-en.json", "content/primer-plano-escenas.json", "NOTICE.md", "README.md", "CHANGELOG.md"]) {
+for (const p of ["module.json", "scripts", "styles", "lang", "packs", "assets", "content/direccion-es.json", "content/direccion-en.json", "content/primer-plano-escenas.json", "content/animos.json", "NOTICE.md", "README.md", "CHANGELOG.md"]) {
   try {
     const st = await fs.stat(p);
     if (st.isDirectory()) zip.directory(p, p); else zip.file(p, { name: p });

@@ -1,5 +1,12 @@
 # Cambios · Changelog
 
+## 2.1.0
+
+- **ES ·** **Ánimos en los tokens (`MR- Dirección`):** 45 variantes nuevas (`tools/animos.py`) para los 4 pregenerados y 5 espejos/PNJ clave (`iria`, `dario`, `celia`, `bruno`, `marcos`, `nadia`, `ocho`, `tomi`, `ventura`): `asustado`, `combate`, `investigacion`, `herido` y el nuevo ánimo **`caido`** (inconsciente/tendido en el suelo). Integradas en `flags.mr-direccion.moods` y en `content/animos.json`, con sincronización automática para mundos ya importados.
+- **ES ·** **Trampas ocultas, grupos separados y diagrama 3×3×3 en tiempo real:** las salas trampa ahora se muestran como cubículos vacíos ante los jugadores hasta que el Guardián las revele o las active (en el visor, al asomarse y al proyectar en escena). El panel del Tambor asigna insignia y color a cada grupo separado (`A`, `B`, `C`…), añade controles de **Revelar/Ocultar**, **Vista real GM** y **Proyectar en escena** cubículo a cubículo, y abre por defecto el **diagrama interactivo 3×3×3** con el estado secreto de cada celda, orientación de rejilla, víveres y grupos (actualizado en directo en las 6 direcciones).
+- **EN ·** **Character token moods (`MR- Dirección`):** 45 new mood variants (`tools/animos.py`) for the 4 pregens and 5 key mirrors/NPCs (`iria`, `dario`, `celia`, `bruno`, `marcos`, `nadia`, `ocho`, `tomi`, `ventura`): `asustado`, `combate`, `investigacion`, `herido` and the new **`caido`** (downed/unconscious) mood, wired into `flags.mr-direccion.moods` and `content/animos.json` with auto-sync for existing worlds.
+- **EN ·** **Hidden traps, split groups and live 3×3×3 cube diagram:** trap rooms now appear as empty cubes to players until the Warden reveals or triggers them (in the viewer, peek preview and scene projection). The Drum panel assigns badges and colors to each split group (`A`, `B`, `C`…), adds **Reveal/Hide**, **GM real view** and **Project to scene** controls cube by cube, and opens the **interactive 3×3×3 cube diagram** by default showing secret cell states, grating orientation, supply crates and active groups live in all 6 directions.
+
 ## 2.0.6
 
 - **ES ·** Sellada la pared de rejilla en `celia` (respirador): eliminada la vista de caverna/maquinaria exterior para que las 16 salas del Tambor sean cubículos 100 % herméticos (sin visión del exterior).

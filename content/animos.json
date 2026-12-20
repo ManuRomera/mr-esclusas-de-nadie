@@ -1,0 +1,83 @@
+{
+ "iria": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/iria-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/iria-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/iria-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/iria-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/iria-investigacion.webp"
+  }
+ },
+ "dario": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/dario-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/dario-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/dario-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/dario-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/dario-investigacion.webp"
+  }
+ },
+ "celia": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/celia-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/celia-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/celia-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/celia-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/celia-investigacion.webp"
+  }
+ },
+ "bruno": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/bruno-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/bruno-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/bruno-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/bruno-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/bruno-investigacion.webp"
+  }
+ },
+ "tomi": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/tomi-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/tomi-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/tomi-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/tomi-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/tomi-investigacion.webp"
+  }
+ },
+ "ventura": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/ventura-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/ventura-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/ventura-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/ventura-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/ventura-investigacion.webp"
+  }
+ },
+ "nadia": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/nadia-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/nadia-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/nadia-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/nadia-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/nadia-investigacion.webp"
+  }
+ },
+ "ocho": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/ocho-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/ocho-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/ocho-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/ocho-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/ocho-investigacion.webp"
+  }
+ },
+ "marcos": {
+  "moods": {
+   "asustado": "modules/mr-esclusas-de-nadie/assets/actores/animos/marcos-asustado.webp",
+   "caido": "modules/mr-esclusas-de-nadie/assets/actores/animos/marcos-caido.webp",
+   "combate": "modules/mr-esclusas-de-nadie/assets/actores/animos/marcos-combate.webp",
+   "herido": "modules/mr-esclusas-de-nadie/assets/actores/animos/marcos-herido.webp",
+   "investigacion": "modules/mr-esclusas-de-nadie/assets/actores/animos/marcos-investigacion.webp"
+  }
+ }
+}

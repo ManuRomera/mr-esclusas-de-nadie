@@ -75,6 +75,24 @@ ACTOR_ID = {a[0]: fid(f"actor:{a[0]}") for a in PJS + PNJS}
 BIO = {}  # slug -> {lang: html}: la hoja (jugables) o su página de «Quién es quién» (PNJ)
 
 
+def animos(slug):
+    """Variantes de ánimo (tools/animos.py) que ya existen en assets/actores/animos/: {ánimo: ruta} para mr-direccion.moods."""
+    d = R / "assets" / "actores" / "animos"
+    if not d.exists(): return {}
+    out = {}
+    for p in sorted(d.glob(f"{slug}-*.webp")):
+        animo = p.stem[len(slug) + 1:]
+        out[animo] = A(f"actores/animos/{p.name}")
+    return out
+
+
+def actor_flags(slug):
+    f = {MOD: {"slug": slug}}
+    m = animos(slug)
+    if m: f["mr-direccion"] = {"moods": m}
+    return f
+
+
 def token(slug, nombre, disp):
     return {"name": nombre, "displayName": 30, "actorLink": True, "disposition": disp,
             "texture": {"src": A(f"actores/figuras/{slug}.webp"), "scaleX": 1, "scaleY": 1, "fit": "contain"},
@@ -99,7 +117,7 @@ def personaje(p, lang):
                                                  "resolve": {"value": 0, "min": 0, "max": 15, "label": "Resolve"}, "stressdesc": {"value": ""}}},
             "prototypeToken": token(slug, nombre.split()[0], 1),
             "items": [habilidad(h, slug, lang) for h in habs], "effects": [], "folder": FOLD[carpeta], "sort": 0,
-            "ownership": {"default": 0}, "flags": {MOD: {"slug": slug}}}
+            "ownership": {"default": 0}, "flags": actor_flags(slug)}
 
 
 def pnj(a, lang):
@@ -112,7 +130,7 @@ def pnj(a, lang):
                        "stats": {"combat": stat(comb), "instinct": stat(inst),
                                  "armor": {"value": arm, "mod": 0, "min": 0, "max": 99, "damageReduction": 0, "cover": "none", "enabled": arm > 0}}},
             "prototypeToken": token(slug, nombre.split(",")[0], -1 if carpeta == "compania" else 0),
-            "items": [], "effects": [], "folder": FOLD[carpeta], "sort": 0, "ownership": {"default": 0}, "flags": {MOD: {"slug": slug}}}
+            "items": [], "effects": [], "folder": FOLD[carpeta], "sort": 0, "ownership": {"default": 0}, "flags": actor_flags(slug)}
 
 
 # ---------------------------------------------------------------- diarios (content/diarios-LANG.md -> HTML)
@@ -410,6 +428,7 @@ def main():
     (R / "_data").mkdir(exist_ok=True)
     json.dump(advs, open(R / "_data" / "aventura.json", "w"), ensure_ascii=False)
     json.dump({e[0]: PRIMER[e[1]] for e in ESC if e[1] in PRIMER}, open(R / "content" / "primer-plano-escenas.json", "w"), indent=1)
+    json.dump({slug: {"moods": animos(slug)} for slug in ACTOR_ID if animos(slug)}, open(R / "content" / "animos.json", "w"), ensure_ascii=False, indent=1)
     a = advs[0]
     print(f"{len(advs)} aventuras · cada una: {len(a['actors'])} actores, {len(a['scenes'])} escenas, {len(a['journal'])} diarios "
           f"({sum(len(j['pages']) for j in a['journal'])} páginas), {sum(len(p['sounds']) for p in a['playlists'])} sonidos")
