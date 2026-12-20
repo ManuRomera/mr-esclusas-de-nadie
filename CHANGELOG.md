@@ -1,5 +1,10 @@
 # Cambios · Changelog
 
+## 2.0.6
+
+- **ES ·** Sellada la pared de rejilla en `celia` (respirador): eliminada la vista de caverna/maquinaria exterior para que las 16 salas del Tambor sean cubículos 100 % herméticos (sin visión del exterior).
+- **EN ·** Sealed the grating wall in `celia` (respirator): removed the exterior cavern/machinery view so all 16 Drum rooms are 100% sealed cubes with no view outside.
+
 ## 2.0.5
 
 - **ES ·** **Ilustraciones de escenas y salas del Tambor rehechas (fieles al texto):** regeneradas 10 salas del Tambor (`asientos`, `iria`, `dario`, `bruno`, `ocho`, `expediente`, `tecnico`, `celia`, `arnau`, `antesala`) rompiendo la plantilla frontal de 3 escotillas para que cada puerta muestre exactamente lo que ven los personajes al entrar (9 asientos 3×3 con placa y escotillas soldadas, escotilla `LAGO` cerrándose con la mano, dos mirillas y pistola encintada centrada, panel con 3 interruptores + `41.300` + letra `C`, banda horizontal mecánica de prensa hidráulica sin garras, sala seca con consola de 3 CRT y pantalla del muelle, técnico en mono gris con acreditación y rayas de uñas, rejilla con dos anclajes y respirador en medio, soldador sin manta con cuaderno verde y flechas de tiza/`MIENTE`, luz blanca entrando por las juntas del techo). Retocadas `12-control` (abogada Quirós en la pantalla central y pantalla del rincón con lanzadera y `04:00`) y `14-muelle` (remolcador de servicio pequeño y feo con luz parpadeando). Actualizadas las escenas `20-tambor-1` y `21-tambor-2`, ambos PDF y el paquete del módulo.
