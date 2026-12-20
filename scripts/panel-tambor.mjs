@@ -158,6 +158,7 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
       ver: (_ev, el) => abrirVisor(el.closest("[data-sala]").dataset.sala, { real: false }),
       verReal: (_ev, el) => abrirVisor(el.closest("[data-sala]").dataset.sala, { real: true }),
       verCelda: (_ev, el) => abrirVisor(el.dataset.sala, { real: true }),
+      irGrupo: (_ev, el) => this.enfocarGrupo(el.dataset.sala),
       coger: PanelTambor.#coger,
       comio: PanelTambor.#comio,
       quitar: PanelTambor.#quitar,
@@ -171,6 +172,14 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     const ahora = giranEn(e.pulso + 1).map(planta).join(", ");
     const libres = game.actors.filter((a) => !(a.id in e.pos)).sort((a, b) => (b.hasPlayerOwner - a.hasPlayerOwner) || a.name.localeCompare(b.name));
     const nGrupos = Object.keys(g).length;
+    const pct = Math.min(100, Math.round((reloj.acumulado / Math.max(1, periodo())) * 100));
+    const resumenGrupos = Object.entries(g).map(([sid, gente]) => {
+      const m = meta[sid], [[, , z]] = tb.donde(sid), clase = claseSala(e, sid);
+      return `<button type="button" class="mre-grupo-pill ${clase}" data-action="irGrupo" data-sala="${sid}" style="--gc:${m.color}" data-tooltip="${esc(t("IrGrupoTip"))}">
+        <span class="mre-grupo-insignia" style="background:${m.color}">${m.letra}</span>
+        <span class="mre-pill-txt"><strong>${esc(nombreSala(sid))}</strong><small>${planta(z)} · ${gente.length}</small></span>
+      </button>`;
+    }).join("");
     return `
       <div class="mre-tambor-reloj ${reloj.avisado ? "avisado" : ""}">
         <span class="pulso">${t("Pulso", { n: e.pulso })}</span>
@@ -179,12 +188,14 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
         <button type="button" data-action="reloj"><i class="fa-solid ${e.enMarcha ? "fa-pause" : "fa-play"}"></i> ${t(e.enMarcha ? "Parar" : "Arrancar")}</button>
         <button type="button" data-action="latir" data-tooltip="${t("LatirTip")}"><i class="fa-solid fa-forward-step"></i> ${t("Latir")}</button>
         <button type="button" data-action="reiniciar" data-tooltip="${t("ReiniciarTip")}"><i class="fa-solid fa-rotate-left"></i></button>
+        <div class="mre-reloj-barra"><i data-barra style="width:${pct}%"></i></div>
       </div>
       ${reloj.avisado ? `<p class="mre-tambor-aviso">${t("Aviso")}</p>` : ""}
       ${piezas().map((p) => `<p class="mre-tambor-aviso"><i class="fa-solid fa-puzzle-piece"></i> ${p}</p>`).join("")}
       <p class="mre-tambor-pista"><i class="fa-solid fa-temperature-high"></i> ${t("Caliente", { lista: ahora })}</p>
-      <details data-memoria="mapa" ${this.abierto("mapa", true) ? "open" : ""}>
-        <summary>${t("Mapa")} ${nGrupos > 1 ? `<span class="mre-badge-grupos">${t("GruposActivos", { n: nGrupos })}</span>` : ""}</summary>
+      ${nGrupos ? `<nav class="mre-grupos-resumen">${resumenGrupos}</nav>` : ""}
+      <details class="mre-mapa-wrap" data-memoria="mapa" ${this.abierto("mapa", true) ? "open" : ""}>
+        <summary><i class="fa-solid fa-cubes"></i> ${t("Mapa")} ${nGrupos > 1 ? `<span class="mre-badge-grupos">${t("GruposActivos", { n: nGrupos })}</span>` : ""}</summary>
         ${this.mapa(e, tb, g, meta)}
       </details>
       ${Object.entries(g).map(([sala, gente]) => this.grupo(e, tb, sala, gente, meta[sala])).join("") || `<p class="mre-tambor-nadie">${t("Nadie")}</p>`}
@@ -209,7 +220,21 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
     const resto = Math.max(0, periodo() - reloj.acumulado), s = Math.ceil(resto / 1000);
     return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` + (game.paused && estado().enMarcha ? ` · ${t("EnPausa")}` : "");
   }
-  marcarReloj() { const el = this.element.querySelector("[data-cuenta]"); if (el) el.textContent = this.cuenta(); }
+  marcarReloj() {
+    const el = this.element.querySelector("[data-cuenta]");
+    if (el) el.textContent = this.cuenta();
+    const barra = this.element.querySelector("[data-barra]");
+    if (barra) barra.style.width = `${Math.min(100, Math.round((reloj.acumulado / Math.max(1, periodo())) * 100))}%`;
+  }
+
+  enfocarGrupo(sala) {
+    const card = this.element.querySelector(`section.mre-tambor-grupo[data-sala="${sala}"]`);
+    if (!card) return;
+    card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    card.classList.remove("pulsa");
+    void card.offsetWidth;
+    card.classList.add("pulsa");
+  }
 
   grupo(e, tb, sala, gente, m) {
     const [[, , z]] = tb.donde(sala), caja = viveresAqui(e, tb, sala), vista = e.asomo[sala], est = estadoDe(e, sala);
@@ -238,9 +263,10 @@ class PanelTambor extends ConMemoria(foundry.applications.api.ApplicationV2) {
         <select data-colocar="${a}" data-tooltip="${t("ColocarTip")}">${opciones}</select>
         <button type="button" data-action="quitar" data-actor="${a}" data-tooltip="${t("QuitarTip")}"><i class="fa-solid fa-xmark"></i></button></li>`).join("")}</ul>
       <div class="puertas">${PUERTAS.map((p) => {
-        const [dest] = tb.cruzar(sala, p), letra = LETRA[`${sala}>${dest}`];
-        const avisoTrampa = esTrampa(dest) ? ` <i class="fa-solid fa-triangle-exclamation mre-ico-trampa" data-tooltip="${esc(etiquetaClaseSala(e, dest))}"></i>` : "";
-        return `<div class="puerta ${vista?.puerta === p ? "vista" : ""}"><span>${t(`Puerta.${p}`)}${letra ? ` <b class="letra">${letra}</b>` : ""}${avisoTrampa}</span>
+        const [dest, ent] = tb.cruzar(sala, p), letra = LETRA[`${sala}>${dest}`];
+        const avisoTrampa = ent && esTrampa(dest) ? ` <i class="fa-solid fa-triangle-exclamation mre-ico-trampa" data-tooltip="${esc(etiquetaClaseSala(e, dest))}"></i>` : "";
+        const ext = !ent ? ` <b class="mre-dest-ext" data-tooltip="${esc(t(`Destino.${dest}`))}">${esc(t(`DestinoCorto.${dest}`))}</b>` : "";
+        return `<div class="puerta ${vista?.puerta === p ? "vista" : ""} ${!ent ? "externa" : ""}"><span>${t(`Puerta.${p}`)}${letra ? ` <b class="letra">${letra}</b>` : ""}${ext}${avisoTrampa}</span>
           <button type="button" data-action="asomarse" data-puerta="${p}" data-tooltip="${t("AsomarseTip")}"><i class="fa-solid fa-eye"></i></button>
           <button type="button" data-action="cruzar" data-puerta="${p}" data-tooltip="${t("CruzarTip")}"><i class="fa-solid fa-door-open"></i></button></div>`;
       }).join("")}</div>

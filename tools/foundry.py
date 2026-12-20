@@ -381,8 +381,15 @@ def direccion(lang):
              ("ocho", L("La caja negra está en Ocho", "The black box is in Ocho")),
              ("elena", L("Lo que dijo Elena", "What Elena said")),
              ("juez", L("El lunes, el juez está comprado", "On Monday, the judge is bought"))]
+    moods = [
+        {"id": "asustado", "label": "Asustado" if es else "Scared", "icon": "face-grimace"},
+        {"id": "combate", "label": "Combate" if es else "Combat", "icon": "hand-fist"},
+        {"id": "investigacion", "label": "Investigación" if es else "Investigation", "icon": "magnifying-glass"},
+        {"id": "herido", "label": "Herido" if es else "Wounded", "icon": "droplet"},
+        {"id": "caido", "label": "Caído" if es else "Downed", "icon": "bed-pulse"},
+    ]
     pack = {"schema": 1, "id": MOD, "title": TITULO[lang], "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "MR-",
-            "settings": {"fade": 3.5,
+            "settings": {"fade": 3.5, "moods": moods,
                          "motifs": [{"id": i, "label": l[lang], "icon": c, "music": ref(f"motivo-{i}")} for i, l, c in motivos],
                          "effects": [cue("sfx-trinquete"), cue("sfx-interfono"), cue("sfx-latido")],
                          "markers": {"clocks": [

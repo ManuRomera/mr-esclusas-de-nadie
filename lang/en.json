@@ -142,7 +142,15 @@
         "trampa-revelada": "Trap · revealed",
         "trampa-activa": "Trap · ACTIVE"
       },
-      "LeyendaMapa": "↑→↓← grating orientation (north up) · dashed border: hidden trap (players see an empty cube) · A/B/C badges: groups · click any cell to inspect its real room.",
+      "LeyendaMapa": "↑→↓← grating (north up) · stripes: hidden trap (players see empty cube) · A/B/C: groups · click cell to inspect.",
+      "IrGrupoTip": "Jump to this group's card",
+      "DestinoCorto": {
+        "FOSO": "PIT",
+        "CARCASA": "WALL",
+        "SUMIDERO": "SUMP",
+        "SELLADA": "WELD",
+        "CONTROL": "CTRL"
+      },
       "Estado": {
         "letargo": "Lethargy: red light and sweep",
         "luz": "White light",

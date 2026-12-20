@@ -2,11 +2,38 @@
  "schema": 1,
  "id": "mr-esclusas-de-nadie",
  "title": "MR- Esclusas de nadie",
- "version": "2.1.0",
+ "version": "2.1.1",
  "author": "Manuel Romera Chinchilla",
  "license": "MR-",
  "settings": {
   "fade": 3.5,
+  "moods": [
+   {
+    "id": "asustado",
+    "label": "Asustado",
+    "icon": "face-grimace"
+   },
+   {
+    "id": "combate",
+    "label": "Combate",
+    "icon": "hand-fist"
+   },
+   {
+    "id": "investigacion",
+    "label": "Investigación",
+    "icon": "magnifying-glass"
+   },
+   {
+    "id": "herido",
+    "label": "Herido",
+    "icon": "droplet"
+   },
+   {
+    "id": "caido",
+    "label": "Caído",
+    "icon": "bed-pulse"
+   }
+  ],
   "motifs": [
    {
     "id": "tension",

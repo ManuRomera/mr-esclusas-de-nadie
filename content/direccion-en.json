@@ -2,11 +2,38 @@
  "schema": 1,
  "id": "mr-esclusas-de-nadie",
  "title": "MR- Nobody's Airlocks",
- "version": "2.1.0",
+ "version": "2.1.1",
  "author": "Manuel Romera Chinchilla",
  "license": "MR-",
  "settings": {
   "fade": 3.5,
+  "moods": [
+   {
+    "id": "asustado",
+    "label": "Scared",
+    "icon": "face-grimace"
+   },
+   {
+    "id": "combate",
+    "label": "Combat",
+    "icon": "hand-fist"
+   },
+   {
+    "id": "investigacion",
+    "label": "Investigation",
+    "icon": "magnifying-glass"
+   },
+   {
+    "id": "herido",
+    "label": "Wounded",
+    "icon": "droplet"
+   },
+   {
+    "id": "caido",
+    "label": "Downed",
+    "icon": "bed-pulse"
+   }
+  ],
   "motifs": [
    {
     "id": "tension",

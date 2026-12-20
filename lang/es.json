@@ -142,7 +142,15 @@
         "trampa-revelada": "Trampa · revelada",
         "trampa-activa": "Trampa · ACTIVA"
       },
-      "LeyendaMapa": "↑→↓← orientación de la rejilla (norte arriba) · borde discontinuo: trampa oculta (los jugadores ven sala vacía) · letras A/B/C: grupos · clic en una celda para ver su contenido real.",
+      "LeyendaMapa": "↑→↓← rejilla (norte arriba) · franjas: trampa oculta (el jugador ve sala vacía) · A/B/C: grupos · clic en celda para inspeccionar.",
+      "IrGrupoTip": "Ir al panel de este grupo",
+      "DestinoCorto": {
+        "FOSO": "FOSO",
+        "CARCASA": "MURO",
+        "SUMIDERO": "POZO",
+        "SELLADA": "SELL.",
+        "CONTROL": "CTRL"
+      },
       "Estado": {
         "letargo": "Letargo: luz roja y barrido",
         "luz": "Luz blanca",

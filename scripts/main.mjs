@@ -78,7 +78,8 @@ async function primerosPlanos() {
   }
 }
 
-/** Sincroniza las variantes de ánimo (content/animos.json) en los actores ya importados de mundos anteriores. */
+/** Sincroniza las variantes de ánimo (content/animos.json) en los actores ya importados
+ *  y asegura que el ánimo «caido» esté disponible en la configuración de mundo de MR- Dirección. */
 async function sincronizarAnimos() {
   let mapa;
   try { mapa = await (await fetch(`modules/${ID}/content/animos.json`)).json(); } catch { return; }
@@ -90,6 +91,15 @@ async function sincronizarAnimos() {
       await actor.update({ "flags.mr-direccion.moods": datos.moods });
     }
   }
+  const dir = game.modules.get("mr-direccion");
+  if (!dir?.active) return;
+  try {
+    const global = foundry.utils.deepClone(game.settings.get("mr-direccion", "global") ?? {});
+    if (Array.isArray(global.moods) && !global.moods.some((m) => m?.id === "caido")) {
+      global.moods.push({ id: "caido", label: lang() === "es" ? "Caído" : "Downed", icon: "bed-pulse" });
+      await game.settings.set("mr-direccion", "global", global);
+    }
+  } catch (e) { console.warn(`${ID} | no se pudo actualizar moods en mr-direccion:`, e); }
 }
 
 /** Portada del mundo: si no tiene fondo ni descripción, pone los del módulo. Nunca pisa lo que haya. */

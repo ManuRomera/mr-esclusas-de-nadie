@@ -1,5 +1,12 @@
 # Cambios · Changelog
 
+## 2.1.1
+
+- **ES ·** **Ánimo `caido` configurado en `MR- Dirección`:** añadido `settings.moods` (incluyendo `caido` / `bed-pulse`) en `content/direccion-es.json` y `content/direccion-en.json`, y migración automática en `scripts/main.mjs` para añadir `caido` al ajuste global `mr-direccion.global.moods` en mundos ya creados.
+- **ES ·** **Mejora gráfica del Panel del Tambor y control de grupos separados:** barra de progreso LED en el reloj de pulsos, tira de navegación rápida por grupo (`A`, `B`, `C`…) con salto suave y resaltado, franjas de peligro diagonales para trampas ocultas en el mapa 3×3×3, pulso luminoso en trampas activas y etiquetas cortas en puertas exteriores (`FOSO`, `CTRL`, `SELL.`, `POZO`, `MURO`).
+- **EN ·** **`caido` (Downed) mood wired into `MR- Dirección`:** declared `settings.moods` (including `caido` / `bed-pulse`) in `content/direccion-es.json` and `content/direccion-en.json`, plus auto-migration in `scripts/main.mjs` to append `caido` into `mr-direccion.global.moods` on existing worlds.
+- **EN ·** **Drum panel and split-group visual upgrade:** LED countdown progress bar on the pulse clock, clickable group summary strip (`A`, `B`, `C`…) with smooth jump-and-highlight, diagonal hazard stripes for hidden traps on the 3×3×3 map, pulsing glow on active traps and short tags on exterior doors (`PIT`, `CTRL`, `WELD`, `SUMP`, `WALL`).
+
 ## 2.1.0
 
 - **ES ·** **Ánimos en los tokens (`MR- Dirección`):** 45 variantes nuevas (`tools/animos.py`) para los 4 pregenerados y 5 espejos/PNJ clave (`iria`, `dario`, `celia`, `bruno`, `marcos`, `nadia`, `ocho`, `tomi`, `ventura`): `asustado`, `combate`, `investigacion`, `herido` y el nuevo ánimo **`caido`** (inconsciente/tendido en el suelo). Integradas en `flags.mr-direccion.moods` y en `content/animos.json`, con sincronización automática para mundos ya importados.
