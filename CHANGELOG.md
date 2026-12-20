@@ -1,5 +1,12 @@
 # Cambios · Changelog
 
+## 2.1.2
+
+- **ES ·** **Efectos de escena a pantalla completa (`scripts/escena-fx.mjs`) y `Auto-escena`:** al cruzar una escotilla, encender/apagar la luz, revelar una trampa o activarla desde el Panel del Tambor, la **escena principal de Foundry** cambia automáticamente (con fundido a negro y sonido de volante/escotilla, fogonazo fluorescente al encender la luz, barrido rojo de 11 s en letargo, sacudida en cada pulso y animación + sonido a pantalla completa al disparar cada trampa) sincronizado para todos los clientes por socket (`socket: true`).
+- **ES ·** **Panel del Tambor rediseñado sin solapes:** eliminado el ancho fijo de `1.9rem` que chafaba los botones, corregido el icono `fa-clapperboard`, celdas cuadradas de 60 px en el mapa 3×3×3 con filas superior/central/inferior limpias y botón `Escena` + etiqueta `LIVE` para cambiar la escena principal entre grupos separados con un clic.
+- **EN ·** **Full-screen scene FX (`scripts/escena-fx.mjs`) and `Auto-scene`:** moving through a hatch, toggling lights, revealing or triggering a trap from the Drum Panel now automatically updates the **main Foundry scene** (fade-to-black + wheel/hatch audio, fluorescent flicker-on flash, 11 s red sweep in lethargy, pulse shake, and full-screen visual + audio trap sequences) synced to all clients via socket (`socket: true`).
+- **EN ·** **Drum Panel layout fixed with zero overlap:** removed the fixed `1.9rem` button width that squashed toolbar buttons, replaced missing icon with `fa-clapperboard`, enlarged 3×3×3 map cells to crisp 60 px tiles with clean top/middle/bottom rows, and added `LIVE` indicator + `Scene` button to switch the main canvas between split groups in one click.
+
 ## 2.1.1
 
 - **ES ·** **Ánimo `caido` configurado en `MR- Dirección`:** añadido `settings.moods` (incluyendo `caido` / `bed-pulse`) en `content/direccion-es.json` y `content/direccion-en.json`, y migración automática en `scripts/main.mjs` para añadir `caido` al ajuste global `mr-direccion.global.moods` en mundos ya creados.

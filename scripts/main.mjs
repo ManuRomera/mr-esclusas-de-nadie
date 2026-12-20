@@ -3,6 +3,7 @@
 import { registrarPrimerPlano, elevacionPies } from "./primer-plano.mjs";
 import { registrarTambor, abrirPanel, latir, estado } from "./panel-tambor.mjs";
 import { registrarVisor, abrirVisor } from "./visor-tambor.mjs";
+import { registrarFx } from "./escena-fx.mjs";
 
 const ID = "mr-esclusas-de-nadie";
 const PACK = `${ID}.aventura`;
@@ -11,7 +12,7 @@ const lang = () => (game.i18n.lang?.startsWith("es") ? "es" : "en");
 
 Hooks.once("init", () => {
   registrarPrimerPlano();
-  registrarTambor(); registrarVisor();
+  registrarTambor(); registrarVisor(); registrarFx();
   game.settings.register(ID, "piel", {
     name: "MRE.Ajustes.piel.Name", hint: "MRE.Ajustes.piel.Hint", scope: "client", config: true, type: Boolean, default: true,
     onChange: (v) => document.body.classList.toggle("mre-piel-on", v)

@@ -1,6 +1,8 @@
 /* MR- Esclusas de nadie
    1) Diarios: recuadros (narrative, notable) y letra del módulo.
    2) Piel «acero, luz de sodio y piloto rojo» para fichas, tarjetas de tirada y diálogos de mosh (ajuste de cliente «piel»), clara u oscura.
+   3) Panel del Tambor (Guardián) con diagrama 3×3×3 limpio y controles sin solapes.
+   4) Efectos visuales de escena a pantalla completa (#mre-canvas-fx).
    Nunca se toca la fuente de los iconos de la cabecera (cerrar, menú). */
 @font-face { font-family: "MRE Mono"; src: url("../assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-display: swap; }
 
@@ -20,7 +22,7 @@
   --mre-sodio: #e39a3b;
   --mre-piloto: #ff4b3e;
   --mre-acero: #0e1214;
-  --mre-linea: rgba(227, 154, 59, .25);
+  --mre-linea: rgba(227, 154, 59, .24);
 }
 
 /* ---------- diarios del módulo ---------- */
@@ -62,7 +64,6 @@ body.mre-piel-on .mre-piel.macro-popup-dialog .window-content {
 }
 body.mre-piel-on .mre-piel button:not(.header-control):hover { box-shadow: 0 0 6px color-mix(in oklab, var(--mre-sodio), transparent 40%); }
 
-/* tarjetas del chat */
 body.mre-piel-on .chat-message.mre-piel {
   border-left: 4px solid var(--mre-sodio);
   background-image: linear-gradient(180deg, color-mix(in oklab, var(--mre-papel), transparent 30%), color-mix(in oklab, var(--mre-papel-2), transparent 30%));
@@ -70,102 +71,152 @@ body.mre-piel-on .chat-message.mre-piel {
 body.mre-piel-on .chat-message.mre-piel .dice-total { border-color: var(--mre-sodio); }
 
 /* ---------- panel del Tambor (Guardián) ---------- */
-.mre-tambor .window-content { padding: .6rem .7rem; gap: .5rem; overflow-y: auto; display: block; font-size: var(--font-size-13, 13px); }
-.mre-tambor button { width: auto; flex: none; line-height: 1.6; padding: 0 .5em; }
-.mre-tambor-reloj { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; padding: .5rem .6rem .65rem; border: 1px solid var(--mre-linea); border-left: 4px solid var(--mre-sodio);
-  background: linear-gradient(180deg, color-mix(in oklab, var(--mre-acero), transparent 78%), color-mix(in oklab, var(--mre-papel-2), transparent 65%)); border-radius: 4px; overflow: hidden; }
-.mre-tambor-reloj.avisado { border-left-color: var(--mre-piloto); box-shadow: 0 0 12px color-mix(in oklab, var(--mre-piloto), transparent 65%); }
-.mre-tambor-reloj .pulso { font-family: "MRE Mono", monospace; font-size: 1.12em; letter-spacing: .04em; }
-.mre-tambor-reloj .cuenta { font-family: "MRE Mono", monospace; font-size: 1.38em; color: var(--mre-sodio); min-width: 3.3em; text-shadow: 0 0 8px color-mix(in oklab, var(--mre-sodio), transparent 60%); }
-.mre-tambor-reloj.avisado .cuenta { color: var(--mre-piloto); text-shadow: 0 0 10px color-mix(in oklab, var(--mre-piloto), transparent 45%); }
-.mre-tambor-reloj .proximo { flex: 1; opacity: .85; font-size: .92em; }
-.mre-tambor-aviso { margin: .4rem 0; padding: .3rem .5rem; border-left: 4px solid var(--mre-piloto); color: var(--mre-piloto); }
-.mre-tambor-pista, .mre-tambor-leyenda, .mre-tambor-nadie { margin: .4rem 0; opacity: .8; font-size: .9em; }
-.mre-reloj-barra { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: color-mix(in oklab, var(--mre-acero), transparent 45%); }
+.mre-tambor .window-content { padding: .7rem .8rem; overflow-y: auto; display: block; font-size: var(--font-size-13, 13px); }
+
+/* Botones unificados — nunca se chafan ni fuerzan anchos fijos */
+.mre-tambor button.mre-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .32rem;
+  width: auto; min-width: 0; height: 2rem; min-height: 2rem; padding: 0 .6rem;
+  margin: 0; flex: 0 0 auto; white-space: nowrap; line-height: 1;
+  font-size: .86em; border: 1px solid var(--mre-linea); border-radius: 4px;
+  background: color-mix(in oklab, var(--mre-acero), transparent 45%); color: inherit; cursor: pointer;
+}
+.mre-tambor button.mre-btn:hover { border-color: var(--mre-sodio); background: color-mix(in oklab, var(--mre-sodio), transparent 80%); }
+.mre-tambor button.mre-btn-ico { width: 2rem; padding: 0; }
+.mre-tambor button.mre-btn.activo-auto { background: color-mix(in oklab, #4e9a51, transparent 62%); border-color: #67c26f; color: #fff; }
+.mre-tambor button.mre-btn.activo-letargo { background: color-mix(in oklab, var(--mre-piloto), transparent 35%); border-color: var(--mre-piloto); color: #fff; }
+.mre-tambor button.mre-btn.activo-luz { background: color-mix(in oklab, #e8e4d0, transparent 22%); border-color: #fff; color: #14171a; font-weight: bold; }
+.mre-tambor button.mre-btn.activo-trampa { background: var(--mre-piloto); border-color: #ff8a80; color: #fff; font-weight: bold; }
+.mre-tambor button.mre-btn.activo-rev { background: var(--mre-sodio); border-color: var(--mre-sodio); color: #111; font-weight: bold; }
+.mre-tambor button.mre-btn-escena { border-color: color-mix(in oklab, var(--mre-sodio), transparent 35%); color: var(--mre-sodio); }
+.mre-tambor button.mre-btn-caja { border-color: var(--mre-sodio); background: color-mix(in oklab, var(--mre-sodio), transparent 78%); }
+
+/* Reloj */
+.mre-tambor-reloj {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .65rem;
+  padding: .55rem .65rem .72rem; border: 1px solid var(--mre-linea); border-left: 4px solid var(--mre-sodio);
+  background: linear-gradient(180deg, color-mix(in oklab, var(--mre-acero), transparent 70%), color-mix(in oklab, var(--mre-papel-2), transparent 65%));
+  border-radius: 5px; overflow: hidden;
+}
+.mre-tambor-reloj.avisado { border-left-color: var(--mre-piloto); box-shadow: 0 0 12px color-mix(in oklab, var(--mre-piloto), transparent 60%); }
+.mre-tambor-reloj .pulso { font-family: "MRE Mono", monospace; font-size: 1.12em; }
+.mre-tambor-reloj .cuenta { font-family: "MRE Mono", monospace; font-size: 1.4em; color: var(--mre-sodio); min-width: 3.1em; }
+.mre-tambor-reloj.avisado .cuenta { color: var(--mre-piloto); }
+.mre-tambor-reloj .proximo { flex: 1 1 8rem; opacity: .82; font-size: .92em; }
+.mre-reloj-botones { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; }
+.mre-reloj-barra { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: color-mix(in oklab, var(--mre-acero), transparent 40%); }
 .mre-reloj-barra i { display: block; height: 100%; background: linear-gradient(90deg, var(--mre-sodio), var(--mre-piloto)); transition: width .8s linear; }
-.mre-grupos-resumen { display: flex; flex-wrap: wrap; gap: .35rem; margin: .45rem 0; }
-.mre-grupo-pill { display: inline-flex; align-items: center; gap: .4rem; padding: .22rem .55rem .22rem .25rem; border: 1px solid color-mix(in oklab, var(--gc), transparent 40%);
-  border-left: 3px solid var(--gc); border-radius: 999px; background: color-mix(in oklab, var(--mre-acero), transparent 60%); color: inherit; cursor: pointer; transition: transform .12s ease, background .15s ease; }
-.mre-grupo-pill:hover { transform: translateY(-1px); background: color-mix(in oklab, var(--gc), transparent 80%); }
-.mre-grupo-pill .mre-pill-txt { display: inline-flex; flex-direction: column; text-align: left; line-height: 1.05; font-size: .82em; }
-.mre-grupo-pill .mre-pill-txt small { opacity: .72; font-size: .85em; }
-.mre-mapa-wrap { border: 1px solid var(--mre-linea); border-radius: 4px; padding: .35rem .5rem; background: color-mix(in oklab, var(--mre-acero), transparent 82%); margin: .4rem 0; }
-.mre-mapa-wrap > summary { cursor: pointer; font-family: "MRE Mono", monospace; font-size: .95em; padding: .1rem 0; user-select: none; }
-.mre-tambor-grupo { margin: .6rem 0; padding: .45rem .55rem; border: 1px solid var(--mre-linea); border-top: 3px solid var(--mre-piloto); border-radius: 4px;
-  background: color-mix(in oklab, var(--mre-papel), transparent 60%); }
+
+.mre-tambor-aviso { margin: .45rem 0; padding: .35rem .6rem; border-left: 4px solid var(--mre-piloto); color: var(--mre-piloto); background: color-mix(in oklab, var(--mre-piloto), transparent 90%); border-radius: 0 3px 3px 0; }
+.mre-tambor-pista, .mre-tambor-leyenda, .mre-tambor-nadie { margin: .4rem 0; opacity: .82; font-size: .9em; }
+
+/* Tira de navegación rápida por grupo */
+.mre-grupos-resumen { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; }
+.mre-grupo-pill {
+  display: inline-flex; align-items: center; gap: .45rem; width: auto; height: auto; min-height: 2.35rem;
+  padding: .25rem .7rem .25rem .3rem; border: 1px solid color-mix(in oklab, var(--gc), transparent 40%);
+  border-left: 3px solid var(--gc); border-radius: 999px;
+  background: color-mix(in oklab, var(--mre-acero), transparent 55%); color: inherit; cursor: pointer;
+}
+.mre-grupo-pill.en-escena { box-shadow: 0 0 0 1px var(--gc); }
+.mre-grupo-pill .mre-pill-txt { display: inline-flex; flex-direction: column; text-align: left; line-height: 1.15; font-size: .85em; }
+.mre-grupo-pill .mre-pill-txt small { opacity: .72; font-size: .86em; }
+.mre-grupo-insignia { display: inline-flex; align-items: center; justify-content: center; width: 1.55em; height: 1.55em; border-radius: 50%; color: #111; font: bold .85em "MRE Mono", monospace; flex: none; }
+.mre-live-pill { padding: .1rem .4rem; border-radius: 3px; background: var(--mre-piloto); color: #fff; font: bold .72em "MRE Mono", monospace; letter-spacing: .06em; }
+.mre-badge-grupos { margin-left: .4rem; padding: .05rem .5rem; border-radius: 999px; background: var(--mre-sodio); color: #111; font-size: .82em; font-weight: bold; }
+
+/* Diagrama 3×3×3 del cubo — celdas cuadradas limpias sin solapes */
+.mre-mapa-wrap { border: 1px solid var(--mre-linea); border-radius: 5px; padding: .45rem .6rem; background: color-mix(in oklab, var(--mre-acero), transparent 78%); margin: .5rem 0; }
+.mre-mapa-wrap > summary { cursor: pointer; font-family: "MRE Mono", monospace; font-size: .95em; padding: .15rem 0; user-select: none; }
+.mre-tambor-mapa { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin-top: .45rem; }
+.mre-planta h4 { margin: 0 0 .35rem; border: none; font-family: "MRE Mono", monospace; font-size: .92em; letter-spacing: .05em; color: var(--mre-sodio); }
+.mre-tambor-mapa .celdas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.mre-tambor-mapa button.celda {
+  display: flex; flex-direction: column; justify-content: space-between; align-items: stretch;
+  width: 100%; height: 60px; min-height: 60px; padding: 4px 5px; margin: 0;
+  border: 1px solid var(--mre-linea); border-radius: 4px; text-align: left; line-height: 1.1; overflow: hidden;
+  background: color-mix(in oklab, var(--mre-papel-2), transparent 22%); color: inherit; cursor: pointer;
+}
+.mre-tambor-mapa button.celda:hover { filter: brightness(1.18); border-color: var(--mre-sodio); }
+.mre-tambor-mapa button.celda.quieta { background: color-mix(in oklab, var(--mre-acero), transparent 48%); border-color: color-mix(in oklab, var(--mre-sodio), transparent 55%); }
+.mre-tambor-mapa button.celda.especial { background: color-mix(in oklab, var(--mre-sodio), transparent 80%); }
+.mre-tambor-mapa button.celda.trampa-oculta {
+  background: repeating-linear-gradient(-45deg, color-mix(in oklab, var(--mre-piloto), transparent 80%) 0 5px, color-mix(in oklab, var(--mre-sodio), transparent 86%) 5px 10px);
+  border-style: dashed; border-color: color-mix(in oklab, var(--mre-piloto), transparent 25%);
+}
+.mre-tambor-mapa button.celda.trampa-revelada { background: color-mix(in oklab, var(--mre-piloto), transparent 64%); border-color: var(--mre-piloto); }
+.mre-tambor-mapa button.celda.trampa-activa {
+  background: color-mix(in oklab, var(--mre-piloto), transparent 28%); border-color: #ff8a80; color: #fff;
+  box-shadow: 0 0 10px color-mix(in oklab, var(--mre-piloto), transparent 35%); animation: mre-piloto 1.4s ease-in-out infinite;
+}
+.mre-tambor-mapa button.celda.ocupada { border-width: 2px; border-color: var(--gc, var(--mre-sodio)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--gc, var(--mre-sodio)), transparent 40%); }
+.mre-tambor-mapa button.celda.en-escena { box-shadow: 0 0 0 2px var(--gc, var(--mre-sodio)); }
+.mre-tambor-mapa .c-top, .mre-tambor-mapa .c-bot { display: flex; align-items: center; justify-content: space-between; gap: 2px; }
+.mre-tambor-mapa .c-mid { flex: 1; display: flex; align-items: center; overflow: hidden; }
+.mre-tambor-mapa .id { font: .78em "MRE Mono", monospace; opacity: .9; }
+.mre-tambor-mapa .flecha { font-size: .82em; opacity: .8; }
+.mre-tambor-mapa .quien { font-size: .74em; font-weight: bold; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mre-tambor-mapa .mre-celda-grupo { display: inline-flex; align-items: center; justify-content: center; width: 1.35em; height: 1.35em; border-radius: 50%; color: #111; font: bold .76em "MRE Mono", monospace; flex: none; }
+.mre-tambor-mapa .c-icos { display: inline-flex; align-items: center; gap: 3px; font-size: .76em; }
+.mre-tambor-mapa .trampa-ico { color: var(--mre-piloto); }
+.mre-tambor-mapa button.celda.trampa-activa .trampa-ico { color: #fff; }
+.mre-tambor-mapa .box-ico { color: var(--mre-sodio); }
+
+/* Tarjeta de cada grupo */
+.mre-tambor-grupo {
+  margin: .65rem 0; padding: .55rem .65rem; border: 1px solid var(--mre-linea); border-top: 3px solid var(--mre-piloto);
+  border-radius: 5px; background: color-mix(in oklab, var(--mre-papel), transparent 62%);
+}
 .mre-tambor-grupo.pulsa { animation: mre-card-pulsa .9s ease; }
 @keyframes mre-card-pulsa { 0% { box-shadow: 0 0 0 3px var(--mre-sodio); } 100% { box-shadow: none; } }
-.mre-tambor-grupo header { display: flex; align-items: center; gap: .45rem; }
-.mre-tambor-grupo h3 { margin: 0; flex: 1; border: none; font-family: "MRE Mono", monospace; font-size: 1.08em; }
-.mre-grupo-insignia { display: inline-flex; align-items: center; justify-content: center; width: 1.45em; height: 1.45em; border-radius: 50%; color: #111; font: bold .85em "MRE Mono", monospace; flex: none; }
-.mre-badge-grupos { margin-left: .4rem; padding: 0 .45em; border-radius: 999px; background: var(--mre-sodio); color: #111; font-size: .82em; font-weight: bold; }
-.mre-sala-tipo { padding: .08em .45em; border-radius: 3px; font-size: .78em; font-weight: bold; border: 1px solid transparent; }
-.mre-sala-tipo.segura { background: color-mix(in oklab, #4e9a51, transparent 78%); border-color: color-mix(in oklab, #4e9a51, transparent 40%); }
-.mre-sala-tipo.especial { background: color-mix(in oklab, var(--mre-sodio), transparent 78%); border-color: color-mix(in oklab, var(--mre-sodio), transparent 40%); }
-.mre-sala-tipo.trampa-oculta { background: color-mix(in oklab, #8a6d3b, transparent 72%); border-color: #8a6d3b; }
-.mre-sala-tipo.trampa-revelada { background: color-mix(in oklab, var(--mre-piloto), transparent 78%); border-color: var(--mre-piloto); }
-.mre-sala-tipo.trampa-activa { background: var(--mre-piloto); color: #fff; border-color: var(--mre-piloto); }
-.mre-grupo-acciones { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem; margin: .35rem 0 .25rem; }
-.mre-tambor-grupo .planta { opacity: .7; font-size: .9em; }
-.mre-tambor-grupo .gente { list-style: none; margin: .3rem 0; padding: 0; }
-.mre-tambor-grupo .gente li { display: flex; align-items: center; gap: .4rem; padding: .1rem 0; }
-.mre-tambor-grupo .gente label { flex: 1; display: flex; align-items: center; gap: .3rem; }
-.mre-tambor-grupo .gente select { max-width: 11em; }
-.mre-tambor-grupo .hambre { font-size: .85em; opacity: .7; }
-.mre-tambor-grupo .hambre.mal { color: var(--mre-piloto); opacity: 1; }
-.mre-tambor-grupo .puertas { display: grid; grid-template-columns: repeat(3, 1fr); gap: .3rem; }
-.mre-tambor-grupo .puerta { display: flex; align-items: center; gap: .25rem; padding: .15rem .3rem; border: 1px solid var(--mre-linea); }
-.mre-tambor-grupo .puerta span { flex: 1; }
-.mre-tambor-grupo .puerta.vista { border-color: var(--mre-sodio); }
+.mre-tambor-grupo header { display: flex; align-items: center; gap: .5rem; margin-bottom: .4rem; }
+.mre-tambor-grupo h3 { margin: 0; flex: 1; border: none; font-family: "MRE Mono", monospace; font-size: 1.12em; }
+.mre-sala-tipo { padding: .12rem .5rem; border-radius: 3px; font-size: .78em; font-weight: bold; border: 1px solid transparent; white-space: nowrap; }
+.mre-sala-tipo.segura { background: color-mix(in oklab, #4e9a51, transparent 78%); border-color: color-mix(in oklab, #4e9a51, transparent 35%); }
+.mre-sala-tipo.especial { background: color-mix(in oklab, var(--mre-sodio), transparent 78%); border-color: color-mix(in oklab, var(--mre-sodio), transparent 35%); }
+.mre-sala-tipo.trampa-oculta { background: color-mix(in oklab, #8a6d3b, transparent 70%); border-color: #c07a1c; }
+.mre-sala-tipo.trampa-revelada { background: color-mix(in oklab, var(--mre-piloto), transparent 76%); border-color: var(--mre-piloto); }
+.mre-sala-tipo.trampa-activa { background: var(--mre-piloto); color: #fff; }
+.mre-tambor-grupo .planta { opacity: .72; font-size: .88em; white-space: nowrap; }
+
+.mre-grupo-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; padding: .35rem 0 .45rem; border-bottom: 1px solid color-mix(in oklab, var(--mre-linea), transparent 35%); margin-bottom: .45rem; }
+.mre-btn-grupo { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .28rem; }
+
+.mre-tambor-grupo .gente { list-style: none; margin: .25rem 0 .5rem; padding: 0; }
+.mre-tambor-grupo .gente li { display: flex; align-items: center; gap: .4rem; padding: .18rem 0; }
+.mre-tambor-grupo .gente label { flex: 1; display: flex; align-items: center; gap: .35rem; margin: 0; cursor: pointer; }
+.mre-tambor-grupo .gente select { max-width: 13em; height: 2rem; }
+.mre-tambor-grupo .hambre { font-size: .84em; opacity: .72; white-space: nowrap; }
+.mre-tambor-grupo .hambre.mal { color: var(--mre-piloto); opacity: 1; font-weight: bold; }
+
+.mre-tambor-grupo .puertas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; }
+.mre-tambor-grupo .puerta { display: flex; align-items: center; gap: .3rem; padding: .22rem .35rem; border: 1px solid var(--mre-linea); border-radius: 4px; background: color-mix(in oklab, var(--mre-papel-2), transparent 55%); }
+.mre-tambor-grupo .puerta.externa { background: color-mix(in oklab, var(--mre-acero), transparent 68%); }
+.mre-tambor-grupo .puerta.vista { border-color: var(--mre-sodio); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--mre-sodio), transparent 50%); }
+.mre-tambor-grupo .puerta-lbl { flex: 1; min-width: 0; font-size: .9em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mre-tambor-grupo .letra { color: var(--mre-sodio); font-family: "MRE Mono", monospace; }
+.mre-dest-ext { font: bold .72em "MRE Mono", monospace; padding: 0 .3em; margin-left: .2rem; border-radius: 2px; background: color-mix(in oklab, var(--mre-acero), transparent 20%); color: #e39a3b; }
 .mre-ico-trampa { color: var(--mre-piloto); font-size: .82em; margin-left: .2rem; }
-.mre-tambor-grupo .vista { margin: .4rem 0 0; padding: .3rem .5rem; border-left: 3px solid var(--mre-sodio); }
-.mre-tambor-anadir { display: flex; gap: .4rem; margin: .6rem 0; }
-.mre-tambor-anadir select { flex: 1; }
-.mre-tambor-mapa { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
-.mre-tambor-mapa h4 { margin: .3rem 0; border: none; }
-.mre-tambor-mapa .celdas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
-.mre-tambor-mapa .celda { position: relative; aspect-ratio: 1; width: 100%; border: 1px solid var(--mre-linea); border-radius: 2px; padding: 2px; font-size: .74em; text-align: left; display: block; line-height: 1.1; cursor: pointer;
-  background: color-mix(in oklab, var(--mre-papel-2), transparent 30%); color: inherit; }
-.mre-tambor-mapa .celda.quieta { background: color-mix(in oklab, var(--mre-acero), transparent 62%); }
-.mre-tambor-mapa .celda.especial { background: color-mix(in oklab, var(--mre-sodio), transparent 82%); }
-.mre-tambor-mapa .celda.trampa-oculta { background: repeating-linear-gradient(-45deg, color-mix(in oklab, var(--mre-piloto), transparent 82%) 0 4px, color-mix(in oklab, var(--mre-sodio), transparent 88%) 4px 8px); border-style: dashed; border-color: color-mix(in oklab, var(--mre-piloto), transparent 28%); }
-.mre-tambor-mapa .celda.trampa-revelada { background: color-mix(in oklab, var(--mre-piloto), transparent 68%); border-color: var(--mre-piloto); }
-.mre-tambor-mapa .celda.trampa-activa { background: color-mix(in oklab, var(--mre-piloto), transparent 28%); border-color: var(--mre-piloto); color: #fff; box-shadow: 0 0 10px color-mix(in oklab, var(--mre-piloto), transparent 35%); animation: mre-piloto 1.4s ease-in-out infinite; }
-.mre-dest-ext { font: bold .72em "MRE Mono", monospace; padding: 0 .28em; margin-left: .25rem; border-radius: 2px; background: color-mix(in oklab, var(--mre-acero), transparent 30%); color: #e39a3b; }
-.mre-tambor-grupo .puerta.externa { background: color-mix(in oklab, var(--mre-acero), transparent 78%); }
-.mre-tambor-mapa .celda.visitada:not(.trampa-activa) { box-shadow: inset 0 0 0 1px color-mix(in oklab, #fff, transparent 78%); }
-.mre-tambor-mapa .celda.ocupada { outline: 2.5px solid var(--mre-sodio); outline-offset: -2px; }
-.mre-tambor-mapa .celda .id { font-family: "MRE Mono", monospace; }
-.mre-tambor-mapa .flecha { position: absolute; top: 1px; right: 3px; }
-.mre-tambor-mapa .celda .trampa-ico { position: absolute; top: 14px; right: 3px; color: var(--mre-piloto); font-size: .85em; }
-.mre-tambor-mapa .celda.trampa-activa .trampa-ico { color: #fff; }
-.mre-tambor-mapa .celda .box-ico { position: absolute; bottom: 2px; right: 3px; color: var(--mre-sodio); }
-.mre-tambor-mapa .mre-celda-grupo { position: absolute; top: 14px; left: 2px; width: 1.3em; height: 1.3em; line-height: 1.3em; text-align: center; border-radius: 50%; color: #111; font: bold .88em "MRE Mono", monospace; }
-.mre-tambor-mapa .quien { position: absolute; bottom: 2px; left: 3px; font-weight: bold; font-size: .88em; }
-.mre-tambor-grupo .estados button.activo-rev { background: var(--mre-sodio); color: #111; }
-.mre-visor-sello { position: absolute; top: .6rem; left: .6rem; padding: .15rem .5rem; background: rgba(198, 40, 40, .88); color: #fff; font: .78em "MRE Mono", monospace; border-radius: 2px; z-index: 4; }
+.mre-tambor-grupo .vista { margin: .45rem 0 0; padding: .35rem .55rem; border-left: 3px solid var(--mre-sodio); background: color-mix(in oklab, var(--mre-sodio), transparent 90%); }
+.mre-tambor-anadir { display: flex; gap: .45rem; margin: .65rem 0 0; }
+.mre-tambor-anadir select { flex: 1; height: 2rem; }
 .mre-tambor-parte h3 { font-family: "MRE Mono", monospace; border-bottom: 2px solid var(--mre-sodio); }
 .mre-tambor-parte .mre-tambor-regla { font-style: italic; opacity: .8; }
 
-/* ---------- Visor del Tambor (lo que ve cada jugador) ---------- */
-.mre-tambor-grupo .estados { display: flex; gap: 2px; }
-.mre-tambor-grupo .estados button { flex: 0 0 auto; width: 1.9rem; padding: 0; }
-.mre-tambor-grupo .estados button.activo { background: var(--mre-piloto); color: #fff; }
+/* ---------- Visor del Tambor (ventana auxiliar) ---------- */
 .mre-visor .window-content { padding: 0; overflow: hidden; background: #050506; }
 .mre-visor-nada { padding: 1rem; color: #ccc; }
 .mre-visor-sala { position: relative; margin: 0; width: 100%; height: 100%; overflow: hidden; }
 .mre-visor-sala > img { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
 .mre-visor-sala.sacude { animation: mre-sacude .9s cubic-bezier(.36,.07,.19,.97); }
+.mre-visor-sello { position: absolute; top: .6rem; left: .6rem; padding: .2rem .55rem; background: rgba(198, 40, 40, .9); color: #fff; font: .78em "MRE Mono", monospace; border-radius: 3px; z-index: 4; }
 @keyframes mre-sacude { 10%, 90% { transform: translate(-2px, 1px); } 20%, 80% { transform: translate(4px, -2px); }
   30%, 50%, 70% { transform: translate(-6px, 2px); } 40%, 60% { transform: translate(6px, -1px); } }
-/* El barrido: una cortina roja que cruza de pared a pared en once segundos y vuelve a empezar. */
 .mre-visor-sala .barrido { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
 .mre-visor-sala .barrido::before { content: ""; position: absolute; top: 0; bottom: 0; width: 18%; left: -18%;
   background: linear-gradient(90deg, transparent, rgba(255,20,10,.10) 40%, rgba(255,60,40,.85) 50%, rgba(255,20,10,.10) 60%, transparent);
   animation: mre-barrido 11s linear infinite; }
 @keyframes mre-barrido { to { left: 100%; } }
-/* Las trampas: lo que hace cada sala cuando se dispara. */
 .mre-visor-sala .trampa { position: absolute; inset: 0; pointer-events: none; }
 .mre-visor-sala.trampa-techo .trampa { background: linear-gradient(#000 0 60%, rgba(0,0,0,.6) 66%, transparent 72%); transform-origin: top; animation: mre-techo 14s ease-in forwards; }
 @keyframes mre-techo { from { transform: scaleY(0); } to { transform: scaleY(1.05); } }
@@ -178,10 +229,48 @@ body.mre-piel-on .chat-message.mre-piel .dice-total { border-color: var(--mre-so
 .mre-visor-sala.trampa-suelo .trampa { background: linear-gradient(transparent 45%, rgba(255,110,20,.25) 75%, rgba(255,160,40,.7));
   mix-blend-mode: screen; animation: mre-calor .35s steps(2) infinite alternate; }
 @keyframes mre-calor { to { opacity: .6; } }
-/* Lo que se ve al asomarse por una escotilla. */
 .mre-visor-sala .asomo { position: absolute; right: 1rem; bottom: 1rem; width: 32%; margin: 0; border: 3px solid #d8b02a;
   background: #000; box-shadow: 0 0 1.5rem #000; }
 .mre-visor-sala .asomo span { position: absolute; left: 0; top: 0; padding: .1rem .4rem; background: #d8b02a; color: #000; font: .8em "MRE Mono", monospace; }
 .mre-visor-sala .asomo img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border: 0; }
 .mre-visor-sala .asomo p { margin: 0; padding: 1.6rem .6rem .6rem; color: #ddd; }
-@media (prefers-reduced-motion: reduce) { .mre-visor-sala *, .mre-visor-sala { animation-duration: 0s !important; } }
+
+/* ---------- Efectos visuales sobre el lienzo principal de Foundry ---------- */
+#mre-canvas-fx { position: fixed; inset: 0; pointer-events: none; z-index: 40; overflow: hidden; }
+#mre-canvas-fx .mre-fx-negro { position: absolute; inset: 0; background: #000; opacity: 0; }
+#mre-canvas-fx.fx-transicion .mre-fx-negro { animation: mre-fx-fundido .85s ease-in-out forwards; }
+@keyframes mre-fx-fundido { 0% { opacity: 0; } 35% { opacity: .95; } 55% { opacity: .95; } 100% { opacity: 0; } }
+
+#mre-canvas-fx .mre-fx-flash { position: absolute; inset: 0; background: #f2f5f7; opacity: 0; }
+#mre-canvas-fx.fx-flash .mre-fx-flash { animation: mre-fx-tubo .6s ease-out forwards; }
+@keyframes mre-fx-tubo { 0% { opacity: 0; } 15% { opacity: .75; } 28% { opacity: .15; } 42% { opacity: .65; } 100% { opacity: 0; } }
+
+#mre-canvas-fx .mre-fx-barrido { display: none; position: absolute; inset: 0; mix-blend-mode: screen; }
+#mre-canvas-fx.fx-letargo .mre-fx-barrido { display: block; }
+#mre-canvas-fx.fx-letargo .mre-fx-barrido::before {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 16%; left: -16%;
+  background: linear-gradient(90deg, transparent, rgba(255,20,10,.08) 38%, rgba(255,50,35,.65) 50%, rgba(255,20,10,.08) 62%, transparent);
+  animation: mre-barrido 11s linear infinite;
+}
+
+#mre-canvas-fx .mre-fx-trampa { position: absolute; inset: 0; opacity: 0; }
+#mre-canvas-fx.fx-trampa[data-trampa="trampa-techo"] .mre-fx-trampa {
+  opacity: 1; background: linear-gradient(#000 0 58%, rgba(0,0,0,.7) 66%, transparent 74%);
+  transform-origin: top; animation: mre-techo 14s ease-in forwards;
+}
+#mre-canvas-fx.fx-trampa[data-trampa="trampa-agua"] .mre-fx-trampa {
+  opacity: 1; background: linear-gradient(transparent, rgba(40,70,80,.45) 4%, rgba(12,30,36,.88));
+  transform-origin: bottom; animation: mre-sube 40s linear forwards;
+}
+#mre-canvas-fx.fx-trampa[data-trampa="trampa-gas"] .mre-fx-trampa {
+  opacity: 1; background: radial-gradient(ellipse at 50% 80%, rgba(120,175,60,.65), rgba(65,105,35,.28) 60%, transparent);
+  animation: mre-gas 6s ease-in-out infinite alternate;
+}
+#mre-canvas-fx.fx-trampa[data-trampa="trampa-suelo"] .mre-fx-trampa {
+  opacity: 1; background: linear-gradient(transparent 40%, rgba(255,105,15,.22) 72%, rgba(255,155,35,.65));
+  mix-blend-mode: screen; animation: mre-calor .35s steps(2) infinite alternate;
+}
+.mre-canvas-sacude { animation: mre-sacude .9s cubic-bezier(.36,.07,.19,.97); }
+.mre-canvas-sacude-fuerte { animation: mre-sacude .45s cubic-bezier(.36,.07,.19,.97) 4; }
+
+@media (prefers-reduced-motion: reduce) { .mre-visor-sala *, .mre-visor-sala, #mre-canvas-fx * { animation-duration: 0s !important; } }
